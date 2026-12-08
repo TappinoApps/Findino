@@ -192,7 +192,7 @@
   "id": "all1",
   "name": "Weltraum",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all1_a.jpg",
   "b": "levels/all1_b.jpg",
   "ages": [
@@ -201,43 +201,43 @@
   ],
   "diffs": [
    {
-    "x": 1070.5,
-    "y": 454.5,
-    "r": 85.2,
+    "x": 1069.5,
+    "y": 526.6,
+    "r": 85.4,
     "text": "Der Planet ist blau.",
     "op": "color"
    },
    {
-    "x": 330.6,
-    "y": 546.5,
-    "r": 96.3,
+    "x": 332.0,
+    "y": 621.0,
+    "r": 94.6,
     "text": "Das Männchen ist rosa.",
     "op": "color"
    },
    {
     "x": 440.0,
-    "y": 193.5,
-    "r": 105.6,
+    "y": 264.5,
+    "r": 104.5,
     "text": "Die Rakete ist blau.",
     "op": "color"
    },
    {
-    "x": 919.5,
-    "y": 286.0,
-    "r": 52.3,
+    "x": 919.0,
+    "y": 358.0,
+    "r": 55.0,
     "text": "Der Stern ist rosa.",
     "op": "color"
    },
    {
-    "x": 637.7,
-    "y": 256.5,
-    "r": 48.7,
+    "x": 636.7,
+    "y": 328.5,
+    "r": 49.2,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 139.0,
-    "y": 491.0,
+    "x": 138.5,
+    "y": 564.0,
     "r": 44.8,
     "text": "Ein Stein fehlt.",
     "op": "remove"
@@ -248,7 +248,7 @@
   "id": "all2",
   "name": "Mondstation",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all2_a.jpg",
   "b": "levels/all2_b.jpg",
   "ages": [
@@ -257,64 +257,64 @@
   ],
   "diffs": [
    {
-    "x": 79.0,
-    "y": 146.5,
+    "x": 76.5,
+    "y": 217.5,
     "r": 44.8,
     "text": "Der kleine Planet ist grün.",
     "op": "color"
    },
    {
-    "x": 535.5,
-    "y": 467.0,
+    "x": 534.0,
+    "y": 538.0,
     "r": 44.8,
     "text": "Fips' Mütze ist blau.",
     "op": "color"
    },
    {
-    "x": 234.0,
-    "y": 122.1,
-    "r": 62.8,
+    "x": 234.5,
+    "y": 194.0,
+    "r": 63.8,
     "text": "Die Rakete hat blaue Spitzen.",
     "op": "color"
    },
    {
-    "x": 198.1,
-    "y": 351.5,
+    "x": 205.5,
+    "y": 421.5,
     "r": 44.8,
     "text": "Die Fahne ist rot.",
     "op": "color"
    },
    {
-    "x": 382.0,
-    "y": 648.0,
+    "x": 380.5,
+    "y": 720.0,
     "r": 44.8,
     "text": "Die Werkzeugkiste ist blau.",
     "op": "color"
    },
    {
     "x": 336.0,
-    "y": 446.5,
+    "y": 517.5,
     "r": 44.8,
     "text": "Der Feuerlöscher ist grün.",
     "op": "color"
    },
    {
-    "x": 1031.9,
-    "y": 216.5,
+    "x": 1032.0,
+    "y": 286.0,
     "r": 44.8,
     "text": "Der Windsack ist blau.",
     "op": "color"
    },
    {
     "x": 80.0,
-    "y": 634.5,
+    "y": 706.5,
     "r": 44.8,
     "text": "Ein Kristall ist grün.",
     "op": "color"
    },
    {
-    "x": 734.0,
-    "y": 78.0,
+    "x": 733.0,
+    "y": 149.5,
     "r": 118.8,
     "text": "Der Komet fehlt.",
     "op": "remove"
@@ -921,7 +921,7 @@
   "id": "all3",
   "name": "Mond-Picknick",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all3_a.jpg",
   "b": "levels/all3_b.jpg",
   "ages": [
@@ -930,44 +930,44 @@
   ],
   "diffs": [
    {
-    "x": 889.5,
-    "y": 119.5,
-    "r": 57.8,
+    "x": 889.0,
+    "y": 218.5,
+    "r": 56.1,
     "text": "Der rote Planet ist blau.",
     "op": "color"
    },
    {
-    "x": 333.5,
-    "y": 390.0,
-    "r": 107.8,
+    "x": 334.0,
+    "y": 485.5,
+    "r": 105.0,
     "text": "Die Rakete ist grün.",
     "op": "color"
    },
    {
     "x": 818.0,
-    "y": 463.0,
+    "y": 560.0,
     "r": 64.9,
     "text": "Die Äpfel sind gelb.",
     "op": "color"
    },
    {
-    "x": 451.0,
-    "y": 179.5,
+    "x": 450.5,
+    "y": 278.0,
     "r": 44.8,
     "text": "Die Sternschnuppe ist blau.",
     "op": "color"
    },
    {
-    "x": 1105.0,
-    "y": 147.6,
-    "r": 50.6,
+    "x": 1104.5,
+    "y": 245.5,
+    "r": 51.2,
     "text": "Die Ufo-Kuppel ist rosa.",
     "op": "color"
    },
    {
-    "x": 628.0,
-    "y": 283.0,
-    "r": 51.7,
+    "x": 626.5,
+    "y": 380.5,
+    "r": 50.1,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    }
@@ -1054,7 +1054,7 @@
   "id": "all4",
   "name": "Raumstation",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all4_a.jpg",
   "b": "levels/all4_b.jpg",
   "ages": [
@@ -1063,64 +1063,64 @@
   ],
   "diffs": [
    {
-    "x": 412.5,
-    "y": 369.0,
+    "x": 412.0,
+    "y": 508.5,
     "r": 44.8,
     "text": "Der Teddy ist rosa.",
     "op": "color"
    },
    {
-    "x": 731.0,
-    "y": 299.9,
-    "r": 73.6,
+    "x": 732.5,
+    "y": 439.0,
+    "r": 73.7,
     "text": "Die roten Äpfel sind grün.",
     "op": "color"
    },
    {
-    "x": 720.5,
-    "y": 307.0,
-    "r": 49.5,
+    "x": 720.0,
+    "y": 447.0,
+    "r": 48.4,
     "text": "Das schwebende Männchen ist blau.",
     "op": "color"
    },
    {
-    "x": 1002.0,
-    "y": 385.0,
-    "r": 49.5,
+    "x": 1001.5,
+    "y": 520.6,
+    "r": 53.2,
     "text": "Das sitzende Männchen ist lila.",
     "op": "color"
    },
    {
-    "x": 943.5,
-    "y": 613.0,
+    "x": 942.5,
+    "y": 752.0,
     "r": 44.8,
     "text": "Der Blumentopf ist blau.",
     "op": "color"
    },
    {
-    "x": 574.4,
-    "y": 413.5,
+    "x": 573.0,
+    "y": 552.0,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 946.5,
-    "y": 666.5,
+    "x": 947.0,
+    "y": 805.5,
     "r": 44.8,
     "text": "Der Schraubenzieher ist blau.",
     "op": "color"
    },
    {
     "x": 216.5,
-    "y": 206.5,
+    "y": 346.5,
     "r": 96.3,
     "text": "Das Pflanzenlicht ist gelb.",
     "op": "color"
    },
    {
-    "x": 1042.8,
-    "y": 60.0,
+    "x": 1042.5,
+    "y": 200.0,
     "r": 44.8,
     "text": "Der Ringplanet fehlt.",
     "op": "remove"
@@ -1320,7 +1320,7 @@
   "id": "all5",
   "name": "Alien-Markt",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all5_a.jpg",
   "b": "levels/all5_b.jpg",
   "ages": [
@@ -1330,63 +1330,63 @@
   "diffs": [
    {
     "x": 152.5,
-    "y": 456.0,
-    "r": 54.4,
+    "y": 537.5,
+    "r": 55.6,
     "text": "Der Tintenfisch ist orange.",
     "op": "color"
    },
    {
     "x": 561.0,
-    "y": 130.5,
+    "y": 212.0,
     "r": 44.8,
     "text": "Die kleine Sonne fehlt.",
     "op": "remove"
    },
    {
     "x": 428.0,
-    "y": 379.5,
+    "y": 460.5,
     "r": 44.8,
     "text": "Das lila Fellwesen ist grün.",
     "op": "color"
    },
    {
     "x": 143.5,
-    "y": 347.0,
+    "y": 428.0,
     "r": 140.8,
     "text": "Ein Sonnendach ist blau gestreift.",
     "op": "color"
    },
    {
-    "x": 996.7,
-    "y": 288.5,
-    "r": 72.3,
+    "x": 1001.5,
+    "y": 369.0,
+    "r": 76.4,
     "text": "Ein Sonnendach ist lila gestreift.",
     "op": "color"
    },
    {
-    "x": 535.0,
-    "y": 489.5,
+    "x": 533.5,
+    "y": 570.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 894.8,
-    "y": 185.0,
-    "r": 48.2,
+    "x": 889.5,
+    "y": 266.5,
+    "r": 44.8,
     "text": "Das orange Ufo ist blau.",
     "op": "color"
    },
    {
-    "x": 991.0,
-    "y": 524.0,
-    "r": 60.5,
+    "x": 990.5,
+    "y": 605.0,
+    "r": 61.6,
     "text": "Ein Ausserirdischer ist braun.",
     "op": "color"
    },
    {
-    "x": 345.0,
-    "y": 650.5,
+    "x": 344.5,
+    "y": 733.0,
     "r": 44.8,
     "text": "Das kleine Männchen unten ist blau.",
     "op": "color"
@@ -1397,7 +1397,7 @@
   "id": "all6",
   "name": "Raketenstart",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all6_a.jpg",
   "b": "levels/all6_b.jpg",
   "ages": [
@@ -1406,44 +1406,44 @@
   ],
   "diffs": [
    {
-    "x": 937.5,
-    "y": 301.0,
+    "x": 936.5,
+    "y": 423.0,
     "r": 140.8,
     "text": "Die Rakete ist blau.",
     "op": "color"
    },
    {
-    "x": 507.6,
-    "y": 331.0,
-    "r": 46.6,
+    "x": 508.0,
+    "y": 451.5,
+    "r": 46.2,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 676.4,
-    "y": 310.5,
+    "x": 677.0,
+    "y": 430.5,
     "r": 44.8,
     "text": "Das mittlere Ampellicht ist blau.",
     "op": "color"
    },
    {
     "x": 1203.0,
-    "y": 275.0,
+    "y": 396.0,
     "r": 44.8,
     "text": "Der Windsack ist grün.",
     "op": "color"
    },
    {
     "x": 856.0,
-    "y": 627.0,
-    "r": 77.0,
+    "y": 748.5,
+    "r": 75.9,
     "text": "Die Kiste ist grün.",
     "op": "color"
    },
    {
-    "x": 203.5,
-    "y": 399.5,
-    "r": 68.8,
+    "x": 203.0,
+    "y": 520.2,
+    "r": 69.3,
     "text": "Der Hund ist grau.",
     "op": "color"
    }
@@ -1656,7 +1656,7 @@
   "id": "all7",
   "name": "Sternen-Tiere",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all7_a.jpg",
   "b": "levels/all7_b.jpg",
   "ages": [
@@ -1665,44 +1665,44 @@
   ],
   "diffs": [
    {
-    "x": 755.0,
-    "y": 173.5,
-    "r": 72.6,
+    "x": 755.5,
+    "y": 268.0,
+    "r": 74.8,
     "text": "Der Mond ist rosa.",
     "op": "color"
    },
    {
-    "x": 996.5,
-    "y": 300.5,
-    "r": 73.2,
+    "x": 996.0,
+    "y": 402.0,
+    "r": 73.7,
     "text": "Der Ringplanet ist grün.",
     "op": "color"
    },
    {
-    "x": 137.0,
-    "y": 483.5,
-    "r": 62.7,
+    "x": 136.5,
+    "y": 584.3,
+    "r": 62.2,
     "text": "Der blaue Planet ist orange.",
     "op": "color"
    },
    {
-    "x": 272.5,
-    "y": 594.5,
+    "x": 271.5,
+    "y": 694.5,
     "r": 69.9,
     "text": "Die Rakete ist grün.",
     "op": "color"
    },
    {
-    "x": 611.0,
-    "y": 307.0,
+    "x": 610.1,
+    "y": 407.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 1021.0,
-    "y": 119.5,
-    "r": 86.9,
+    "x": 1023.0,
+    "y": 220.0,
+    "r": 89.1,
     "text": "Der Komet ist blau.",
     "op": "color"
    }
@@ -1768,7 +1768,7 @@
   "id": "all8",
   "name": "Raumhafen",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all8_a.jpg",
   "b": "levels/all8_b.jpg",
   "ages": [
@@ -1777,64 +1777,64 @@
   ],
   "diffs": [
    {
-    "x": 355.0,
-    "y": 230.0,
-    "r": 53.9,
+    "x": 352.5,
+    "y": 319.5,
+    "r": 58.8,
     "text": "Die gelbe Rakete ist grün.",
     "op": "color"
    },
    {
     "x": 181.5,
-    "y": 215.5,
-    "r": 127.0,
+    "y": 300.0,
+    "r": 128.7,
     "text": "Die rote Rakete ist blau.",
     "op": "color"
    },
    {
-    "x": 405.8,
-    "y": 374.5,
+    "x": 405.5,
+    "y": 460.5,
     "r": 44.8,
     "text": "Der Hydrant ist gelb.",
     "op": "color"
    },
    {
-    "x": 591.0,
-    "y": 407.0,
+    "x": 590.5,
+    "y": 492.0,
     "r": 44.8,
     "text": "Der Feuerlöscher ist grün.",
     "op": "color"
    },
    {
     "x": 949.5,
-    "y": 69.5,
+    "y": 155.5,
     "r": 44.8,
     "text": "Ein kleiner Planet fehlt.",
     "op": "remove"
    },
    {
-    "x": 639.0,
-    "y": 219.9,
+    "x": 637.0,
+    "y": 306.5,
     "r": 71.5,
     "text": "Der linke Kran ist rot.",
     "op": "color"
    },
    {
-    "x": 1004.5,
-    "y": 486.0,
-    "r": 83.1,
+    "x": 1001.0,
+    "y": 570.5,
+    "r": 78.1,
     "text": "Das Dach vom Imbisswagen ist blau gestreift.",
     "op": "color"
    },
    {
-    "x": 536.0,
-    "y": 468.0,
+    "x": 535.5,
+    "y": 553.0,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 200.5,
-    "y": 629.8,
+    "x": 201.0,
+    "y": 717.9,
     "r": 44.8,
     "text": "Ein Männchen unten links ist lila.",
     "op": "color"
@@ -1978,7 +1978,7 @@
   "id": "all9",
   "name": "Roboter-Freund",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/all9_a.jpg",
   "b": "levels/all9_b.jpg",
   "ages": [
@@ -1987,44 +1987,44 @@
   ],
   "diffs": [
    {
-    "x": 700.0,
-    "y": 250.5,
+    "x": 699.5,
+    "y": 319.5,
     "r": 44.8,
     "text": "Der Ball ist blau.",
     "op": "color"
    },
    {
-    "x": 843.5,
-    "y": 122.5,
-    "r": 68.8,
+    "x": 843.0,
+    "y": 191.5,
+    "r": 70.4,
     "text": "Der lila Planet ist orange.",
     "op": "color"
    },
    {
     "x": 163.5,
-    "y": 333.5,
-    "r": 116.0,
+    "y": 402.9,
+    "r": 116.5,
     "text": "Die Rakete ist grün.",
     "op": "color"
    },
    {
     "x": 396.0,
-    "y": 92.0,
+    "y": 161.0,
     "r": 44.8,
     "text": "Der Mond ist rosa.",
     "op": "color"
    },
    {
-    "x": 1107.5,
-    "y": 157.0,
-    "r": 52.3,
+    "x": 1107.0,
+    "y": 226.6,
+    "r": 51.7,
     "text": "Die Ufo-Kuppel ist rosa.",
     "op": "color"
    },
    {
-    "x": 497.0,
-    "y": 260.5,
-    "r": 48.4,
+    "x": 496.0,
+    "y": 329.0,
+    "r": 47.3,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    }
