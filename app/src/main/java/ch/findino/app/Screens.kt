@@ -86,14 +86,37 @@ class Flow(context: Context, private val gap: Int = context.dp(10), private val 
     }
 }
 
+/** Set when the look changes in the parents' area: the rebuilt screen opens the parents' area again. */
+private var reopenParents = false
+
 /** Every screen: the comic page as background, and the pop-up boxes the game shows over it. */
 abstract class Screen : Activity() {
     private var dialog: Dialog? = null
+    private var builtDark = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Look.update(this)
+        builtDark = Look.dark
         window.setBackgroundDrawable(Halftone(resources.displayMetrics.density))
+        // Dark icons on the yellow page, light ones on the night blue, whatever the phone's mode is.
+        @Suppress("DEPRECATION")
+        window.decorView.systemUiVisibility = if (Look.dark) 0 else View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
+    }
+
+    override fun onPostCreate(savedInstanceState: Bundle?) {
+        super.onPostCreate(savedInstanceState)
+        if (reopenParents) {
+            reopenParents = false
+            parentBox()
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The look was changed in the parents' area while this screen was in the background.
+        Look.update(this)
+        if (Look.dark != builtDark) recreate()
     }
 
     override fun onDestroy() {
@@ -349,6 +372,18 @@ abstract class Screen : Activity() {
             section("Lernen")
             choice("Wörter in einer Fremdsprache", listOf("" to "Aus", "fr" to "Französisch", "en" to "Englisch"), Store.learn) { Store.learn = it; Store.save() }
             note("Nach jedem Fund sagt Fips, wie das Ding auf Französisch oder Englisch heisst.")
+
+            section("Aussehen")
+            choice("Farben", listOf("" to "Wie das Handy", "light" to "Hell", "dark" to "Dunkel"), Store.theme) {
+                Store.theme = it
+                Store.save()
+                Look.update(context)
+                if (Look.dark != builtDark) {
+                    reopenParents = true
+                    recreate()
+                }
+            }
+            note("«Wie das Handy» ist gelb am Tag und dunkelblau, wenn das Handy im dunklen Modus ist.")
 
             section("Spielzeit")
             switch("Automatische Tipps (Mini und Kinder)", Store.autoHints) { Store.autoHints = it; Store.save() }

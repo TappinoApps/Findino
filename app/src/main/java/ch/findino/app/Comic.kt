@@ -31,7 +31,7 @@ fun Context.dpf(value: Float): Float = value * resources.displayMetrics.density
 
 fun withAlpha(color: Int, alpha: Float): Int = (color and 0xFFFFFF) or ((alpha * 255).roundToInt() shl 24)
 
-/** The comic look: sunny yellow by day, night blue in dark mode, inked outlines and hard shadows. */
+/** The comic look: sunny yellow by day, night blue in dark mode (or as chosen in the parents' area), inked outlines and hard shadows. */
 object Look {
     var dark = false
         private set
@@ -50,7 +50,12 @@ object Look {
     private var fontsLoaded = false
 
     fun update(context: Context) {
-        dark = (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
+        // The parents' area can fix the look; otherwise it follows the phone's dark mode.
+        dark = when (Store.theme) {
+            "light" -> false
+            "dark" -> true
+            else -> (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
+        }
         bg = if (dark) rgb("#1d2a4a") else SUN
         ink = if (dark) rgb("#fff6e0") else rgb("#2a1a0a")
         card = if (dark) rgb("#2b3b63") else Color.WHITE

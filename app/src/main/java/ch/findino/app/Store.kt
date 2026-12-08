@@ -34,6 +34,7 @@ object Store {
     var mute = false
     var rate = 0.95f
     var learn = ""
+    var theme = "" // "" follows the phone, "light" or "dark"
 
     private var dayDate = ""
     private var dayCount = 0
@@ -59,6 +60,7 @@ object Store {
                 mute = s.optBoolean("mute", false)
                 rate = s.optDouble("rate", 0.95).toFloat()
                 learn = s.optString("learn", "")
+                theme = s.optString("theme", "").takeIf { it == "light" || it == "dark" } ?: ""
             }
             j.optJSONObject("day")?.let { d ->
                 dayDate = d.optString("d")
@@ -77,7 +79,7 @@ object Store {
             .put("story", story)
             .put("mode", if (duo) "duo" else "solo")
             .put("names", JSONArray().put(names[0]).put(names[1]))
-            .put("set", JSONObject().put("voice", voice).put("auto", autoHints).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn))
+            .put("set", JSONObject().put("voice", voice).put("auto", autoHints).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
             .put("day", JSONObject().put("d", dayDate).put("n", dayCount).put("u", dayUnlocked))
         appContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, j.toString()).apply()
     }

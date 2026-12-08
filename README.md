@@ -22,8 +22,8 @@ Diese Version ist in Kotlin geschrieben, direkt auf dem Android-Framework und oh
 - Spielen zu zweit mit Namen, abwechselnd und in zwei Farben
 - Aufgenommene Stimme von Fips; wo eine Aufnahme fehlt, liest die Sprachausgabe von Android vor
 - Wörter auf Französisch oder Englisch, Sticker-Album
-- Elternbereich hinter einer Rechenaufgabe: Vorlesen, Sprechtempo, Fremdsprache, automatische Tipps, Spielzeit-Grenze pro Tag
-- Heller Comic-Look am Tag, dunkler im Nachtmodus des Handys
+- Elternbereich hinter einer Rechenaufgabe: Vorlesen, Sprechtempo, Fremdsprache, automatische Tipps, Spielzeit-Grenze pro Tag, Farben (wie das Handy, hell oder dunkel)
+- Heller Comic-Look am Tag, dunkler im Nachtmodus des Handys (im Elternbereich auch fest wählbar)
 
 ## Voraussetzungen
 
