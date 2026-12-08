@@ -977,7 +977,7 @@
   "id": "meer4",
   "name": "Versunkene Stadt",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer4_a.jpg",
   "b": "levels/meer4_b.jpg",
   "ages": [
@@ -986,65 +986,65 @@
   ],
   "diffs": [
    {
-    "x": 944.0,
-    "y": 119.0,
-    "r": 84.7,
+    "x": 943.5,
+    "y": 195.0,
+    "r": 85.2,
     "text": "Der Tintenfisch ist grün.",
     "op": "color"
    },
    {
-    "x": 753.6,
-    "y": 338.5,
+    "x": 753.8,
+    "y": 415.5,
     "r": 44.8,
     "text": "Der Kugelfisch ist rosa.",
     "op": "color"
    },
    {
-    "x": 425.0,
-    "y": 660.5,
-    "r": 79.2,
+    "x": 423.5,
+    "y": 737.0,
+    "r": 80.9,
     "text": "Der Hummer ist blau.",
     "op": "color"
    },
    {
     "x": 327.5,
-    "y": 595.5,
+    "y": 672.4,
     "r": 44.8,
     "text": "Die kleine Krabbe ist grün.",
     "op": "color"
    },
    {
-    "x": 1116.5,
-    "y": 107.0,
+    "x": 1116.0,
+    "y": 183.0,
     "r": 44.8,
     "text": "Ein Seestern ist blau.",
     "op": "color"
    },
    {
-    "x": 189.0,
-    "y": 414.1,
-    "r": 93.6,
+    "x": 190.0,
+    "y": 494.0,
+    "r": 91.3,
     "text": "Die Seeschlange ist grün gestreift.",
     "op": "color"
    },
    {
-    "x": 1100.0,
-    "y": 207.5,
+    "x": 1099.5,
+    "y": 284.5,
     "r": 44.8,
     "text": "Eine Qualle fehlt.",
     "op": "remove"
    },
    {
-    "x": 519.5,
-    "y": 419.5,
+    "x": 522.0,
+    "y": 496.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 82.5,
-    "y": 600.5,
-    "r": 69.9,
+    "x": 85.5,
+    "y": 672.5,
+    "r": 72.1,
     "text": "Die Koralle ist gelb.",
     "op": "color"
    }
@@ -1453,7 +1453,7 @@
   "id": "meer6",
   "name": "Piratenwrack",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer6_a.jpg",
   "b": "levels/meer6_b.jpg",
   "ages": [
@@ -1462,64 +1462,64 @@
   ],
   "diffs": [
    {
-    "x": 792.8,
-    "y": 43.5,
+    "x": 793.0,
+    "y": 136.0,
     "r": 44.8,
     "text": "Die Piratenflagge ist rot.",
     "op": "color"
    },
    {
-    "x": 1174.5,
-    "y": 96.5,
-    "r": 46.8,
+    "x": 1175.0,
+    "y": 188.5,
+    "r": 45.7,
     "text": "Eine Qualle fehlt.",
     "op": "remove"
    },
    {
-    "x": 426.9,
-    "y": 227.0,
+    "x": 426.5,
+    "y": 320.5,
     "r": 44.8,
     "text": "Ein Papageifisch hat andere Farben.",
     "op": "color"
    },
    {
-    "x": 265.5,
-    "y": 237.5,
+    "x": 265.8,
+    "y": 330.5,
     "r": 44.8,
     "text": "Der kleine Clownfisch ist blau.",
     "op": "color"
    },
    {
-    "x": 1081.0,
-    "y": 579.0,
+    "x": 1081.5,
+    "y": 672.0,
     "r": 44.8,
     "text": "Die Krabbe ist lila.",
     "op": "color"
    },
    {
     "x": 438.5,
-    "y": 456.5,
+    "y": 550.0,
     "r": 44.8,
     "text": "Ein Seestern ist blau.",
     "op": "color"
    },
    {
-    "x": 830.3,
-    "y": 169.5,
+    "x": 831.0,
+    "y": 262.5,
     "r": 44.8,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    },
    {
-    "x": 529.0,
-    "y": 539.7,
+    "x": 530.0,
+    "y": 633.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
     "x": 879.0,
-    "y": 623.0,
+    "y": 716.5,
     "r": 77.0,
     "text": "Die vordere Schatzkiste ist blau.",
     "op": "color"
@@ -1845,7 +1845,7 @@
   "id": "meer7",
   "name": "Polarmeer",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer7_a.jpg",
   "b": "levels/meer7_b.jpg",
   "ages": [
@@ -1855,43 +1855,43 @@
   "diffs": [
    {
     "x": 1071.0,
-    "y": 229.5,
+    "y": 355.0,
     "r": 73.7,
     "text": "Das Boot ist blau.",
     "op": "color"
    },
    {
     "x": 425.0,
-    "y": 590.5,
+    "y": 716.5,
     "r": 67.1,
     "text": "Der Fisch ist gelb.",
     "op": "color"
    },
    {
-    "x": 922.5,
-    "y": 658.5,
-    "r": 49.0,
+    "x": 923.0,
+    "y": 784.5,
+    "r": 49.5,
     "text": "Der Seestern ist lila.",
     "op": "color"
    },
    {
-    "x": 890.0,
-    "y": 92.5,
-    "r": 128.7,
+    "x": 889.5,
+    "y": 218.0,
+    "r": 128.2,
     "text": "Die Wolke fehlt.",
     "op": "remove"
    },
    {
-    "x": 630.5,
-    "y": 449.0,
+    "x": 627.5,
+    "y": 574.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 214.5,
-    "y": 503.0,
-    "r": 130.4,
+    "x": 215.5,
+    "y": 629.9,
+    "r": 128.2,
     "text": "Die Robbe ist braun.",
     "op": "color"
    }
@@ -2034,7 +2034,7 @@
   "id": "meer8",
   "name": "Korallen-Dorf",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer8_a.jpg",
   "b": "levels/meer8_b.jpg",
   "ages": [
@@ -2043,64 +2043,64 @@
   ],
   "diffs": [
    {
-    "x": 576.0,
-    "y": 195.5,
+    "x": 576.4,
+    "y": 283.0,
     "r": 44.8,
     "text": "Die Clownfische sind blau.",
     "op": "color"
    },
    {
     "x": 492.0,
-    "y": 182.0,
+    "y": 270.0,
     "r": 44.8,
     "text": "Eine Qualle fehlt.",
     "op": "remove"
    },
    {
-    "x": 214.5,
-    "y": 423.5,
-    "r": 115.0,
+    "x": 212.5,
+    "y": 511.5,
+    "r": 116.0,
     "text": "Das Marktdach ist grün gestreift.",
     "op": "color"
    },
    {
     "x": 1087.0,
-    "y": 448.0,
+    "y": 536.5,
     "r": 61.6,
     "text": "Der Oktopus-Koch ist grün.",
     "op": "color"
    },
    {
     "x": 842.0,
-    "y": 449.0,
+    "y": 537.5,
     "r": 83.6,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    },
    {
-    "x": 614.5,
-    "y": 662.5,
+    "x": 615.0,
+    "y": 751.5,
     "r": 44.8,
     "text": "Die Krabbe unten ist lila.",
     "op": "color"
    },
    {
-    "x": 503.1,
-    "y": 425.0,
+    "x": 504.0,
+    "y": 513.0,
     "r": 47.3,
     "text": "Das Seepferdchen ist rosa.",
     "op": "color"
    },
    {
-    "x": 525.8,
-    "y": 545.5,
+    "x": 526.5,
+    "y": 634.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 631.0,
-    "y": 481.2,
+    "x": 630.0,
+    "y": 569.5,
     "r": 44.8,
     "text": "Der gelbe Fisch auf dem Velo ist blau.",
     "op": "color"
