@@ -328,7 +328,7 @@ class MainActivity : Screen() {
                     val bmp = assetBitmap(p.a, 4)
                     img.post { img.setImageBitmap(bmp) }
                 }.start()
-                val holder = AspectFrame(this, 16f / 9f).apply { addView(img) }
+                val holder = AspectFrame(this, 4f / 3f).apply { addView(img) }
                 val c = card(holder, p.name, "Los!") {
                     play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.PAIR).putExtra(GameActivity.PAIR_ID, p.id))
                 }
