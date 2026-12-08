@@ -163,9 +163,13 @@ class MainActivity : Screen() {
         for (i in 0 until ages.childCount) {
             val (a, box) = ageCards[i]
             val on = a.key == Store.age
-            box.outlineColor = if (on) Look.ink else null
+            // The chosen card gets a border in its own color (inside the card, so nothing is cut off),
+            // is lifted a little, and the others step back.
+            box.outlineColor = null
+            box.borderColor = if (on) a.color else Look.line
             val v = ages.getChildAt(i)
             v.translationY = if (on) -dpf(4f) else 0f
+            v.alpha = if (on) 1f else 0.8f
             v.background.invalidateSelf()
             v.invalidate()
         }
