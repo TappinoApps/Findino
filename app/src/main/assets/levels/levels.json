@@ -732,7 +732,7 @@
   "id": "hof2",
   "name": "Gemüsegarten",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/hof2_a.jpg",
   "b": "levels/hof2_b.jpg",
   "ages": [
@@ -742,43 +742,43 @@
   "diffs": [
    {
     "x": 158.0,
-    "y": 598.0,
-    "r": 119.9,
+    "y": 799.5,
+    "r": 122.1,
     "text": "Die Kürbisse sind grün.",
     "op": "color"
    },
    {
-    "x": 841.0,
-    "y": 309.0,
-    "r": 125.4,
+    "x": 840.5,
+    "y": 512.0,
+    "r": 124.8,
     "text": "Die Tomaten sind gelb.",
     "op": "color"
    },
    {
-    "x": 219.5,
-    "y": 148.0,
-    "r": 126.0,
+    "x": 225.0,
+    "y": 345.0,
+    "r": 132.0,
     "text": "Das Dach ist blau.",
     "op": "color"
    },
    {
-    "x": 662.0,
-    "y": 413.0,
+    "x": 661.0,
+    "y": 620.5,
     "r": 44.8,
     "text": "Die Giesskanne ist rot.",
     "op": "color"
    },
    {
-    "x": 1095.5,
-    "y": 338.0,
+    "x": 1095.0,
+    "y": 546.5,
     "r": 44.8,
     "text": "Die Hose der Vogelscheuche ist rot.",
     "op": "color"
    },
    {
-    "x": 844.5,
-    "y": 94.0,
-    "r": 83.1,
+    "x": 844.0,
+    "y": 292.5,
+    "r": 83.6,
     "text": "Eine Wolke fehlt.",
     "op": "remove"
    }
