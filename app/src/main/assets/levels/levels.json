@@ -2106,5 +2106,61 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "hof5",
+  "name": "Spielplatz",
+  "w": 1280,
+  "h": 720,
+  "a": "levels/hof5_a.jpg",
+  "b": "levels/hof5_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 385.5,
+    "y": 340.0,
+    "r": 121.6,
+    "text": "Die Rutsche ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 322.5,
+    "y": 630.5,
+    "r": 44.8,
+    "text": "Der Ball ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 925.0,
+    "y": 551.5,
+    "r": 44.8,
+    "text": "Der Eimer ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1032.5,
+    "y": 541.0,
+    "r": 44.8,
+    "text": "Die Schaufel ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 611.0,
+    "y": 438.5,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 799.5,
+    "y": 492.2,
+    "r": 104.0,
+    "text": "Die Wippe hat gelbe Sitze.",
+    "op": "color"
+   }
+  ]
  }
 ]

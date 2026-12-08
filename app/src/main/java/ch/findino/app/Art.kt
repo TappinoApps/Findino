@@ -1,5 +1,7 @@
 package ch.findino.app
 
+import android.view.View
+
 import android.content.Context
 import android.graphics.Color
 import android.graphics.DashPathEffect
@@ -78,7 +80,35 @@ fun Ink.winStar(gold: Boolean) {
     shape(Svg.path(Figures.starPath(5, 18.0, 8.0)), rgb(if (gold) "#ffcc33" else "#cccccc"), rgb(if (gold) "#e09a00" else "#aaaaaa"), 2f)
 }
 
-fun Context.foxView(sleepy: Boolean = false) = ArtView(this, -4f, -4f, 132f, 132f) { fox(sleepy) }
+/** Fips' head, painted in the same watercolor style as the pictures; the sleepy one stays drawn. */
+fun Context.foxView(sleepy: Boolean = false): View =
+    if (sleepy) ArtView(this, -4f, -4f, 132f, 132f) { fox(true) }
+    else FipsView(this)
+
+private var fipsBitmap: android.graphics.Bitmap? = null
+
+class FipsView(context: Context) : View(context) {
+    private val paint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG or android.graphics.Paint.FILTER_BITMAP_FLAG)
+    private val dst = android.graphics.RectF()
+
+    init {
+        contentDescription = "Fips"
+        if (fipsBitmap == null) fipsBitmap = context.assetBitmap("art/fips.png")
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val w = if (MeasureSpec.getMode(widthMeasureSpec) == MeasureSpec.UNSPECIFIED) context.dp(64) else MeasureSpec.getSize(widthMeasureSpec)
+        val h = if (MeasureSpec.getMode(heightMeasureSpec) == MeasureSpec.UNSPECIFIED) w else MeasureSpec.getSize(heightMeasureSpec)
+        setMeasuredDimension(w, h)
+    }
+
+    override fun onDraw(canvas: android.graphics.Canvas) {
+        val b = fipsBitmap ?: return
+        val s = kotlin.math.min(width, height).toFloat()
+        dst.set((width - s) / 2, (height - s) / 2, (width + s) / 2, (height + s) / 2)
+        canvas.drawBitmap(b, null, dst, paint)
+    }
+}
 fun Context.wuselView() = ArtView(this, -28f, -24f, 56f, 46f) { wusel() }
 fun Context.stickerView(s: Sticker?) = ArtView(this, -30f, -30f, 60f, 60f) { sticker(s) }
 fun Context.starView(gold: Boolean) = ArtView(this, -20f, -20f, 40f, 40f) { winStar(gold) }

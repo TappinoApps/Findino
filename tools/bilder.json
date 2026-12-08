@@ -4900,5 +4900,130 @@
     "text": "Der gelbe Fisch auf dem Velo ist blau."
    }
   ]
+ },
+ {
+  "id": "hof5",
+  "name": "Spielplatz",
+  "file": "tools/quelle/q1.png",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     243,
+     213,
+     522,
+     467
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Rutsche ist blau."
+   },
+   {
+    "box": [
+     283,
+     590,
+     364,
+     672
+    ],
+    "select": {
+     "hue": [
+      35,
+      65
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 0
+    },
+    "text": "Der Ball ist rot."
+   },
+   {
+    "box": [
+     888,
+     513,
+     962,
+     587
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der Eimer ist grün."
+   },
+   {
+    "box": [
+     998,
+     493,
+     1067,
+     587
+    ],
+    "select": {
+     "hue": [
+      30,
+      58
+     ],
+     "minSat": 0.6
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die Schaufel ist blau."
+   },
+   {
+    "box": [
+     566,
+     410,
+     662,
+     472
+    ],
+    "select": {
+     "hue": [
+      250,
+      320
+     ],
+     "minSat": 0.18
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     696,
+     440,
+     904,
+     548
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 50
+    },
+    "text": "Die Wippe hat gelbe Sitze."
+   }
+  ]
  }
 ]
