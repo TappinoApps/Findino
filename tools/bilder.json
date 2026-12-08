@@ -5334,5 +5334,131 @@
     "text": "Die Ölkanne ist blau."
    }
   ]
+ },
+ {
+  "id": "alp7",
+  "name": "Picknick auf der Alp",
+  "file": "tools/quelle/q4.png",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     80,
+     440,
+     222,
+     528
+    ],
+    "select": {
+     "hue": [
+      36,
+      55
+     ],
+     "minSat": 0.5,
+     "minVal": 0.75
+    },
+    "change": {
+     "hue": 205
+    },
+    "text": "Der Wegweiser ist blau."
+   },
+   {
+    "box": [
+     100,
+     250,
+     410,
+     375
+    ],
+    "select": {
+     "hue": [
+      345,
+      15
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Die Fensterläden sind grün."
+   },
+   {
+    "box": [
+     722,
+     342,
+     808,
+     418
+    ],
+    "select": {
+     "hue": [
+      0,
+      60
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 195
+    },
+    "text": "Der Schmetterling ist blau."
+   },
+   {
+    "box": [
+     360,
+     422,
+     545,
+     508
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     790,
+     782,
+     848,
+     842
+    ],
+    "select": {
+     "hue": [
+      345,
+      25
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 85
+    },
+    "text": "Der Apfel rechts ist grün."
+   },
+   {
+    "box": [
+     20,
+     705,
+     255,
+     905
+    ],
+    "select": {
+     "hue": [
+      200,
+      260
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 320
+    },
+    "text": "Die blauen Blumen sind rosa."
+   }
+  ]
  }
 ]

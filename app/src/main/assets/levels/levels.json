@@ -2295,5 +2295,61 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "alp7",
+  "name": "Picknick auf der Alp",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp7_a.jpg",
+  "b": "levels/alp7_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 152.0,
+    "y": 485.5,
+    "r": 59.4,
+    "text": "Der Wegweiser ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 254.5,
+    "y": 314.0,
+    "r": 140.8,
+    "text": "Die Fensterläden sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 775.0,
+    "y": 389.0,
+    "r": 44.8,
+    "text": "Der Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 474.0,
+    "y": 473.5,
+    "r": 53.9,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 818.5,
+    "y": 811.5,
+    "r": 44.8,
+    "text": "Der Apfel rechts ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 144.0,
+    "y": 819.5,
+    "r": 99.0,
+    "text": "Die blauen Blumen sind rosa.",
+    "op": "color"
+   }
+  ]
  }
 ]
