@@ -5460,5 +5460,299 @@
     "text": "Die blauen Blumen sind rosa."
    }
   ]
+ },
+ {
+  "id": "hof6",
+  "name": "Erntefest auf dem Bauernhof",
+  "file": "tools/quelle/q5.png",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     470,
+     415,
+     690,
+     555
+    ],
+    "select": {
+     "hue": [
+      72,
+      170
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Traktor ist blau."
+   },
+   {
+    "box": [
+     518,
+     568,
+     628,
+     642
+    ],
+    "select": {
+     "hue": [
+      338,
+      20
+     ],
+     "minSat": 0.28
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Schubkarre ist blau."
+   },
+   {
+    "box": [
+     460,
+     710,
+     552,
+     768
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     32,
+     674,
+     100,
+     752
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.06
+    },
+    "text": "Die Katze auf dem Zaun ist grau."
+   },
+   {
+    "box": [
+     183,
+     842,
+     228,
+     892
+    ],
+    "select": {
+     "hue": [
+      36,
+      52
+     ],
+     "minSat": 0.45,
+     "minVal": 0.85
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Das Küken ist blau."
+   },
+   {
+    "box": [
+     1035,
+     92,
+     1090,
+     152
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das Türmchen auf dem Dach ist blau."
+   },
+   {
+    "box": [
+     535,
+     875,
+     572,
+     918
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 85
+    },
+    "text": "Der Apfel vor Fips ist grün."
+   },
+   {
+    "box": [
+     1050,
+     815,
+     1125,
+     905
+    ],
+    "select": {
+     "hue": [
+      15,
+      40
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 100,
+     "satMul": 0.6,
+     "valMul": 0.85
+    },
+    "text": "Der grosse Kürbis rechts ist grün."
+   }
+  ]
+ },
+ {
+  "id": "meer10",
+  "name": "Im Korallenriff",
+  "file": "tools/quelle/q6.png",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     95,
+     488,
+     322,
+     628
+    ],
+    "select": {
+     "hue": [
+      5,
+      40
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der Clownfisch ist blau."
+   },
+   {
+    "box": [
+     108,
+     158,
+     522,
+     392
+    ],
+    "select": {
+     "hue": [
+      45,
+      150
+     ],
+     "minSat": 0.15
+    },
+    "change": {
+     "hue": 28,
+     "satMul": 1.3
+    },
+    "text": "Die Schildkröte ist braun."
+   },
+   {
+    "box": [
+     908,
+     178,
+     1138,
+     302
+    ],
+    "select": {
+     "hue": [
+      35,
+      65
+     ],
+     "minSat": 0.38
+    },
+    "change": {
+     "hue": 330,
+     "satMul": 0.8
+    },
+    "text": "Der Kugelfisch ist rosa."
+   },
+   {
+    "box": [
+     735,
+     775,
+     905,
+     910
+    ],
+    "select": {
+     "hue": [
+      355,
+      22
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 50,
+     "satMul": 1.3
+    },
+    "text": "Der Seestern ist gelb."
+   },
+   {
+    "box": [
+     293,
+     783,
+     357,
+     848
+    ],
+    "select": {
+     "maxSat": 0.14,
+     "minVal": 0.6
+    },
+    "change": {
+     "hue": 45,
+     "sat": 0.65
+    },
+    "text": "Die Perle ist golden."
+   },
+   {
+    "box": [
+     1172,
+     232,
+     1268,
+     485
+    ],
+    "select": {
+     "hue": [
+      60,
+      165
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 0,
+     "satMul": 1.2
+    },
+    "text": "Das Seegras rechts ist rot."
+   }
+  ]
  }
 ]

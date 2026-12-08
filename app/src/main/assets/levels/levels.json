@@ -2351,5 +2351,131 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "hof6",
+  "name": "Erntefest auf dem Bauernhof",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof6_a.jpg",
+  "b": "levels/hof6_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 579.0,
+    "y": 479.0,
+    "r": 83.6,
+    "text": "Der Traktor ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 574.5,
+    "y": 613.0,
+    "r": 44.8,
+    "text": "Die Schubkarre ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 514.0,
+    "y": 736.5,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 65.0,
+    "y": 714.5,
+    "r": 44.8,
+    "text": "Die Katze auf dem Zaun ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 206.0,
+    "y": 864.5,
+    "r": 44.8,
+    "text": "Das Küken ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1064.5,
+    "y": 125.5,
+    "r": 44.8,
+    "text": "Das Türmchen auf dem Dach ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 552.0,
+    "y": 903.5,
+    "r": 44.8,
+    "text": "Der Apfel vor Fips ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1086.1,
+    "y": 862.5,
+    "r": 44.8,
+    "text": "Der grosse Kürbis rechts ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer10",
+  "name": "Im Korallenriff",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer10_a.jpg",
+  "b": "levels/meer10_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 208.5,
+    "y": 560.0,
+    "r": 105.0,
+    "text": "Der Clownfisch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 323.5,
+    "y": 268.0,
+    "r": 140.8,
+    "text": "Die Schildkröte ist braun.",
+    "op": "color"
+   },
+   {
+    "x": 1025.0,
+    "y": 234.5,
+    "r": 105.6,
+    "text": "Der Kugelfisch ist rosa.",
+    "op": "color"
+   },
+   {
+    "x": 816.5,
+    "y": 846.0,
+    "r": 71.0,
+    "text": "Der Seestern ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 325.5,
+    "y": 815.5,
+    "r": 44.8,
+    "text": "Die Perle ist golden.",
+    "op": "color"
+   },
+   {
+    "x": 1220.0,
+    "y": 374.0,
+    "r": 111.1,
+    "text": "Das Seegras rechts ist rot.",
+    "op": "color"
+   }
+  ]
  }
 ]
