@@ -290,8 +290,9 @@ class Stage(context: Context, private val left: SceneView, private val right: Sc
     private var frameW = 0
 
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
-        val w = MeasureSpec.getSize(widthMeasureSpec)
-        val h = MeasureSpec.getSize(heightMeasureSpec)
+        // The pictures go inside the padding: the stage clips to it, which cut off the frames' outer edges.
+        val w = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight
+        val h = MeasureSpec.getSize(heightMeasureSpec) - paddingTop - paddingBottom
         val a = contentWidth((w - gap) / 2, h)
         val b = contentWidth(w, (h - gap) / 2)
         sideBySide = a >= b
@@ -299,21 +300,21 @@ class Stage(context: Context, private val left: SceneView, private val right: Sc
         val spec = MeasureSpec.makeMeasureSpec(frameW, MeasureSpec.EXACTLY)
         left.measure(spec, MeasureSpec.UNSPECIFIED)
         right.measure(spec, MeasureSpec.UNSPECIFIED)
-        setMeasuredDimension(w, h)
+        setMeasuredDimension(MeasureSpec.getSize(widthMeasureSpec), MeasureSpec.getSize(heightMeasureSpec))
     }
 
     override fun onLayout(changed: Boolean, l: Int, t: Int, r: Int, b: Int) {
-        val w = r - l
-        val h = b - t
+        val w = r - l - paddingLeft - paddingRight
+        val h = b - t - paddingTop - paddingBottom
         val fh = left.measuredHeight
         if (sideBySide) {
-            val x0 = (w - 2 * frameW - gap) / 2
-            val y0 = (h - fh) / 2
+            val x0 = paddingLeft + (w - 2 * frameW - gap) / 2
+            val y0 = paddingTop + (h - fh) / 2
             left.layout(x0, y0, x0 + frameW, y0 + fh)
             right.layout(x0 + frameW + gap, y0, x0 + 2 * frameW + gap, y0 + fh)
         } else {
-            val x0 = (w - frameW) / 2
-            val y0 = (h - 2 * fh - gap) / 2
+            val x0 = paddingLeft + (w - frameW) / 2
+            val y0 = paddingTop + (h - 2 * fh - gap) / 2
             left.layout(x0, y0, x0 + frameW, y0 + fh)
             right.layout(x0, y0 + fh + gap, x0 + frameW, y0 + 2 * fh + gap)
         }
