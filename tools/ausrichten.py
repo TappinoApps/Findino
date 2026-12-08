@@ -16,7 +16,7 @@ s=np.hypot(M[0,0],M[1,0]); print('matches',len(m),'inliers',int(inl.sum()),'scal
 # per-region residual: warp old into new and compare
 w=cv2.warpAffine(old,M,(1280,960)); mask=cv2.warpAffine(np.ones(old.shape[:2],np.uint8),M,(1280,960))>0
 d=np.abs(w.astype(int)-new.astype(int)).mean(-1); print('mean abs diff in overlap %.1f'%d[mask].mean())
-cfg=[x for x in json.load(open('/home/user/findino/tools/bilder.json')) if x['id']==lid][0]
+cfg=[x for x in json.load(open('tools/bilder.json')) if x['id']==lid][0]
 for dd in cfg['diffs']:
   x0,y0,x1,y1=dd['box']; pts=np.float32([[x0,y0],[x1,y1]]); t=cv2.transform(pts[None],M)[0]
   nb=[int(round(v)) for v in (t[0,0],t[0,1],t[1,0],t[1,1])]
