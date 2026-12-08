@@ -22,6 +22,10 @@ object Store {
 
     val stickers = ArrayList<Sticker>()
     val best = HashMap<String, Long>()
+
+    /** Stars (1 to 3) of every solved painted picture, and the pictures already opened once (for the «Neu» mark). */
+    val stars = HashMap<String, Int>()
+    val seen = HashSet<String>()
     var age = "mini"
     var story = 0
     var duo = false
@@ -47,6 +51,10 @@ object Store {
             val j = JSONObject(raw)
             stickers.clear()
             j.optJSONArray("stickers")?.let { a -> for (i in 0 until a.length()) stickers.add(Sticker.from(a.getJSONObject(i))) }
+            stars.clear()
+            j.optJSONObject("stars")?.let { b -> b.keys().forEach { stars[it] = b.getInt(it) } }
+            seen.clear()
+            j.optJSONArray("seen")?.let { a -> for (i in 0 until a.length()) seen.add(a.getString(i)) }
             best.clear()
             j.optJSONObject("best")?.let { b -> b.keys().forEach { best[it] = b.getLong(it) } }
             age = j.optString("age", "mini").takeIf { k -> Rules.AGES.any { it.key == k } } ?: "mini"
@@ -75,6 +83,8 @@ object Store {
         val j = JSONObject()
             .put("stickers", JSONArray().apply { stickers.forEach { put(it.toJson()) } })
             .put("best", JSONObject().apply { best.forEach { (k, v) -> put(k, v) } })
+            .put("stars", JSONObject().apply { stars.forEach { (k, v) -> put(k, v) } })
+            .put("seen", JSONArray().apply { seen.forEach { put(it) } })
             .put("age", age)
             .put("story", story)
             .put("mode", if (duo) "duo" else "solo")

@@ -53,6 +53,7 @@ class GameActivity : Screen() {
     private lateinit var leftScene: SceneView
     private lateinit var rightScene: SceneView
     private lateinit var stage: Stage
+    private val zoom = Zoom()
 
     private val handler = Handler(Looper.getMainLooper())
     private val ticker = object : Runnable {
@@ -67,6 +68,7 @@ class GameActivity : Screen() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         buildViews()
+        fullscreen()
         val src = savedInstanceState ?: intent.extras ?: Bundle()
         val resume = savedInstanceState?.getIntegerArrayList(FOUND)
         start(
@@ -113,12 +115,33 @@ class GameActivity : Screen() {
 
     // ---------- Layout ----------
 
+    /** Hides the status and navigation bars while playing; a swipe from the edge brings them back for a moment. */
+    @Suppress("DEPRECATION")
+    private fun fullscreen() {
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            window.setDecorFitsSystemWindows(false)
+            window.insetsController?.let {
+                it.hide(android.view.WindowInsets.Type.systemBars())
+                it.systemBarsBehavior = android.view.WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            }
+        } else {
+            window.decorView.systemUiVisibility = (View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN
+                or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION)
+        }
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus) fullscreen()
+    }
+
     private fun buildViews() {
         val narrow = resources.configuration.screenWidthDp < 560
         val bar = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            setPadding(dp(12), dp(10), dp(12), dp(6))
+            if (narrow) setPadding(dp(8), dp(6), dp(8), dp(2)) else setPadding(dp(12), dp(10), dp(12), dp(6))
         }
         bar.addView(IconButton.back(this) { finish() })
         label = LinearLayout(this).apply {
@@ -157,14 +180,14 @@ class GameActivity : Screen() {
         }
         bar.addView(muteButton)
 
-        leftScene = SceneView(this).apply { onTap = { x, y -> tap(this, x, y) } }
-        rightScene = SceneView(this).apply { onTap = { x, y -> tap(this, x, y) } }
-        stage = Stage(this, leftScene, rightScene).apply { setPadding(dp(12), dp(4), dp(12), dp(4)) }
+        leftScene = SceneView(this, compact = narrow).apply { onTap = { x, y -> tap(this, x, y) }; zoom = this@GameActivity.zoom }
+        rightScene = SceneView(this, compact = narrow).apply { onTap = { x, y -> tap(this, x, y) }; zoom = this@GameActivity.zoom }
+        stage = Stage(this, leftScene, rightScene, compact = narrow).apply { if (narrow) setPadding(dp(4), dp(2), dp(4), dp(2)) else setPadding(dp(12), dp(4), dp(12), dp(4)) }
 
         val foxbar = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            setPadding(dp(12), dp(6), dp(12), dp(12))
+            if (narrow) setPadding(dp(8), dp(2), dp(8), dp(6)) else setPadding(dp(12), dp(6), dp(12), dp(12))
         }
         foxbar.addView(foxView(), lp(dp(if (narrow) 44 else 58), dp(if (narrow) 44 else 58)))
         bubble = Bubble(this).apply { if (narrow) textSize = 15f }
@@ -207,6 +230,8 @@ class GameActivity : Screen() {
         val p = pair
         level = if (p != null) Rules.buildPair(p) else Rules.build(world, a, if (mode == STORY) 500 + chapter * 17 else seed)
 
+        zoom.reset()
+        if (p != null && mode == PAIR && Store.seen.add(p.id)) Store.save()
         found.clear()
         resume?.filter { it in level.diffs.indices }?.let { found.addAll(it) }
         who.clear()
@@ -379,6 +404,7 @@ class GameActivity : Screen() {
             updateHint()
         }
         Sfx.hint()
+        zoom.reset()
         leftScene.showHint(d)
         rightScene.showHint(d)
         val id = if (auto) "hint_auto" else "hint"
@@ -421,6 +447,7 @@ class GameActivity : Screen() {
                 Sticker(o.t, Math.round(o.h).toDouble(), o.sa, o.l, o.d)
             }
         }
+        if (p != null && mode == PAIR && stars > (Store.stars[p.id] ?: 0)) Store.stars[p.id] = stars
         Store.addSticker(sticker)
         var record = ""
         if (a.timer && !coop && (mode == FREE || mode == PAIR)) {

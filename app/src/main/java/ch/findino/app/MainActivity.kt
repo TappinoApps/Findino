@@ -277,39 +277,69 @@ class MainActivity : Screen() {
         pairSection = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         pairSection.addView(h2("Gemalte Suchbilder"))
         pairGrid = Grid(this, 210, 3, dp(if (narrow) 8 else 14))
-        pairSection.addView(pairGrid, lp(MATCH, WRAP))
         column.addView(pairSection, lp(MATCH, WRAP))
     }
 
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum). */
+    private fun pairWorld(id: String) = when {
+        id.startsWith("meer") -> "Meer"
+        id.startsWith("all") -> "Weltraum"
+        else -> "Bauernhof & Alpen"
+    }
+
     private var shownPairs: List<PairLevel>? = null
+    private var shownState = ""
 
     private fun renderPairs() {
         val age = Store.ageLevel
         val all = Rules.pairs(this)
         val list = all.filter { Rules.pairFits(it, age) }
         pairSection.visibility = if (list.isEmpty()) View.GONE else View.VISIBLE
-        if (list == shownPairs) return
+        val state = list.joinToString { "${it.id}:${Store.stars[it.id] ?: 0}:${it.id in Store.seen}" }
+        if (list == shownPairs && state == shownState) return
         shownPairs = list
-        pairGrid.removeAllViews()
-        for (p in list) {
-            val img = ImageView(this).apply {
-                scaleType = ImageView.ScaleType.CENTER_CROP
-                adjustViewBounds = false
-                roundCornersOf(this, dpf(if (narrow) 10f else 15f))
-            }
-            Thread {
-                val bmp = assetBitmap(p.a, 4)
-                img.post { img.setImageBitmap(bmp) }
-            }.start()
-            val holder = AspectFrame(this, 16f / 9f).apply { addView(img) }
-            val c = card(holder, p.name, "Los!") {
-                play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.PAIR).putExtra(GameActivity.PAIR_ID, p.id))
-            }
-            c.addView(text("${p.diffs.size} Unterschiede", if (narrow) 12f else 14f, Look.BOLD).apply {
-                alpha = 0.7f
-                setPadding(dp(4), 0, 0, 0)
+        shownState = state
+        while (pairSection.childCount > 1) pairSection.removeViewAt(1)
+        val cardW = dp(if (narrow) 170 else 230)
+        for ((worldName, group) in list.groupBy { pairWorld(it.id) }) {
+            val solved = group.count { (Store.stars[it.id] ?: 0) > 0 }
+            pairSection.addView(text("$worldName  ·  $solved von ${group.size} gelöst", if (narrow) 15f else 17f, Look.HEAVY).apply {
+                setPadding(dp(4), dp(10), 0, dp(4))
             })
-            pairGrid.addView(c)
+            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, 0, dp(8), dp(6)) }
+            // Unsolved first, new ones at the very front, so the next picture is always in view.
+            val ordered = group.sortedWith(compareBy({ (Store.stars[it.id] ?: 0) > 0 }, { it.id in Store.seen }))
+            for (p in ordered) {
+                val img = ImageView(this).apply {
+                    scaleType = ImageView.ScaleType.CENTER_CROP
+                    adjustViewBounds = false
+                    roundCornersOf(this, dpf(if (narrow) 10f else 15f))
+                }
+                Thread {
+                    val bmp = assetBitmap(p.a, 4)
+                    img.post { img.setImageBitmap(bmp) }
+                }.start()
+                val holder = AspectFrame(this, 16f / 9f).apply { addView(img) }
+                val c = card(holder, p.name, "Los!") {
+                    play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.PAIR).putExtra(GameActivity.PAIR_ID, p.id))
+                }
+                val st = Store.stars[p.id] ?: 0
+                val info = when {
+                    st > 0 -> "★".repeat(st) + "☆".repeat(3 - st)
+                    p.id !in Store.seen -> "Neu!"
+                    else -> "${p.diffs.size} Unterschiede"
+                }
+                c.addView(text(info, if (narrow) 13f else 15f, Look.HEAVY, if (st > 0) rgb("#e8a200") else if (p.id !in Store.seen) Look.MARK else Look.ink).apply {
+                    alpha = if (st > 0 || p.id !in Store.seen) 1f else 0.7f
+                    setPadding(dp(4), 0, 0, 0)
+                })
+                row.addView(c, lp(cardW, WRAP).apply { rightMargin = dp(if (narrow) 8 else 14) })
+            }
+            pairSection.addView(android.widget.HorizontalScrollView(this).apply {
+                isHorizontalScrollBarEnabled = false
+                clipToPadding = false
+                addView(row)
+            }, lp(MATCH, WRAP))
         }
     }
 
