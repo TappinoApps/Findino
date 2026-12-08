@@ -136,7 +136,7 @@
   "id": "meer1",
   "name": "Unterwasser",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer1_a.jpg",
   "b": "levels/meer1_b.jpg",
   "ages": [
@@ -145,43 +145,43 @@
   ],
   "diffs": [
    {
-    "x": 1086.0,
-    "y": 338.0,
-    "r": 88.0,
+    "x": 1086.5,
+    "y": 431.5,
+    "r": 85.2,
     "text": "Der Oktopus ist lila.",
     "op": "color"
    },
    {
-    "x": 238.0,
-    "y": 466.5,
-    "r": 117.7,
+    "x": 238.5,
+    "y": 558.0,
+    "r": 117.2,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    },
    {
     "x": 413.5,
-    "y": 557.5,
+    "y": 651.1,
     "r": 76.4,
     "text": "Die Krabbe ist grün.",
     "op": "color"
    },
    {
     "x": 1030.8,
-    "y": 548.0,
+    "y": 641.0,
     "r": 58.1,
     "text": "Der Seestern ist lila.",
     "op": "color"
    },
    {
-    "x": 910.5,
-    "y": 254.0,
-    "r": 60.5,
+    "x": 910.6,
+    "y": 348.5,
+    "r": 60.0,
     "text": "Das Seepferdchen ist rosa.",
     "op": "color"
    },
    {
-    "x": 403.5,
-    "y": 238.5,
+    "x": 404.5,
+    "y": 331.0,
     "r": 44.8,
     "text": "Ein Clownfisch fehlt.",
     "op": "remove"
@@ -325,7 +325,7 @@
   "id": "meer2",
   "name": "Korallenriff",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer2_a.jpg",
   "b": "levels/meer2_b.jpg",
   "ages": [
@@ -334,65 +334,65 @@
   ],
   "diffs": [
    {
-    "x": 585.5,
-    "y": 252.5,
-    "r": 52.3,
+    "x": 586.5,
+    "y": 353.5,
+    "r": 50.1,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
     "x": 124.5,
-    "y": 397.0,
+    "y": 498.0,
     "r": 44.8,
     "text": "Ein Clownfisch ist lila.",
     "op": "color"
    },
    {
-    "x": 883.0,
-    "y": 335.5,
-    "r": 75.4,
+    "x": 884.5,
+    "y": 437.0,
+    "r": 75.9,
     "text": "Das Seepferdchen ist rosa.",
     "op": "color"
    },
    {
-    "x": 984.0,
-    "y": 65.8,
-    "r": 60.5,
+    "x": 983.0,
+    "y": 167.5,
+    "r": 53.9,
     "text": "Die Qualle ist blau.",
     "op": "color"
    },
    {
     "x": 443.5,
-    "y": 651.5,
+    "y": 752.2,
     "r": 85.2,
     "text": "Der Seestern ist blau.",
     "op": "color"
    },
    {
-    "x": 1184.0,
-    "y": 467.5,
+    "x": 1183.5,
+    "y": 568.5,
     "r": 44.8,
     "text": "Die Krone ist silbern.",
     "op": "color"
    },
    {
-    "x": 847.0,
-    "y": 560.9,
-    "r": 100.1,
+    "x": 846.5,
+    "y": 662.0,
+    "r": 99.6,
     "text": "Die Krabbe ist lila.",
     "op": "color"
    },
    {
-    "x": 215.0,
-    "y": 132.5,
+    "x": 219.5,
+    "y": 228.5,
     "r": 140.8,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    },
    {
     "x": 1146.0,
-    "y": 232.5,
-    "r": 135.3,
+    "y": 333.5,
+    "r": 136.4,
     "text": "Der Tintenfisch ist rosa.",
     "op": "color"
    }
@@ -788,7 +788,7 @@
   "id": "alp2",
   "name": "Wochenmarkt",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp2_a.jpg",
   "b": "levels/alp2_b.jpg",
   "ages": [
@@ -797,64 +797,64 @@
   ],
   "diffs": [
    {
-    "x": 685.5,
-    "y": 688.0,
+    "x": 686.5,
+    "y": 858.0,
     "r": 44.8,
     "text": "Die Tomaten sind gelb.",
     "op": "color"
    },
    {
-    "x": 578.0,
-    "y": 341.6,
+    "x": 577.7,
+    "y": 512.5,
     "r": 44.8,
     "text": "Ein Ballon ist lila.",
     "op": "color"
    },
    {
-    "x": 961.7,
-    "y": 449.5,
+    "x": 961.0,
+    "y": 619.5,
     "r": 44.8,
     "text": "Das Buch der Eule ist rot.",
     "op": "color"
    },
    {
     "x": 236.5,
-    "y": 362.5,
+    "y": 532.0,
     "r": 131.5,
     "text": "Ein Sonnendach ist grün gestreift.",
     "op": "color"
    },
    {
     "x": 961.0,
-    "y": 354.5,
-    "r": 83.6,
+    "y": 524.0,
+    "r": 85.8,
     "text": "Ein Sonnendach ist orange gestreift.",
     "op": "color"
    },
    {
-    "x": 522.0,
-    "y": 536.5,
+    "x": 522.5,
+    "y": 706.6,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 832.0,
-    "y": 642.5,
+    "x": 831.5,
+    "y": 811.0,
     "r": 44.8,
     "text": "Die Karotten sind lila.",
     "op": "color"
    },
    {
-    "x": 944.3,
-    "y": 666.5,
-    "r": 51.3,
+    "x": 943.0,
+    "y": 836.5,
+    "r": 51.7,
     "text": "Die Kohlköpfe sind rot.",
     "op": "color"
    },
    {
     "x": 437.5,
-    "y": 46.5,
+    "y": 216.0,
     "r": 64.4,
     "text": "Eine Wolke fehlt.",
     "op": "remove"
@@ -865,7 +865,7 @@
   "id": "meer3",
   "name": "Am Strand",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer3_a.jpg",
   "b": "levels/meer3_b.jpg",
   "ages": [
@@ -875,43 +875,43 @@
   "diffs": [
    {
     "x": 425.5,
-    "y": 591.5,
-    "r": 67.6,
+    "y": 669.5,
+    "r": 68.8,
     "text": "Der Fisch ist gelb.",
     "op": "color"
    },
    {
     "x": 145.5,
-    "y": 264.5,
+    "y": 342.5,
     "r": 44.8,
     "text": "Der Eimer ist blau.",
     "op": "color"
    },
    {
-    "x": 307.0,
-    "y": 463.5,
-    "r": 102.3,
+    "x": 306.5,
+    "y": 542.0,
+    "r": 101.8,
     "text": "Die Schildkröte ist orange.",
     "op": "color"
    },
    {
-    "x": 157.5,
-    "y": 593.5,
-    "r": 74.2,
+    "x": 155.5,
+    "y": 671.0,
+    "r": 74.8,
     "text": "Das Seepferdchen ist rosa.",
     "op": "color"
    },
    {
-    "x": 547.5,
-    "y": 162.5,
-    "r": 51.2,
+    "x": 544.5,
+    "y": 241.5,
+    "r": 53.4,
     "text": "Der Leuchtturm ist blau gestreift.",
     "op": "color"
    },
    {
-    "x": 383.0,
-    "y": 92.5,
-    "r": 84.7,
+    "x": 383.5,
+    "y": 169.5,
+    "r": 85.2,
     "text": "Eine Wolke fehlt.",
     "op": "remove"
    }
@@ -1131,7 +1131,7 @@
   "id": "alp3",
   "name": "Winter auf der Alp",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp3_a.jpg",
   "b": "levels/alp3_b.jpg",
   "ages": [
@@ -1141,42 +1141,42 @@
   "diffs": [
    {
     "x": 473.5,
-    "y": 471.5,
+    "y": 551.5,
     "r": 73.2,
     "text": "Der Schal ist blau.",
     "op": "color"
    },
    {
-    "x": 647.6,
-    "y": 414.5,
+    "x": 648.0,
+    "y": 495.3,
     "r": 44.8,
     "text": "Die Nase vom Schneemann ist grün.",
     "op": "color"
    },
    {
-    "x": 691.5,
-    "y": 349.0,
-    "r": 45.7,
+    "x": 691.0,
+    "y": 433.0,
+    "r": 45.1,
     "text": "Die Mütze vom Schneemann ist rot.",
     "op": "color"
    },
    {
     "x": 897.5,
-    "y": 507.0,
+    "y": 586.5,
     "r": 44.8,
     "text": "Der Vogel hat eine blaue Brust.",
     "op": "color"
    },
    {
-    "x": 841.5,
-    "y": 614.0,
+    "x": 840.0,
+    "y": 694.0,
     "r": 140.8,
     "text": "Der Schlitten ist rot.",
     "op": "color"
    },
    {
     "x": 843.5,
-    "y": 95.0,
+    "y": 175.0,
     "r": 105.0,
     "text": "Die Wolke fehlt.",
     "op": "remove"
@@ -1187,7 +1187,7 @@
   "id": "alp4",
   "name": "Jahrmarkt",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp4_a.jpg",
   "b": "levels/alp4_b.jpg",
   "ages": [
@@ -1196,65 +1196,65 @@
   ],
   "diffs": [
    {
-    "x": 874.0,
-    "y": 457.5,
-    "r": 55.0,
+    "x": 874.5,
+    "y": 579.5,
+    "r": 54.4,
     "text": "Die Lokomotive ist grün.",
     "op": "color"
    },
    {
-    "x": 1018.5,
-    "y": 559.4,
+    "x": 1019.5,
+    "y": 679.5,
     "r": 44.8,
     "text": "Das Akkordeon ist blau.",
     "op": "color"
    },
    {
-    "x": 573.0,
-    "y": 326.0,
-    "r": 107.8,
+    "x": 572.0,
+    "y": 448.0,
+    "r": 106.7,
     "text": "Ein Sonnendach ist grün gestreift.",
     "op": "color"
    },
    {
-    "x": 214.0,
-    "y": 440.0,
+    "x": 215.0,
+    "y": 561.5,
     "r": 44.8,
     "text": "Die rosa Zuckerwatte ist gelb.",
     "op": "color"
    },
    {
     "x": 522.5,
-    "y": 537.0,
+    "y": 659.0,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 188.0,
-    "y": 641.0,
+    "x": 189.0,
+    "y": 763.0,
     "r": 84.7,
     "text": "Die Bank ist blau.",
     "op": "color"
    },
    {
-    "x": 1064.0,
-    "y": 185.0,
-    "r": 75.9,
+    "x": 1064.5,
+    "y": 306.0,
+    "r": 76.4,
     "text": "Das Karussell hat ein blaues Dach.",
     "op": "color"
    },
    {
-    "x": 818.5,
-    "y": 292.1,
+    "x": 812.1,
+    "y": 415.5,
     "r": 44.8,
     "text": "Die grünen Ballone sind lila.",
     "op": "color"
    },
    {
-    "x": 723.5,
-    "y": 646.1,
-    "r": 57.8,
+    "x": 723.0,
+    "y": 768.0,
+    "r": 58.3,
     "text": "Der Koffer ist rot.",
     "op": "color"
    }
@@ -1264,7 +1264,7 @@
   "id": "meer5",
   "name": "Im Aquarium",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/meer5_a.jpg",
   "b": "levels/meer5_b.jpg",
   "ages": [
@@ -1273,44 +1273,44 @@
   ],
   "diffs": [
    {
-    "x": 337.4,
-    "y": 91.0,
-    "r": 52.3,
+    "x": 337.0,
+    "y": 226.0,
+    "r": 52.8,
     "text": "Die Ente ist rosa.",
     "op": "color"
    },
    {
-    "x": 233.0,
-    "y": 247.5,
-    "r": 82.5,
+    "x": 232.5,
+    "y": 381.5,
+    "r": 83.1,
     "text": "Der Clownfisch ist blau.",
     "op": "color"
    },
    {
-    "x": 884.0,
-    "y": 236.0,
-    "r": 79.2,
+    "x": 882.0,
+    "y": 370.5,
+    "r": 78.6,
     "text": "Die Qualle fehlt.",
     "op": "remove"
    },
    {
-    "x": 1104.5,
-    "y": 205.0,
-    "r": 64.4,
+    "x": 1104.0,
+    "y": 340.0,
+    "r": 64.9,
     "text": "Der blaue Fisch ist rot.",
     "op": "color"
    },
    {
-    "x": 1062.0,
-    "y": 353.5,
-    "r": 76.4,
+    "x": 1061.5,
+    "y": 486.5,
+    "r": 75.4,
     "text": "Das Seepferdchen ist grün.",
     "op": "color"
    },
    {
-    "x": 238.0,
-    "y": 462.0,
-    "r": 116.6,
+    "x": 237.5,
+    "y": 595.0,
+    "r": 116.0,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    }
@@ -1586,7 +1586,7 @@
   "id": "alp5",
   "name": "Bergbahnhof",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp5_a.jpg",
   "b": "levels/alp5_b.jpg",
   "ages": [
@@ -1596,56 +1596,56 @@
   "diffs": [
    {
     "x": 701.0,
-    "y": 408.5,
+    "y": 492.0,
     "r": 140.8,
     "text": "Die Wagen sind blau.",
     "op": "color"
    },
    {
-    "x": 1025.5,
-    "y": 198.0,
+    "x": 1023.0,
+    "y": 278.8,
     "r": 140.8,
     "text": "Die Gondeln sind gelb.",
     "op": "color"
    },
    {
-    "x": 224.0,
-    "y": 380.5,
-    "r": 91.3,
+    "x": 227.0,
+    "y": 464.5,
+    "r": 88.0,
     "text": "Das Kiosk-Dach ist grün gestreift.",
     "op": "color"
    },
    {
-    "x": 192.5,
-    "y": 644.5,
-    "r": 90.8,
+    "x": 191.0,
+    "y": 727.5,
+    "r": 89.1,
     "text": "Die Bank vorne ist blau.",
     "op": "color"
    },
    {
     "x": 1207.5,
-    "y": 484.5,
+    "y": 568.0,
     "r": 46.8,
     "text": "Die Bank hinten ist grün.",
     "op": "color"
    },
    {
-    "x": 47.0,
-    "y": 406.9,
+    "x": 46.0,
+    "y": 495.0,
     "r": 44.8,
     "text": "Die Glocke ist silbern.",
     "op": "color"
    },
    {
-    "x": 522.5,
-    "y": 536.5,
+    "x": 523.0,
+    "y": 620.0,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 339.5,
-    "y": 540.9,
+    "x": 338.7,
+    "y": 624.7,
     "r": 44.8,
     "text": "Der Schal der Gans ist blau.",
     "op": "color"
@@ -1712,7 +1712,7 @@
   "id": "alp6",
   "name": "Am Bergsee",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp6_a.jpg",
   "b": "levels/alp6_b.jpg",
   "ages": [
@@ -1721,43 +1721,43 @@
   ],
   "diffs": [
    {
-    "x": 454.5,
-    "y": 599.5,
-    "r": 128.2,
+    "x": 453.5,
+    "y": 709.5,
+    "r": 129.2,
     "text": "Das Boot ist blau.",
     "op": "color"
    },
    {
     "x": 1112.5,
-    "y": 299.5,
-    "r": 115.0,
+    "y": 421.0,
+    "r": 109.4,
     "text": "Das Zelt ist rot.",
     "op": "color"
    },
    {
-    "x": 870.5,
-    "y": 474.0,
+    "x": 870.0,
+    "y": 596.0,
     "r": 44.8,
     "text": "Das Entlein ist blau.",
     "op": "color"
    },
    {
-    "x": 297.0,
-    "y": 262.0,
-    "r": 45.1,
+    "x": 295.5,
+    "y": 384.0,
+    "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 820.0,
-    "y": 88.6,
+    "x": 820.1,
+    "y": 210.5,
     "r": 140.8,
     "text": "Die Wolke fehlt.",
     "op": "remove"
    },
    {
     "x": 1193.5,
-    "y": 393.2,
+    "y": 515.5,
     "r": 44.8,
     "text": "Das Feuer ist blau.",
     "op": "color"
