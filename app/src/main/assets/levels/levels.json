@@ -1901,7 +1901,7 @@
   "id": "hof4",
   "name": "Bauernhof-Fest",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/hof4_a.jpg",
   "b": "levels/hof4_b.jpg",
   "ages": [
@@ -1910,64 +1910,64 @@
   ],
   "diffs": [
    {
-    "x": 389.5,
-    "y": 340.0,
-    "r": 79.8,
+    "x": 392.0,
+    "y": 481.2,
+    "r": 80.3,
     "text": "Der Traktor ist blau.",
     "op": "color"
    },
    {
-    "x": 856.0,
-    "y": 454.5,
-    "r": 54.4,
+    "x": 855.5,
+    "y": 596.0,
+    "r": 55.0,
     "text": "Das Schwein ist lila.",
     "op": "color"
    },
    {
-    "x": 544.0,
-    "y": 448.5,
+    "x": 543.0,
+    "y": 591.0,
     "r": 44.8,
     "text": "Die Schubkarre ist blau.",
     "op": "color"
    },
    {
-    "x": 480.0,
-    "y": 70.0,
+    "x": 477.5,
+    "y": 211.5,
     "r": 44.8,
     "text": "Der Mond ist blau.",
     "op": "color"
    },
    {
-    "x": 92.5,
-    "y": 320.0,
+    "x": 94.5,
+    "y": 460.5,
     "r": 44.8,
     "text": "Ein Ballon ist grün.",
     "op": "color"
    },
    {
-    "x": 522.7,
-    "y": 537.5,
+    "x": 522.5,
+    "y": 678.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 1032.5,
-    "y": 441.5,
-    "r": 76.4,
+    "x": 1033.0,
+    "y": 583.0,
+    "r": 77.0,
     "text": "Das Pferd ist grau.",
     "op": "color"
    },
    {
-    "x": 1057.0,
-    "y": 350.5,
+    "x": 1056.5,
+    "y": 492.0,
     "r": 44.8,
     "text": "Die Trommel ist blau.",
     "op": "color"
    },
    {
-    "x": 556.5,
-    "y": 688.5,
+    "x": 557.0,
+    "y": 829.0,
     "r": 44.8,
     "text": "Der Apfel am Boden ist grün.",
     "op": "color"
