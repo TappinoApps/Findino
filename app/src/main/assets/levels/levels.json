@@ -3,7 +3,7 @@
   "id": "hof1",
   "name": "Bauernhof",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/hof1_a.jpg",
   "b": "levels/hof1_b.jpg",
   "ages": [
@@ -12,44 +12,44 @@
   ],
   "diffs": [
    {
-    "x": 453.5,
-    "y": 141.5,
+    "x": 446.5,
+    "y": 262.5,
     "r": 140.8,
     "text": "Die Äpfel sind gelb.",
     "op": "color"
    },
    {
     "x": 1082.5,
-    "y": 564.5,
+    "y": 683.5,
     "r": 107.3,
     "text": "Das Schwein ist blau.",
     "op": "color"
    },
    {
-    "x": 624.0,
-    "y": 390.5,
-    "r": 50.6,
+    "x": 624.5,
+    "y": 510.5,
+    "r": 50.1,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 134.5,
-    "y": 189.5,
+    "x": 138.5,
+    "y": 307.5,
     "r": 140.8,
     "text": "Die Scheune ist blau.",
     "op": "color"
    },
    {
-    "x": 714.5,
-    "y": 70.0,
-    "r": 55.6,
+    "x": 713.5,
+    "y": 190.5,
+    "r": 56.6,
     "text": "Eine Wolke fehlt.",
     "op": "remove"
    },
    {
-    "x": 1110.0,
-    "y": 173.5,
-    "r": 105.6,
+    "x": 1111.0,
+    "y": 297.0,
+    "r": 112.2,
     "text": "Die Blumen am Balkon sind blau.",
     "op": "color"
    }
