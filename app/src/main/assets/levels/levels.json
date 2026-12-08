@@ -59,7 +59,7 @@
   "id": "alp1",
   "name": "Alpdorf",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/alp1_a.jpg",
   "b": "levels/alp1_b.jpg",
   "ages": [
@@ -68,64 +68,64 @@
   ],
   "diffs": [
    {
-    "x": 561.0,
-    "y": 343.0,
+    "x": 560.0,
+    "y": 505.0,
     "r": 44.8,
     "text": "Fips' Mütze ist blau.",
     "op": "color"
    },
    {
-    "x": 271.5,
-    "y": 222.5,
-    "r": 57.8,
+    "x": 271.0,
+    "y": 384.5,
+    "r": 58.3,
     "text": "Die Fensterläden sind rot.",
     "op": "color"
    },
    {
-    "x": 176.5,
-    "y": 571.5,
+    "x": 176.0,
+    "y": 736.0,
     "r": 44.8,
     "text": "Das Küken ist blau.",
     "op": "color"
    },
    {
-    "x": 958.0,
-    "y": 226.5,
+    "x": 953.1,
+    "y": 390.5,
     "r": 71.0,
     "text": "Die Ziege hat graue Flecken.",
     "op": "color"
    },
    {
-    "x": 531.0,
-    "y": 50.5,
-    "r": 68.2,
+    "x": 527.0,
+    "y": 212.2,
+    "r": 63.8,
     "text": "Eine Wolke fehlt.",
     "op": "remove"
    },
    {
-    "x": 695.5,
-    "y": 395.5,
+    "x": 694.5,
+    "y": 558.5,
     "r": 44.8,
     "text": "Die Blumen im Topf sind gelb.",
     "op": "color"
    },
    {
-    "x": 74.0,
-    "y": 40.0,
+    "x": 73.8,
+    "y": 199.7,
     "r": 44.8,
     "text": "Ein Apfel ist grün.",
     "op": "color"
    },
    {
-    "x": 198.0,
-    "y": 364.0,
+    "x": 199.0,
+    "y": 527.5,
     "r": 44.8,
     "text": "Die Kuhglocke ist silbern.",
     "op": "color"
    },
    {
-    "x": 335.3,
-    "y": 125.5,
+    "x": 335.5,
+    "y": 288.6,
     "r": 44.8,
     "text": "Die Balkonblumen sind blau.",
     "op": "color"
@@ -2111,7 +2111,7 @@
   "id": "hof5",
   "name": "Spielplatz",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/hof5_a.jpg",
   "b": "levels/hof5_b.jpg",
   "ages": [
@@ -2120,44 +2120,44 @@
   ],
   "diffs": [
    {
-    "x": 385.5,
-    "y": 340.0,
-    "r": 121.6,
+    "x": 383.5,
+    "y": 451.5,
+    "r": 124.8,
     "text": "Die Rutsche ist blau.",
     "op": "color"
    },
    {
     "x": 322.5,
-    "y": 630.5,
+    "y": 743.0,
     "r": 44.8,
     "text": "Der Ball ist rot.",
     "op": "color"
    },
    {
-    "x": 925.0,
-    "y": 551.5,
+    "x": 924.5,
+    "y": 662.0,
     "r": 44.8,
     "text": "Der Eimer ist grün.",
     "op": "color"
    },
    {
-    "x": 1032.5,
-    "y": 541.0,
+    "x": 1032.0,
+    "y": 652.0,
     "r": 44.8,
     "text": "Die Schaufel ist blau.",
     "op": "color"
    },
    {
     "x": 611.0,
-    "y": 438.5,
+    "y": 549.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 799.5,
-    "y": 492.2,
-    "r": 104.0,
+    "x": 798.5,
+    "y": 603.5,
+    "r": 105.0,
     "text": "Die Wippe hat gelbe Sitze.",
     "op": "color"
    }
