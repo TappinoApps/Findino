@@ -402,7 +402,7 @@
   "id": "k1",
   "name": "Die Zauberkamera",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k1_a.jpg",
   "b": "levels/k1_b.jpg",
   "ages": [
@@ -411,42 +411,42 @@
   "diffs": [
    {
     "x": 191.5,
-    "y": 491.5,
+    "y": 637.5,
     "r": 47.8,
     "text": "Der Eimer ist blau.",
     "op": "color"
    },
    {
-    "x": 203.5,
-    "y": 243.0,
-    "r": 72.1,
+    "x": 204.5,
+    "y": 388.0,
+    "r": 73.2,
     "text": "Die Scheune ist grün.",
     "op": "color"
    },
    {
-    "x": 506.5,
-    "y": 312.5,
-    "r": 46.8,
+    "x": 505.1,
+    "y": 457.5,
+    "r": 46.1,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 757.5,
-    "y": 618.5,
-    "r": 69.9,
+    "x": 759.0,
+    "y": 764.0,
+    "r": 68.2,
     "text": "Die Giesskanne ist gelb.",
     "op": "color"
    },
    {
-    "x": 940.5,
-    "y": 575.0,
+    "x": 941.0,
+    "y": 720.9,
     "r": 44.8,
     "text": "Ein Schmetterling ist lila.",
     "op": "color"
    },
    {
     "x": 1019.0,
-    "y": 606.0,
+    "y": 751.5,
     "r": 44.8,
     "text": "Die Mohnblume ist blau.",
     "op": "color"
@@ -457,7 +457,7 @@
   "id": "k2",
   "name": "Am Abend",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k2_a.jpg",
   "b": "levels/k2_b.jpg",
   "ages": [
@@ -465,44 +465,44 @@
   ],
   "diffs": [
    {
-    "x": 386.0,
-    "y": 339.5,
+    "x": 388.0,
+    "y": 440.0,
     "r": 85.8,
     "text": "Der Traktor ist blau.",
     "op": "color"
    },
    {
     "x": 1141.5,
-    "y": 327.0,
+    "y": 428.0,
     "r": 44.8,
     "text": "Die Lampe an der Scheune leuchtet blau.",
     "op": "color"
    },
    {
-    "x": 593.0,
-    "y": 387.5,
+    "x": 592.5,
+    "y": 487.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 1038.0,
-    "y": 498.5,
+    "x": 1037.5,
+    "y": 599.5,
     "r": 61.0,
     "text": "Ein Huhn ist blau.",
     "op": "color"
    },
    {
     "x": 824.5,
-    "y": 477.0,
-    "r": 94.0,
+    "y": 578.0,
+    "r": 94.1,
     "text": "Das Brunnendach ist grün.",
     "op": "color"
    },
    {
-    "x": 1007.0,
-    "y": 182.0,
-    "r": 77.0,
+    "x": 1006.5,
+    "y": 283.0,
+    "r": 76.4,
     "text": "Die Fensterläden sind blau.",
     "op": "color"
    }
@@ -512,7 +512,7 @@
   "id": "k3",
   "name": "Bei den Krabben",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k3_a.jpg",
   "b": "levels/k3_b.jpg",
   "ages": [
@@ -520,44 +520,44 @@
   ],
   "diffs": [
    {
-    "x": 341.5,
-    "y": 247.5,
-    "r": 66.6,
+    "x": 341.0,
+    "y": 295.5,
+    "r": 67.1,
     "text": "Der gelbe Fisch fehlt.",
     "op": "remove"
    },
    {
-    "x": 263.5,
-    "y": 473.0,
-    "r": 127.0,
+    "x": 263.0,
+    "y": 521.5,
+    "r": 126.5,
     "text": "Die grosse Krabbe ist lila.",
     "op": "color"
    },
    {
-    "x": 974.0,
-    "y": 444.5,
+    "x": 973.5,
+    "y": 492.5,
     "r": 44.8,
     "text": "Der Seeigel ist grün.",
     "op": "color"
    },
    {
-    "x": 905.5,
-    "y": 500.0,
+    "x": 906.0,
+    "y": 549.0,
     "r": 44.8,
     "text": "Die Fahne ist rot.",
     "op": "color"
    },
    {
-    "x": 559.0,
-    "y": 644.0,
-    "r": 51.7,
+    "x": 557.5,
+    "y": 693.0,
+    "r": 52.3,
     "text": "Die Muschel ist blau.",
     "op": "color"
    },
    {
-    "x": 617.6,
-    "y": 286.5,
-    "r": 50.0,
+    "x": 619.0,
+    "y": 335.0,
+    "r": 48.4,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    }
@@ -567,7 +567,7 @@
   "id": "k4",
   "name": "Die grosse Blase",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k4_a.jpg",
   "b": "levels/k4_b.jpg",
   "ages": [
@@ -576,42 +576,42 @@
   "diffs": [
    {
     "x": 523.5,
-    "y": 253.0,
-    "r": 71.5,
+    "y": 362.0,
+    "r": 72.6,
     "text": "Die Qualle fehlt.",
     "op": "remove"
    },
    {
-    "x": 226.0,
-    "y": 456.0,
-    "r": 106.7,
+    "x": 224.0,
+    "y": 565.5,
+    "r": 108.9,
     "text": "Die Schildkröte ist blau.",
     "op": "color"
    },
    {
     "x": 1072.5,
-    "y": 605.0,
+    "y": 715.0,
     "r": 62.2,
     "text": "Der Seestern ist lila.",
     "op": "color"
    },
    {
-    "x": 1190.5,
-    "y": 376.5,
+    "x": 1190.0,
+    "y": 486.5,
     "r": 75.4,
     "text": "Das Seegras ist orange.",
     "op": "color"
    },
    {
-    "x": 538.0,
-    "y": 410.0,
+    "x": 541.4,
+    "y": 518.5,
     "r": 44.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
     "x": 666.5,
-    "y": 150.5,
+    "y": 259.5,
     "r": 44.8,
     "text": "Eine Blase fehlt.",
     "op": "remove"
@@ -622,7 +622,7 @@
   "id": "k5",
   "name": "Das Marsmännchen",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k5_a.jpg",
   "b": "levels/k5_b.jpg",
   "ages": [
@@ -630,44 +630,44 @@
   ],
   "diffs": [
    {
-    "x": 430.5,
-    "y": 69.5,
+    "x": 429.5,
+    "y": 168.0,
     "r": 44.8,
     "text": "Ein Mond fehlt.",
     "op": "remove"
    },
    {
     "x": 781.5,
-    "y": 481.5,
+    "y": 579.0,
     "r": 140.8,
     "text": "Das Marsmännchen ist blau.",
     "op": "color"
    },
    {
     "x": 1155.5,
-    "y": 227.0,
-    "r": 107.8,
+    "y": 325.5,
+    "r": 108.4,
     "text": "Die Rakete ist blau.",
     "op": "color"
    },
    {
-    "x": 1020.5,
-    "y": 350.5,
-    "r": 45.7,
+    "x": 1020.8,
+    "y": 449.0,
+    "r": 45.3,
     "text": "Die Kuppel vom Ufo ist rosa.",
     "op": "color"
    },
    {
-    "x": 174.3,
-    "y": 328.0,
-    "r": 106.3,
+    "x": 172.8,
+    "y": 427.5,
+    "r": 105.8,
     "text": "Die Fenster leuchten blau.",
     "op": "color"
    },
    {
-    "x": 534.0,
-    "y": 295.0,
-    "r": 49.5,
+    "x": 533.0,
+    "y": 393.0,
+    "r": 47.3,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    }
@@ -677,7 +677,7 @@
   "id": "k6",
   "name": "Hinter dem Mond",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/k6_a.jpg",
   "b": "levels/k6_b.jpg",
   "ages": [
@@ -686,42 +686,42 @@
   "diffs": [
    {
     "x": 1116.5,
-    "y": 138.0,
+    "y": 225.0,
     "r": 95.2,
     "text": "Der Ringplanet ist grün.",
     "op": "color"
    },
    {
     "x": 136.0,
-    "y": 434.0,
-    "r": 101.2,
+    "y": 521.5,
+    "r": 102.8,
     "text": "Die Rakete ist blau.",
     "op": "color"
    },
    {
-    "x": 1012.5,
-    "y": 576.0,
+    "x": 1013.0,
+    "y": 663.5,
     "r": 44.8,
     "text": "Die Thermoskanne ist grün.",
     "op": "color"
    },
    {
-    "x": 972.0,
-    "y": 621.5,
-    "r": 136.4,
+    "x": 971.5,
+    "y": 709.0,
+    "r": 138.0,
     "text": "Die Decke ist blau kariert.",
     "op": "color"
    },
    {
     "x": 901.5,
-    "y": 226.5,
-    "r": 47.8,
+    "y": 314.0,
+    "r": 48.4,
     "text": "Der Stern ist rosa.",
     "op": "color"
    },
    {
-    "x": 305.5,
-    "y": 534.5,
+    "x": 309.5,
+    "y": 621.5,
     "r": 44.8,
     "text": "Die Fahne ist rot.",
     "op": "color"
