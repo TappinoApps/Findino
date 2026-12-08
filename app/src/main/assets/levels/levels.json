@@ -1530,7 +1530,7 @@
   "id": "hof3",
   "name": "Herbstwald",
   "w": 1280,
-  "h": 720,
+  "h": 960,
   "a": "levels/hof3_a.jpg",
   "b": "levels/hof3_b.jpg",
   "ages": [
@@ -1539,44 +1539,44 @@
   ],
   "diffs": [
    {
-    "x": 679.0,
-    "y": 135.0,
-    "r": 83.6,
+    "x": 672.5,
+    "y": 217.5,
+    "r": 90.8,
     "text": "Der Drachen ist rot.",
     "op": "color"
    },
    {
     "x": 294.0,
-    "y": 632.5,
+    "y": 714.0,
     "r": 52.8,
     "text": "Der Pilz ist blau.",
     "op": "color"
    },
    {
     "x": 254.0,
-    "y": 523.0,
+    "y": 604.5,
     "r": 44.8,
     "text": "Der Apfel ist grün.",
     "op": "color"
    },
    {
-    "x": 505.0,
-    "y": 317.0,
-    "r": 47.3,
+    "x": 504.5,
+    "y": 396.0,
+    "r": 46.8,
     "text": "Fips' Mütze ist grün.",
     "op": "color"
    },
    {
-    "x": 1074.0,
-    "y": 149.0,
-    "r": 83.6,
+    "x": 1074.5,
+    "y": 227.6,
+    "r": 84.2,
     "text": "Die Eule ist blau.",
     "op": "color"
    },
    {
-    "x": 874.0,
-    "y": 417.5,
-    "r": 71.5,
+    "x": 874.5,
+    "y": 497.0,
+    "r": 72.1,
     "text": "Das Eichhörnchen ist grau.",
     "op": "color"
    }
