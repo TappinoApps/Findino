@@ -6,6 +6,7 @@ import android.content.res.Configuration
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.graphics.Path
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import android.os.Handler
@@ -543,11 +544,15 @@ class GameActivity : Screen() {
 }
 
 /** One dot per difference; found ones are filled (in the finder's color when playing together). */
+/** Green of a found difference in the progress dots. */
+private val DOT_FOUND = 0xFF2FBF5B.toInt()
+
 class DotsView(context: Context) : View(context) {
     private var total = 0
     private var filled = 0
     private var colors: List<Int>? = null
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val tick = Path()
 
     fun set(total: Int, filled: Int, colors: List<Int>?) {
         this.total = total
@@ -567,16 +572,32 @@ class DotsView(context: Context) : View(context) {
         val cy = height / 2f
         for (i in 0 until total) {
             val on = i < filled
-            val c = colors?.getOrNull(i) ?: Look.MARK
-            val r = (if (on) size * 1.15f else size) / 2f
+            val c = colors?.getOrNull(i) ?: DOT_FOUND
+            val r = (if (on) size * 1.2f else size) / 2f
             if (on) {
+                // Found: solid colour with a white rim and a white tick, so it reads as "done" at a glance.
                 paint.style = Paint.Style.FILL
                 paint.color = c
                 canvas.drawCircle(x, cy, r, paint)
+                paint.style = Paint.Style.STROKE
+                paint.strokeWidth = bw * 0.8f
+                paint.color = Color.WHITE
+                canvas.drawCircle(x, cy, r - bw * 0.4f, paint)
+                paint.strokeWidth = bw * 0.9f
+                paint.strokeCap = Paint.Cap.ROUND
+                tick.reset()
+                tick.moveTo(x - r * 0.42f, cy + r * 0.02f)
+                tick.lineTo(x - r * 0.1f, cy + r * 0.34f)
+                tick.lineTo(x + r * 0.45f, cy - r * 0.3f)
+                canvas.drawPath(tick, paint)
             } else {
+                // Still to find: a light, clearly visible slot on the dark bar.
+                paint.style = Paint.Style.FILL
+                paint.color = withAlpha(Color.WHITE, 0.16f)
+                canvas.drawCircle(x, cy, r, paint)
                 paint.style = Paint.Style.STROKE
                 paint.strokeWidth = bw
-                paint.color = withAlpha(Look.line, 0.35f)
+                paint.color = withAlpha(Color.WHITE, 0.75f)
                 canvas.drawCircle(x, cy, r - bw / 2, paint)
             }
             x += size + gap
