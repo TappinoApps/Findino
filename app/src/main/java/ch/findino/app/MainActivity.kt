@@ -19,7 +19,10 @@ import android.widget.ScrollView
 import android.widget.TextView
 import kotlin.random.Random
 
-/** The menu: who plays (age level, alone or together), painted pictures, the three worlds and the story. */
+/** The free play with generated worlds is hidden for now: the painted pictures and the story replace it. */
+private const val SHOW_FREE_WORLDS = false
+
+/** The menu: who plays (age level, alone or together), painted pictures, the generated worlds (hidden) and the story. */
 class MainActivity : Screen() {
     private lateinit var column: LinearLayout
     private lateinit var albumButton: TextView
@@ -44,11 +47,13 @@ class MainActivity : Screen() {
         buildAges()
         buildWho()
         buildPairs()
-        column.addView(h2("Welt wählen und los"))
-        buildWorlds()
+        if (SHOW_FREE_WORLDS) {
+            column.addView(h2("Welt wählen und los"))
+            buildWorlds()
+        }
         column.addView(h2("Die Geschichte"))
         buildStory()
-        if (!narrow) {
+        if (SHOW_FREE_WORLDS && !narrow) {
             column.addView(text("Jedes Suchbild im freien Spiel wird neu zusammengesetzt, es gibt also unendlich viele Runden.", 14f).apply { alpha = 0.75f },
                 lp(MATCH, WRAP).apply { topMargin = dp(22) })
         }
