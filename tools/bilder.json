@@ -5151,5 +5151,188 @@
     "text": "Die Libelle ist rosa."
    }
   ]
+ },
+ {
+  "id": "all10",
+  "name": "Weltraum-Werkstatt",
+  "file": "tools/quelle/q3.png",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     798,
+     743,
+     902,
+     822
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Werkzeugkoffer ist blau."
+   },
+   {
+    "box": [
+     934,
+     178,
+     1050,
+     238
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der Ringplanet ist blau."
+   },
+   {
+    "box": [
+     1200,
+     500,
+     1265,
+     600
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der Werkzeugwagen ist grün."
+   },
+   {
+    "box": [
+     178,
+     643,
+     247,
+     722
+    ],
+    "select": {
+     "hue": [
+      60,
+      140
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 280
+    },
+    "text": "Das Männchen links ist lila."
+   },
+   {
+    "box": [
+     490,
+     688,
+     562,
+     722
+    ],
+    "select": {
+     "hue": [
+      250,
+      320
+     ],
+     "minSat": 0.18
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     218,
+     553,
+     282,
+     632
+    ],
+    "select": {
+     "hue": [
+      175,
+      230
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 25,
+     "satMul": 1.5
+    },
+    "text": "Der kleine Tintenfisch ist orange."
+   },
+   {
+    "box": [
+     603,
+     368,
+     702,
+     512
+    ],
+    "select": {
+     "hue": [
+      30,
+      55
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der Roboterarm ist blau."
+   },
+   {
+    "box": [
+     788,
+     280,
+     842,
+     330
+    ],
+    "select": {
+     "hue": [
+      0,
+      35
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der rote Planet ist grün."
+   },
+   {
+    "box": [
+     82,
+     698,
+     117,
+     748
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Ölkanne ist blau."
+   }
+  ]
  }
 ]

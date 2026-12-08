@@ -2218,5 +2218,82 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "all10",
+  "name": "Weltraum-Werkstatt",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/all10_a.jpg",
+  "b": "levels/all10_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 850.0,
+    "y": 770.0,
+    "r": 48.4,
+    "text": "Der Werkzeugkoffer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 976.5,
+    "y": 208.0,
+    "r": 44.8,
+    "text": "Der Ringplanet ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1232.5,
+    "y": 552.5,
+    "r": 44.8,
+    "text": "Der Werkzeugwagen ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 210.5,
+    "y": 683.5,
+    "r": 44.8,
+    "text": "Das Männchen links ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 529.0,
+    "y": 701.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 250.5,
+    "y": 570.5,
+    "r": 44.8,
+    "text": "Der kleine Tintenfisch ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 658.4,
+    "y": 442.5,
+    "r": 71.0,
+    "text": "Der Roboterarm ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 815.5,
+    "y": 303.2,
+    "r": 44.8,
+    "text": "Der rote Planet ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 99.0,
+    "y": 727.0,
+    "r": 44.8,
+    "text": "Die Ölkanne ist blau.",
+    "op": "color"
+   }
+  ]
  }
 ]
