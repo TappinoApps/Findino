@@ -33,7 +33,8 @@ object Store {
 
     // Settings of the parents' area
     var voice = true
-    var autoHints = true
+    /** Seconds without a find until Fips shows a hint by himself; 0 = never (default). */
+    var hintDelay = 0
     var limit = 0
     var mute = false
     var rate = 0.95f
@@ -63,7 +64,7 @@ object Store {
             j.optJSONArray("names")?.let { a -> for (i in 0..1) names[i] = a.optString(i, "") }
             j.optJSONObject("set")?.let { s ->
                 voice = s.optBoolean("voice", true)
-                autoHints = s.optBoolean("auto", true)
+                hintDelay = s.optInt("hintDelay", 0).coerceAtLeast(0)
                 limit = s.optInt("limit", 0)
                 mute = s.optBoolean("mute", false)
                 rate = s.optDouble("rate", 0.95).toFloat()
@@ -89,7 +90,7 @@ object Store {
             .put("story", story)
             .put("mode", if (duo) "duo" else "solo")
             .put("names", JSONArray().put(names[0]).put(names[1]))
-            .put("set", JSONObject().put("voice", voice).put("auto", autoHints).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
+            .put("set", JSONObject().put("voice", voice).put("hintDelay", hintDelay).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
             .put("day", JSONObject().put("d", dayDate).put("n", dayCount).put("u", dayUnlocked))
         appContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, j.toString()).apply()
     }

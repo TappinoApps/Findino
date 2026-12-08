@@ -6,7 +6,6 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.DashPathEffect
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
@@ -59,6 +58,11 @@ class Zoom {
     }
 }
 
+/** How long a hint stays on the picture. */
+private const val HINT_MS = 4000L
+private const val HINT_YELLOW = 0xFFFFD23F.toInt()
+private const val HINT_INK = 0xFF1F2433.toInt()
+
 /**
  * One of the two pictures: generated figures on a world or a painted image, 400 scene units wide.
  * On top it shows the circles of found differences, the pulsing hint ring and the puffs of wrong taps.
@@ -84,6 +88,7 @@ class SceneView(context: Context, private val framed: Boolean = true, compact: B
     private var hintY = 0f
     private var hintR = 0f
     private var hintUntil = 0L
+    private val hintPath = Path()
 
     /** Called with the tapped point in scene units. */
     var onTap: ((Float, Float) -> Unit)? = null
@@ -144,7 +149,7 @@ class SceneView(context: Context, private val framed: Boolean = true, compact: B
         hintX = d.x.toFloat()
         hintY = d.y.toFloat()
         hintR = min(d.r * 1.7, 70.0).toFloat()
-        hintUntil = SystemClock.uptimeMillis() + 2600
+        hintUntil = SystemClock.uptimeMillis() + HINT_MS
         invalidate()
     }
 
@@ -314,17 +319,32 @@ class SceneView(context: Context, private val framed: Boolean = true, compact: B
         }
         if (now < hintUntil) {
             moving = true
-            val phase = ((hintUntil - now) % 1200) / 1200.0
-            val a = (0.35 + 0.65 * (0.5 + 0.5 * sin(phase * 2 * Math.PI))).toFloat()
+            // Visible on every picture: the rest of the picture gets darker (spotlight), around the place
+            // a thick dark ring with a bright yellow ring inside, and a wave running outwards.
+            val left = hintUntil - now
+            val age = HINT_MS - left
+            val fade = (min(age / 300f, left / 500f)).coerceIn(0f, 1f)
+            val phase = (age % 1100) / 1100f
+            hintPath.reset()
+            hintPath.addCircle(hintX, hintY, hintR, Path.Direction.CW)
+            canvas.save()
+            canvas.clipOutPath(hintPath)
             paint.style = Paint.Style.FILL
-            paint.color = withAlpha(Color.WHITE, 0.2f * a)
-            canvas.drawCircle(hintX, hintY, hintR, paint)
+            paint.color = withAlpha(Color.BLACK, 0.45f * fade)
+            canvas.drawRect(0f, 0f, 400f, sceneHeight, paint)
+            canvas.restore()
             paint.style = Paint.Style.STROKE
-            paint.strokeWidth = 4f
-            paint.color = withAlpha(Color.WHITE, a)
-            paint.pathEffect = DashPathEffect(floatArrayOf(9f, 6f), 0f)
-            canvas.drawCircle(hintX, hintY, hintR, paint)
-            paint.pathEffect = null
+            val wave = hintR * (1f + 0.6f * phase)
+            paint.strokeWidth = 5f
+            paint.color = withAlpha(HINT_YELLOW, 0.9f * (1f - phase) * fade)
+            canvas.drawCircle(hintX, hintY, wave, paint)
+            val pulse = 1f + 0.06f * sin(phase * 2 * Math.PI).toFloat()
+            paint.strokeWidth = 11f
+            paint.color = withAlpha(HINT_INK, 0.85f * fade)
+            canvas.drawCircle(hintX, hintY, hintR * pulse, paint)
+            paint.strokeWidth = 5.5f
+            paint.color = withAlpha(HINT_YELLOW, fade)
+            canvas.drawCircle(hintX, hintY, hintR * pulse, paint)
         } else if (hintUntil != 0L) {
             hintUntil = 0
         }

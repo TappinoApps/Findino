@@ -232,6 +232,16 @@ object Sfx {
 
     fun ok() = play("ok") { listOf(Tone(660.0, 0.0, 0.15), Tone(880.0, 0.09, 0.15), Tone(1320.0, 0.18, 0.25)) }
     fun no() = play("no") { listOf(Tone(210.0, 0.0, 0.22, true, 0.1)) }
-    fun win() = play("win") { listOf(523.0, 659.0, 784.0, 1047.0, 1319.0).mapIndexed { i, f -> Tone(f, i * 0.12, 0.4, true, 0.18) } }
+    /** A soft bell: the note with two quiet overtones, ringing out slowly. */
+    private fun bell(f: Double, at: Double, d: Double, v: Double) =
+        listOf(Tone(f, at, d, false, v), Tone(f * 2, at, d * 0.6, false, v * 0.35), Tone(f * 3, at, d * 0.35, false, v * 0.12))
+
+    /** Level solved: a rising bell arpeggio, then a warm chord that rings out, with a few sparkles on top. */
+    fun win() = play("win") {
+        val run = listOf(392.0, 523.3, 659.3, 784.0).flatMapIndexed { i, f -> bell(f, i * 0.11, 0.55, 0.14) }
+        val chord = listOf(523.3, 659.3, 784.0, 1046.5).flatMap { bell(it, 0.48, 1.8, 0.11) } + bell(261.6, 0.48, 1.8, 0.09)
+        val sparkle = listOf(1568.0 to 0.62, 2093.0 to 0.74, 2637.0 to 0.86).flatMap { (f, at) -> bell(f, at, 0.45, 0.05) }
+        run + chord + sparkle
+    }
     fun hint() = play("hint") { listOf(Tone(990.0, 0.0, 0.25, false, 0.08), Tone(1180.0, 0.12, 0.3, false, 0.08)) }
 }

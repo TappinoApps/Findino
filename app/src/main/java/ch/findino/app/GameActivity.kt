@@ -418,7 +418,12 @@ class GameActivity : Screen() {
         val a = age
         val now = SystemClock.elapsedRealtime()
         if (a.timer && !coop) timerText.text = clock(now - t0)
-        if (Store.autoHints && a.auto > 0 && !boxOpen && now - lastAction > a.auto * 1000L) hint(true)
+        if (Store.hintDelay > 0 && !boxOpen && now - lastAction > Store.hintDelay * 1000L) hint(true)
+    }
+
+    /** Fips speaks once the win sound has rung out, so the two do not cover each other. */
+    private fun speakAfterFanfare(clips: List<Line>) {
+        handler.postDelayed({ if (!isFinishing) Voice.speak(clips) }, 1300L)
     }
 
     private fun clock(ms: Long): String {
@@ -469,7 +474,7 @@ class GameActivity : Screen() {
         if (mode == STORY) {
             val c = Rules.STORY[chapter]
             val last = chapter == Rules.STORY.size - 1
-            Voice.speak(listOf(phrase("done"), phrase("story_o$chapter")))
+            speakAfterFanfare(listOf(phrase("done"), phrase("story_o$chapter")))
             bubble.text = "Geschafft!"
             box {
                 foxAndWusel()
@@ -490,7 +495,7 @@ class GameActivity : Screen() {
         }
         val id = if (coop) "win_duo" else "win"
         bubble.text = Rules.PHRASES[id]
-        Voice.speak(listOf(phrase(id)))
+        speakAfterFanfare(listOf(phrase(id)))
         box {
             title(if (coop) "Zusammen geschafft!" else "Alle gefunden!")
             val row = LinearLayout(context).apply {

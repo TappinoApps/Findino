@@ -17,7 +17,7 @@ class Age(
     val scale: ClosedFloatingPointRange<Double>,
     val ops: List<String>,
     val minR: Double,
-    /** Seconds without a find until Fips shows a hint by himself (0: never). */
+    /** No longer used: the automatic hint delay is set in the parents' area ([Store.hintDelay]). */
     val auto: Int,
     /** Hints per picture; [Int.MAX_VALUE] means unlimited. */
     val hints: Int,

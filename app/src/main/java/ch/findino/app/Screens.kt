@@ -386,7 +386,8 @@ abstract class Screen : Activity() {
             note("«Wie das Handy» ist gelb am Tag und dunkelblau, wenn das Handy im dunklen Modus ist.")
 
             section("Spielzeit")
-            switch("Automatische Tipps (Mini und Kinder)", Store.autoHints) { Store.autoHints = it; Store.save() }
+            choice("Automatischer Tipp nach", listOf("0" to "Aus", "30" to "30 s", "60" to "1 Min", "120" to "2 Min", "180" to "3 Min"), Store.hintDelay.toString()) { Store.hintDelay = it.toInt(); Store.save() }
+            note("Zeigt Fips von selbst, wo der nächste Unterschied ist, wenn so lange nichts gefunden wurde. Den Tipp-Knopf gibt es immer.")
             choice("Suchbilder pro Tag", listOf("0" to "Unbegrenzt", "3" to "3", "5" to "5", "10" to "10"), Store.limit.toString()) { Store.limit = it.toInt(); Store.save() }
             val n = Store.playedToday
             addView(text("Heute gespielt: $n ${if (n == 1) "Suchbild" else "Suchbilder"}", 17f, Look.BOLD), lp(MATCH, WRAP).apply { topMargin = dp(10) })
