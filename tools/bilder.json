@@ -5025,5 +5025,131 @@
     "text": "Die Wippe hat gelbe Sitze."
    }
   ]
+ },
+ {
+  "id": "meer9",
+  "name": "Seerosenteich",
+  "file": "tools/quelle/q2.png",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     143,
+     548,
+     377,
+     712
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der Goldfisch ist blau."
+   },
+   {
+    "box": [
+     958,
+     768,
+     1212,
+     917
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der Krebs ist grün."
+   },
+   {
+    "box": [
+     398,
+     248,
+     572,
+     397
+    ],
+    "select": {
+     "hue": [
+      60,
+      130
+     ],
+     "minSat": 0.25,
+     "minVal": 0.4
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der Frosch ist blau."
+   },
+   {
+    "box": [
+     738,
+     200,
+     830,
+     290
+    ],
+    "select": {
+     "hue": [
+      110,
+      180
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 0
+    },
+    "text": "Die Ente hat einen roten Kopf."
+   },
+   {
+    "box": [
+     588,
+     560,
+     662,
+     610
+    ],
+    "select": {
+     "hue": [
+      250,
+      320
+     ],
+     "minSat": 0.18
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     238,
+     118,
+     418,
+     252
+    ],
+    "select": {
+     "hue": [
+      185,
+      230
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 330
+    },
+    "text": "Die Libelle ist rosa."
+   }
+  ]
  }
 ]

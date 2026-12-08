@@ -2162,5 +2162,61 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "meer9",
+  "name": "Seerosenteich",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer9_a.jpg",
+  "b": "levels/meer9_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 266.4,
+    "y": 629.0,
+    "r": 98.5,
+    "text": "Der Goldfisch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1083.0,
+    "y": 860.0,
+    "r": 119.9,
+    "text": "Der Krebs ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 483.0,
+    "y": 325.0,
+    "r": 86.9,
+    "text": "Der Frosch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 793.0,
+    "y": 237.5,
+    "r": 44.8,
+    "text": "Die Ente hat einen roten Kopf.",
+    "op": "color"
+   },
+   {
+    "x": 630.0,
+    "y": 585.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 303.2,
+    "y": 221.5,
+    "r": 57.4,
+    "text": "Die Libelle ist rosa.",
+    "op": "color"
+   }
+  ]
  }
 ]
