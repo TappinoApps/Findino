@@ -4,6 +4,15 @@ Suchbild-Spiel für Kinder und Eltern als Android-App: Zwei fast gleiche Bilder 
 
 Diese Version ist in Kotlin geschrieben, direkt auf dem Android-Framework und ohne fremde Bibliotheken (Aufbau wie bei [Pintino](https://github.com/TappinoApps/Pintino)). Sie ersetzt die frühere Web-Version mit Capacitor.
 
+![Gemaltes Suchbild «Bauernhof» mit zwei gefundenen Unterschieden](docs/screenshots/game.jpg)
+
+| | |
+| --- | --- |
+| ![Menü mit Fips und den Altersstufen](docs/screenshots/menu.jpg) | ![Zusammengesetztes Bild in der Welt «Weltraum»](docs/screenshots/world.jpg) |
+| Menü: Altersstufe wählen, allein oder zu zweit | Eine Welt: jedes Bild wird neu zusammengesetzt |
+| ![Karte der Geschichte «Fips und die Zauberkamera»](docs/screenshots/story.jpg) | ![Suchbild «Unterwasser» im Nachtmodus](docs/screenshots/night.jpg) |
+| Die Geschichte in neun Kapiteln | Dunkler Look im Nachtmodus |
+
 ## Was drin ist
 
 - Vier Altersstufen: Mini (3 bis 5), Kinder (6 bis 8), Profis (9 bis 12) und Eltern mit Stoppuhr

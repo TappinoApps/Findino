@@ -232,7 +232,10 @@ fun hsl(h: Double, s: Double, l: Double): Int {
     return Color.rgb(ch(hue + 1.0 / 3), ch(hue), ch(hue - 1.0 / 3))
 }
 
-fun rgb(hex: String): Int = Color.parseColor(hex)
+/** A CSS hex color; the short form "#fff" is widened first, which Color.parseColor doesn't know. */
+fun rgb(hex: String): Int = Color.parseColor(
+    if (hex.length == 4 && hex[0] == '#') "#" + hex.substring(1).map { "$it$it" }.joinToString("") else hex
+)
 
 /** The seeded random numbers of the original game (mulberry32), so the same seed gives the same picture. */
 fun seededRandom(seed: Long): () -> Double {

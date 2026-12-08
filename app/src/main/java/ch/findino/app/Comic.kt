@@ -314,8 +314,15 @@ class ComicTitle(context: Context, private val value: String, size: Float) : Vie
         val max = if (MeasureSpec.getMode(widthMeasureSpec) == MeasureSpec.UNSPECIFIED) Int.MAX_VALUE / 2 else MeasureSpec.getSize(widthMeasureSpec)
         val pad = (offset + context.dpf(4f)).toInt()
         val want = paint.measureText(value).toInt() + 1
-        val w = minOf(want, max - pad).coerceAtLeast(1)
-        val l = StaticLayout.Builder.obtain(value, 0, value.length, paint, w).setIncludePad(false).build()
+        var w = minOf(want, max - pad).coerceAtLeast(1)
+        fun build() = StaticLayout.Builder.obtain(value, 0, value.length, paint, w).setIncludePad(false).build()
+        var l = build()
+        // The measured width can come out a little short for StaticLayout, which then wraps the last letter: widen while there is room.
+        val lines = if (want <= max - pad) 1 else Int.MAX_VALUE
+        while (l.lineCount > lines && w < max - pad) {
+            w = minOf(w + context.dp(4), max - pad)
+            l = build()
+        }
         layout = l
         setMeasuredDimension(w + pad, l.height + pad)
     }
