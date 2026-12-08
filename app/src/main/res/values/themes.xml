@@ -1,0 +1,13 @@
+<resources>
+    <color name="background">#FFD23F</color>
+    <color name="icon_background">#FFD23F</color>
+
+    <style name="Theme.Findino" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#FF3B6B</item>
+    </style>
+</resources>
