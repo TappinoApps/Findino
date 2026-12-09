@@ -4444,5 +4444,649 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "dsch1",
+  "name": "Affen im Dschungel",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch1_a.jpg",
+  "b": "levels/dsch1_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 213.5,
+    "y": 243.0,
+    "r": 140.8,
+    "text": "Der Papagei ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 494.0,
+    "y": 382.0,
+    "r": 48.4,
+    "text": "Der blaue Schmetterling ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 1088.0,
+    "y": 428.5,
+    "r": 75.4,
+    "text": "Die Bananen sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 1048.5,
+    "y": 654.5,
+    "r": 44.8,
+    "text": "Die rosa Blüte ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 450.5,
+    "y": 559.5,
+    "r": 61.0,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 347.5,
+    "y": 382.5,
+    "r": 44.8,
+    "text": "Der Schnabel vom Tukan ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch2",
+  "name": "Am grossen Wasserfall",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch2_a.jpg",
+  "b": "levels/dsch2_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 410.5,
+    "y": 658.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1164.5,
+    "y": 314.0,
+    "r": 72.6,
+    "text": "Die rote Schlange ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 367.0,
+    "y": 543.0,
+    "r": 117.7,
+    "text": "Die Flamingos sind gelb.",
+    "op": "color"
+   },
+   {
+    "x": 753.5,
+    "y": 567.9,
+    "r": 72.1,
+    "text": "Das Kanu ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 886.5,
+    "y": 626.0,
+    "r": 120.4,
+    "text": "Das Krokodil ist braun.",
+    "op": "color"
+   },
+   {
+    "x": 1190.7,
+    "y": 630.5,
+    "r": 49.8,
+    "text": "Die lila Blumen sind blau.",
+    "op": "color"
+   },
+   {
+    "x": 1018.5,
+    "y": 727.0,
+    "r": 44.8,
+    "text": "Ein Entlein ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 149.0,
+    "y": 827.5,
+    "r": 44.8,
+    "text": "Der Rucksack ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1216.0,
+    "y": 177.3,
+    "r": 44.8,
+    "text": "Der rote Papagei oben ist gelb.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch3",
+  "name": "Bootsfahrt auf dem Fluss",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch3_a.jpg",
+  "b": "levels/dsch3_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 540.5,
+    "y": 587.5,
+    "r": 44.8,
+    "text": "Der Eimer im Boot ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 535.0,
+    "y": 196.0,
+    "r": 46.2,
+    "text": "Die orange Libelle ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 671.0,
+    "y": 274.5,
+    "r": 50.6,
+    "text": "Die lila Libelle ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1122.5,
+    "y": 245.2,
+    "r": 51.5,
+    "text": "Die Bananen sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 401.5,
+    "y": 367.5,
+    "r": 56.6,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1176.5,
+    "y": 790.5,
+    "r": 65.4,
+    "text": "Der Frosch rechts ist orange.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch4",
+  "name": "Die alte Tempelruine",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch4_a.jpg",
+  "b": "levels/dsch4_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 373.5,
+    "y": 676.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 172.5,
+    "y": 124.0,
+    "r": 63.9,
+    "text": "Der Papagei links ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1178.0,
+    "y": 96.0,
+    "r": 44.8,
+    "text": "Der Papagei oben rechts ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1048.0,
+    "y": 298.0,
+    "r": 82.5,
+    "text": "Der Leguan ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 1217.1,
+    "y": 503.0,
+    "r": 44.8,
+    "text": "Der blaue Schmetterling ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 1156.0,
+    "y": 475.5,
+    "r": 44.8,
+    "text": "Der orange Schmetterling rechts ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 65.5,
+    "y": 551.5,
+    "r": 44.8,
+    "text": "Die Vase links ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 335.0,
+    "y": 590.5,
+    "r": 44.8,
+    "text": "Der kleine Frosch ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 250.4,
+    "y": 332.5,
+    "r": 44.8,
+    "text": "Der orange Schmetterling links ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch5",
+  "name": "Faultier und Tukan",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch5_a.jpg",
+  "b": "levels/dsch5_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 280.0,
+    "y": 546.5,
+    "r": 53.9,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 727.0,
+    "y": 149.5,
+    "r": 68.8,
+    "text": "Die rote Blüte ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 783.0,
+    "y": 483.5,
+    "r": 49.5,
+    "text": "Der blaue Schmetterling ist rosa.",
+    "op": "color"
+   },
+   {
+    "x": 1105.0,
+    "y": 528.5,
+    "r": 66.0,
+    "text": "Die Bananen sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 1008.1,
+    "y": 192.0,
+    "r": 58.2,
+    "text": "Der Schnabel des Tukans ist rosa.",
+    "op": "color"
+   },
+   {
+    "x": 1123.0,
+    "y": 744.0,
+    "r": 88.0,
+    "text": "Der Frosch hat einen orangen Rücken.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch6",
+  "name": "Elefanten baden",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch6_a.jpg",
+  "b": "levels/dsch6_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 283.0,
+    "y": 545.0,
+    "r": 61.6,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 441.0,
+    "y": 861.5,
+    "r": 51.2,
+    "text": "Der Eimer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1079.5,
+    "y": 580.5,
+    "r": 44.8,
+    "text": "Der gelbe Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1063.0,
+    "y": 217.0,
+    "r": 49.5,
+    "text": "Der Eisvogel hat einen grünen Bauch.",
+    "op": "color"
+   },
+   {
+    "x": 957.0,
+    "y": 670.5,
+    "r": 48.4,
+    "text": "Die rosa Seerose ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 525.0,
+    "y": 881.0,
+    "r": 44.8,
+    "text": "Die Schaufel ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch7",
+  "name": "Das Baumhausdorf",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch7_a.jpg",
+  "b": "levels/dsch7_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 378.5,
+    "y": 679.5,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 371.0,
+    "y": 101.0,
+    "r": 44.8,
+    "text": "Der rote Papagei oben ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1185.0,
+    "y": 481.5,
+    "r": 55.0,
+    "text": "Die Hängematte rechts ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 561.0,
+    "y": 563.5,
+    "r": 44.8,
+    "text": "Das Kind auf der Brücke trägt ein blaues T-Shirt.",
+    "op": "color"
+   },
+   {
+    "x": 683.0,
+    "y": 723.0,
+    "r": 44.8,
+    "text": "Der Junge vorne trägt ein rotes T-Shirt.",
+    "op": "color"
+   },
+   {
+    "x": 878.5,
+    "y": 921.0,
+    "r": 44.8,
+    "text": "Die Kiste unten ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 552.5,
+    "y": 785.3,
+    "r": 44.8,
+    "text": "Der Junge links trägt ein oranges T-Shirt.",
+    "op": "color"
+   },
+   {
+    "x": 912.5,
+    "y": 869.5,
+    "r": 44.8,
+    "text": "Die Bananen in der Hängematte sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 1048.5,
+    "y": 66.5,
+    "r": 44.8,
+    "text": "Beim Tukan auf dem Dach ist das Gelb rosa.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch8",
+  "name": "Die bunte Blumenlichtung",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch8_a.jpg",
+  "b": "levels/dsch8_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 348.0,
+    "y": 599.0,
+    "r": 63.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 380.5,
+    "y": 180.0,
+    "r": 57.2,
+    "text": "Der blaue Schmetterling ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 186.0,
+    "y": 456.5,
+    "r": 48.4,
+    "text": "Der Marienkäfer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 845.0,
+    "y": 858.5,
+    "r": 74.8,
+    "text": "Die Giesskanne ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 691.0,
+    "y": 179.5,
+    "r": 53.9,
+    "text": "Der gelbe Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1000.0,
+    "y": 832.5,
+    "r": 46.2,
+    "text": "Der Pilz ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch9",
+  "name": "Dschungel bei Nacht",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch9_a.jpg",
+  "b": "levels/dsch9_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 364.0,
+    "y": 629.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 744.0,
+    "y": 527.0,
+    "r": 61.6,
+    "text": "Das rote Zelt ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1211.0,
+    "y": 735.5,
+    "r": 44.8,
+    "text": "Die rote Kiste ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 795.5,
+    "y": 831.5,
+    "r": 44.8,
+    "text": "Der orange Frosch ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 713.0,
+    "y": 764.0,
+    "r": 44.8,
+    "text": "Der grüne Frosch ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 170.0,
+    "y": 659.0,
+    "r": 44.8,
+    "text": "Der Rucksack ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 991.5,
+    "y": 334.5,
+    "r": 44.8,
+    "text": "Der Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1013.5,
+    "y": 620.5,
+    "r": 44.8,
+    "text": "Der Schlafsack ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 1179.5,
+    "y": 850.0,
+    "r": 44.8,
+    "text": "Das Chamäleon ist orange.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch10",
+  "name": "Am Wasserloch",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch10_a.jpg",
+  "b": "levels/dsch10_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 307.5,
+    "y": 578.0,
+    "r": 61.0,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 923.5,
+    "y": 691.5,
+    "r": 80.9,
+    "text": "Der Flamingo ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 525.0,
+    "y": 871.0,
+    "r": 44.8,
+    "text": "Der gelbe Eimer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 139.5,
+    "y": 636.5,
+    "r": 44.8,
+    "text": "Der gelbe Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1126.5,
+    "y": 314.0,
+    "r": 44.8,
+    "text": "Der Papagei hat einen roten Kopf.",
+    "op": "color"
+   },
+   {
+    "x": 690.5,
+    "y": 764.5,
+    "r": 44.8,
+    "text": "Die Seerose ist gelb.",
+    "op": "color"
+   }
+  ]
  }
 ]

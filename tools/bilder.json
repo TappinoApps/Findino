@@ -10443,5 +10443,1534 @@
    }
   ],
   "file": "tools/quelle/all20.png"
+ },
+ {
+  "id": "dsch1",
+  "name": "Affen im Dschungel",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     135,
+     95,
+     298,
+     400
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Papagei ist grün."
+   },
+   {
+    "box": [
+     440,
+     325,
+     555,
+     435
+    ],
+    "select": {
+     "hue": [
+      192,
+      238
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Der blaue Schmetterling ist rot."
+   },
+   {
+    "box": [
+     1022,
+     345,
+     1145,
+     505
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 100,
+     "sat": 0.6
+    },
+    "text": "Die Bananen sind grün."
+   },
+   {
+    "box": [
+     1000,
+     592,
+     1105,
+     698
+    ],
+    "select": {
+     "hue": [
+      315,
+      360
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 48,
+     "sat": 0.8
+    },
+    "text": "Die rosa Blüte ist gelb."
+   },
+   {
+    "box": [
+     368,
+     512,
+     522,
+     592
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     312,
+     362,
+     388,
+     414
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der Schnabel vom Tukan ist blau."
+   }
+  ],
+  "file": "tools/quelle/dsch1.png"
+ },
+ {
+  "id": "dsch2",
+  "name": "Am grossen Wasserfall",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     358,
+     630,
+     458,
+     682
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1088,
+     232,
+     1240,
+     392
+    ],
+    "select": {
+     "hue": [
+      345,
+      25
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die rote Schlange ist blau."
+   },
+   {
+    "box": [
+     248,
+     505,
+     495,
+     592
+    ],
+    "select": {
+     "hue": [
+      318,
+      360
+     ],
+     "minSat": 0.22
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.7
+    },
+    "text": "Die Flamingos sind gelb."
+   },
+   {
+    "box": [
+     680,
+     552,
+     832,
+     595
+    ],
+    "select": {
+     "hue": [
+      345,
+      25
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.55
+    },
+    "text": "Das Kanu ist grün."
+   },
+   {
+    "box": [
+     752,
+     592,
+     1008,
+     672
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 25,
+     "sat": 0.55,
+     "valMul": 0.85
+    },
+    "text": "Das Krokodil ist braun."
+   },
+   {
+    "box": [
+     1128,
+     592,
+     1240,
+     672
+    ],
+    "select": {
+     "hue": [
+      265,
+      335
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 200,
+     "sat": 0.6
+    },
+    "text": "Die lila Blumen sind blau."
+   },
+   {
+    "box": [
+     998,
+     708,
+     1038,
+     752
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Ein Entlein ist blau."
+   },
+   {
+    "box": [
+     104,
+     775,
+     192,
+     872
+    ],
+    "select": {
+     "hue": [
+      22,
+      48
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.5
+    },
+    "text": "Der Rucksack ist grün."
+   },
+   {
+    "box": [
+     1200,
+     145,
+     1250,
+     225
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.8
+    },
+    "text": "Der rote Papagei oben ist gelb."
+   }
+  ],
+  "file": "tools/quelle/dsch2.png"
+ },
+ {
+  "id": "dsch3",
+  "name": "Bootsfahrt auf dem Fluss",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     495,
+     550,
+     585,
+     625
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Eimer im Boot ist blau."
+   },
+   {
+    "box": [
+     480,
+     145,
+     600,
+     248
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die orange Libelle ist blau."
+   },
+   {
+    "box": [
+     608,
+     208,
+     735,
+     320
+    ],
+    "select": {
+     "hue": [
+      245,
+      330
+     ],
+     "minSat": 0.07
+    },
+    "change": {
+     "hue": 120,
+     "satMul": 2.2
+    },
+    "text": "Die lila Libelle ist grün."
+   },
+   {
+    "box": [
+     1065,
+     185,
+     1168,
+     298
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 100,
+     "sat": 0.6
+    },
+    "text": "Die Bananen sind grün."
+   },
+   {
+    "box": [
+     340,
+     312,
+     492,
+     408
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1105,
+     720,
+     1248,
+     850
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.35,
+     "blob": true
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Der Frosch rechts ist orange."
+   }
+  ],
+  "file": "tools/quelle/dsch3.png"
+ },
+ {
+  "id": "dsch4",
+  "name": "Die alte Tempelruine",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     325,
+     645,
+     418,
+     705
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     140,
+     55,
+     210,
+     195
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der Papagei links ist blau."
+   },
+   {
+    "box": [
+     1140,
+     55,
+     1235,
+     180
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Papagei oben rechts ist grün."
+   },
+   {
+    "box": [
+     955,
+     255,
+     1125,
+     362
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 25,
+     "sat": 0.65
+    },
+    "text": "Der Leguan ist orange."
+   },
+   {
+    "box": [
+     1190,
+     478,
+     1242,
+     530
+    ],
+    "select": {
+     "hue": [
+      192,
+      238
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.8
+    },
+    "text": "Der blaue Schmetterling ist gelb."
+   },
+   {
+    "box": [
+     1125,
+     452,
+     1180,
+     498
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Der orange Schmetterling rechts ist lila."
+   },
+   {
+    "box": [
+     30,
+     510,
+     98,
+     595
+    ],
+    "select": {
+     "hue": [
+      10,
+      36
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 210,
+     "sat": 0.55
+    },
+    "text": "Die Vase links ist blau."
+   },
+   {
+    "box": [
+     312,
+     566,
+     364,
+     604
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Der kleine Frosch ist rot."
+   },
+   {
+    "box": [
+     235,
+     310,
+     268,
+     348
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der orange Schmetterling links ist blau."
+   }
+  ],
+  "file": "tools/quelle/dsch4.png"
+ },
+ {
+  "id": "dsch5",
+  "name": "Faultier und Tukan",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     208,
+     500,
+     344,
+     584
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     653,
+     64,
+     800,
+     232
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die rote Blüte ist blau."
+   },
+   {
+    "box": [
+     717,
+     419,
+     851,
+     552
+    ],
+    "select": {
+     "hue": [
+      190,
+      245
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 330
+    },
+    "text": "Der blaue Schmetterling ist rosa."
+   },
+   {
+    "box": [
+     1024,
+     448,
+     1176,
+     600
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 100,
+     "sat": 0.6
+    },
+    "text": "Die Bananen sind grün."
+   },
+   {
+    "box": [
+     944,
+     150,
+     1064,
+     238
+    ],
+    "select": {
+     "hue": [
+      10,
+      50
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 320
+    },
+    "text": "Der Schnabel des Tukans ist rosa."
+   },
+   {
+    "box": [
+     1024,
+     672,
+     1224,
+     848
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.45,
+     "blob": true,
+     "seed": [
+      1104,
+      744
+     ],
+     "minVal": 0.55
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Der Frosch hat einen orangen Rücken."
+   }
+  ],
+  "file": "tools/quelle/dsch5.png"
+ },
+ {
+  "id": "dsch6",
+  "name": "Elefanten baden",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     208,
+     504,
+     352,
+     584
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     392,
+     808,
+     493,
+     915
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Eimer ist blau."
+   },
+   {
+    "box": [
+     1032,
+     536,
+     1120,
+     624
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der gelbe Schmetterling ist blau."
+   },
+   {
+    "box": [
+     1024,
+     160,
+     1128,
+     264
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der Eisvogel hat einen grünen Bauch."
+   },
+   {
+    "box": [
+     896,
+     616,
+     1016,
+     704
+    ],
+    "select": {
+     "hue": [
+      305,
+      10
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Die rosa Seerose ist blau."
+   },
+   {
+    "box": [
+     480,
+     832,
+     568,
+     928
+    ],
+    "select": {
+     "hue": [
+      30,
+      62
+     ],
+     "minSat": 0.55,
+     "blob": true,
+     "minVal": 0.5
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Die Schaufel ist grün."
+   }
+  ],
+  "file": "tools/quelle/dsch6.png"
+ },
+ {
+  "id": "dsch7",
+  "name": "Das Baumhausdorf",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     344,
+     648,
+     429,
+     704
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     344,
+     56,
+     400,
+     152
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der rote Papagei oben ist blau."
+   },
+   {
+    "box": [
+     1104,
+     440,
+     1240,
+     509
+    ],
+    "select": {
+     "hue": [
+      355,
+      24
+     ],
+     "minSat": 0.45,
+     "minVal": 0.55,
+     "blob": true,
+     "seed": [
+      1176,
+      488
+     ]
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Die Hängematte rechts ist grün."
+   },
+   {
+    "box": [
+     541,
+     528,
+     576,
+     576
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das Kind auf der Brücke trägt ein blaues T-Shirt."
+   },
+   {
+    "box": [
+     664,
+     696,
+     704,
+     744
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 350
+    },
+    "text": "Der Junge vorne trägt ein rotes T-Shirt."
+   },
+   {
+    "box": [
+     840,
+     896,
+     912,
+     944
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Kiste unten ist blau."
+   },
+   {
+    "box": [
+     528,
+     768,
+     576,
+     808
+    ],
+    "select": {
+     "hue": [
+      165,
+      215
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.7
+    },
+    "text": "Der Junge links trägt ein oranges T-Shirt."
+   },
+   {
+    "box": [
+     888,
+     856,
+     936,
+     896
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.5,
+     "blob": true
+    },
+    "change": {
+     "hue": 100,
+     "sat": 0.6
+    },
+    "text": "Die Bananen in der Hängematte sind grün."
+   },
+   {
+    "box": [
+     1036,
+     52,
+     1090,
+     84
+    ],
+    "select": {
+     "hue": [
+      15,
+      55
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 320
+    },
+    "text": "Beim Tukan auf dem Dach ist das Gelb rosa."
+   }
+  ],
+  "file": "tools/quelle/dsch7.png"
+ },
+ {
+  "id": "dsch8",
+  "name": "Die bunte Blumenlichtung",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     280,
+     568,
+     419,
+     632
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     320,
+     115,
+     451,
+     243
+    ],
+    "select": {
+     "hue": [
+      190,
+      245
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der blaue Schmetterling ist grün."
+   },
+   {
+    "box": [
+     131,
+     419,
+     256,
+     496
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Marienkäfer ist blau."
+   },
+   {
+    "box": [
+     760,
+     784,
+     928,
+     912
+    ],
+    "select": {
+     "hue": [
+      185,
+      235
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 0
+    },
+    "text": "Die Giesskanne ist rot."
+   },
+   {
+    "box": [
+     629,
+     120,
+     760,
+     245
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der gelbe Schmetterling ist blau."
+   },
+   {
+    "box": [
+     952,
+     800,
+     1048,
+     864
+    ],
+    "select": {
+     "hue": [
+      340,
+      35
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Pilz ist blau."
+   }
+  ],
+  "file": "tools/quelle/dsch8.png"
+ },
+ {
+  "id": "dsch9",
+  "name": "Dschungel bei Nacht",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     296,
+     600,
+     416,
+     656
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     669,
+     472,
+     808,
+     568
+    ],
+    "select": {
+     "hue": [
+      345,
+      30
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das rote Zelt ist blau."
+   },
+   {
+    "box": [
+     1176,
+     712,
+     1248,
+     760
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Die rote Kiste ist grün."
+   },
+   {
+    "box": [
+     760,
+     800,
+     832,
+     856
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der orange Frosch ist grün."
+   },
+   {
+    "box": [
+     672,
+     744,
+     739,
+     792
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3,
+     "blob": true
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Der grüne Frosch ist orange."
+   },
+   {
+    "box": [
+     136,
+     624,
+     200,
+     696
+    ],
+    "select": {
+     "hue": [
+      18,
+      45
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Rucksack ist blau."
+   },
+   {
+    "box": [
+     960,
+     304,
+     1016,
+     352
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der Schmetterling ist blau."
+   },
+   {
+    "box": [
+     979,
+     600,
+     1032,
+     632
+    ],
+    "select": {
+     "hue": [
+      165,
+      225
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.55
+    },
+    "text": "Der Schlafsack ist rot."
+   },
+   {
+    "box": [
+     1160,
+     824,
+     1200,
+     880
+    ],
+    "select": {
+     "hue": [
+      65,
+      160
+     ],
+     "minSat": 0.3,
+     "blob": true
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Das Chamäleon ist orange."
+   }
+  ],
+  "file": "tools/quelle/dsch9.png"
+ },
+ {
+  "id": "dsch10",
+  "name": "Am Wasserloch",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     240,
+     528,
+     376,
+     616
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     872,
+     608,
+     968,
+     792
+    ],
+    "select": {
+     "hue": [
+      320,
+      10
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 270
+    },
+    "text": "Der Flamingo ist lila."
+   },
+   {
+    "box": [
+     480,
+     824,
+     563,
+     912
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der gelbe Eimer ist blau."
+   },
+   {
+    "box": [
+     109,
+     608,
+     173,
+     669
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der gelbe Schmetterling ist blau."
+   },
+   {
+    "box": [
+     1088,
+     269,
+     1149,
+     365
+    ],
+    "select": {
+     "hue": [
+      170,
+      240
+     ],
+     "minSat": 0.15
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Der Papagei hat einen roten Kopf."
+   },
+   {
+    "box": [
+     653,
+     733,
+     728,
+     787
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 50
+    },
+    "text": "Die Seerose ist gelb."
+   }
+  ],
+  "file": "tools/quelle/dsch10.png"
  }
 ]

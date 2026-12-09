@@ -289,9 +289,10 @@ class MainActivity : Screen() {
         column.addView(pairSection, lp(MATCH, WRAP))
     }
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel). */
     private fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
+        id.startsWith("dsch") -> "Dschungel"
         id.startsWith("all") -> "Weltraum"
         else -> "Bauernhof & Alpen"
     }
