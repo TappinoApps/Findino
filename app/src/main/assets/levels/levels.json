@@ -2477,5 +2477,586 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "hof7",
+  "name": "Hühnerstall am Morgen",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof7_a.jpg",
+  "b": "levels/hof7_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 144.5,
+    "y": 660.5,
+    "r": 64.4,
+    "text": "Der Eimer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 649.5,
+    "y": 467.3,
+    "r": 45.5,
+    "text": "Die Giesskanne ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 421.0,
+    "y": 603.0,
+    "r": 56.1,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1160.5,
+    "y": 539.5,
+    "r": 60.0,
+    "text": "Der Kürbis ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1057.0,
+    "y": 558.0,
+    "r": 47.3,
+    "text": "Die Stiefel sind rot.",
+    "op": "color"
+   },
+   {
+    "x": 1155.0,
+    "y": 667.0,
+    "r": 44.8,
+    "text": "Der Schmetterling ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "hof8",
+  "name": "Heuernte",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof8_a.jpg",
+  "b": "levels/hof8_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 796.0,
+    "y": 598.0,
+    "r": 133.1,
+    "text": "Der Traktor ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 395.0,
+    "y": 718.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1080.5,
+    "y": 854.0,
+    "r": 44.8,
+    "text": "Die Gummistiefel sind rot.",
+    "op": "color"
+   },
+   {
+    "x": 1049.5,
+    "y": 693.5,
+    "r": 45.7,
+    "text": "Die Katze ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 218.5,
+    "y": 415.0,
+    "r": 44.8,
+    "text": "Das Schwein links ist braun.",
+    "op": "color"
+   },
+   {
+    "x": 41.0,
+    "y": 222.0,
+    "r": 45.1,
+    "text": "Das Hausdach ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1224.4,
+    "y": 616.0,
+    "r": 44.8,
+    "text": "Die Giesskanne rechts ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 743.5,
+    "y": 875.5,
+    "r": 44.8,
+    "text": "Der Frosch ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 253.5,
+    "y": 732.5,
+    "r": 44.8,
+    "text": "Die Thermosflasche ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "hof9",
+  "name": "Kürbisfeld",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof9_a.jpg",
+  "b": "levels/hof9_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 992.5,
+    "y": 619.0,
+    "r": 129.2,
+    "text": "Die Schubkarre ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 1193.0,
+    "y": 429.5,
+    "r": 44.8,
+    "text": "Der Eimer ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1095.0,
+    "y": 409.0,
+    "r": 49.5,
+    "text": "Das Eichhörnchen ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 493.5,
+    "y": 621.5,
+    "r": 46.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 840.0,
+    "y": 463.0,
+    "r": 47.3,
+    "text": "Ein Kürbis ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 154.5,
+    "y": 456.0,
+    "r": 55.6,
+    "text": "Die Äpfel im Korb sind grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "hof10",
+  "name": "Hofmarkt",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof10_a.jpg",
+  "b": "levels/hof10_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 516.5,
+    "y": 320.0,
+    "r": 123.8,
+    "text": "Das blaue Marktdach ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 841.5,
+    "y": 226.6,
+    "r": 44.8,
+    "text": "Der Traktor hinten ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 374.3,
+    "y": 773.0,
+    "r": 45.9,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1232.1,
+    "y": 632.5,
+    "r": 44.8,
+    "text": "Die Trauben rechts sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 164.0,
+    "y": 529.0,
+    "r": 44.8,
+    "text": "Die Äpfel in der Kiste sind gelb.",
+    "op": "color"
+   },
+   {
+    "x": 194.0,
+    "y": 601.5,
+    "r": 44.8,
+    "text": "Die Kürbisse sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 473.0,
+    "y": 674.5,
+    "r": 44.8,
+    "text": "Der Junge hat ein grünes T-Shirt.",
+    "op": "color"
+   },
+   {
+    "x": 226.0,
+    "y": 361.5,
+    "r": 140.8,
+    "text": "Das Marktdach links ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 930.5,
+    "y": 746.3,
+    "r": 44.8,
+    "text": "Die Sonnenblumen sind orange.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "hof11",
+  "name": "Ententeich",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/hof11_a.jpg",
+  "b": "levels/hof11_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1032.0,
+    "y": 511.4,
+    "r": 128.7,
+    "text": "Das Ruderboot ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 948.0,
+    "y": 645.0,
+    "r": 56.1,
+    "text": "Die Giesskanne ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 918.0,
+    "y": 860.0,
+    "r": 45.1,
+    "text": "Der Gummistiefel ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 282.0,
+    "y": 600.5,
+    "r": 57.2,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1034.0,
+    "y": 153.0,
+    "r": 79.2,
+    "text": "Die Scheune ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 300.0,
+    "y": 474.5,
+    "r": 44.8,
+    "text": "Die Libelle ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp8",
+  "name": "Auf der Alpweide",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp8_a.jpg",
+  "b": "levels/alp8_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 167.5,
+    "y": 639.5,
+    "r": 44.8,
+    "text": "Der Eimer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 128.0,
+    "y": 852.0,
+    "r": 75.9,
+    "text": "Der Rucksack ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 356.0,
+    "y": 634.0,
+    "r": 51.7,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 814.0,
+    "y": 107.0,
+    "r": 62.7,
+    "text": "Die Sonne ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 523.0,
+    "y": 655.5,
+    "r": 44.8,
+    "text": "Der Schmetterling ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 1223.5,
+    "y": 400.0,
+    "r": 44.8,
+    "text": "Der Vogel ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp9",
+  "name": "Alpabzug im Dorf",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp9_a.jpg",
+  "b": "levels/alp9_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 469.5,
+    "y": 785.5,
+    "r": 46.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1149.5,
+    "y": 585.5,
+    "r": 100.6,
+    "text": "Das rote Marktdach rechts ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 285.4,
+    "y": 537.5,
+    "r": 72.2,
+    "text": "Das blaue Marktdach ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 90.0,
+    "y": 582.5,
+    "r": 90.2,
+    "text": "Das orange Marktdach ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 230.0,
+    "y": 365.5,
+    "r": 84.7,
+    "text": "Die Blumen am linken Balkon sind lila.",
+    "op": "color"
+   },
+   {
+    "x": 841.5,
+    "y": 415.5,
+    "r": 44.8,
+    "text": "Die Fahne ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 828.0,
+    "y": 757.0,
+    "r": 44.8,
+    "text": "Die grosse Kuhglocke ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 979.0,
+    "y": 826.5,
+    "r": 44.8,
+    "text": "Das Mädchen rechts hat einen roten Rock.",
+    "op": "color"
+   },
+   {
+    "x": 1088.6,
+    "y": 494.5,
+    "r": 53.4,
+    "text": "Die Tuba ist silbern.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp11",
+  "name": "Skitag",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp11_a.jpg",
+  "b": "levels/alp11_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 371.5,
+    "y": 692.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 928.0,
+    "y": 188.5,
+    "r": 44.8,
+    "text": "Die Pistenmaschine ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 1090.5,
+    "y": 498.0,
+    "r": 44.8,
+    "text": "Der rote Schlittelreifen ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 994.5,
+    "y": 450.5,
+    "r": 44.8,
+    "text": "Der orange Schlittelreifen ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 115.5,
+    "y": 545.0,
+    "r": 66.6,
+    "text": "Die Wimpel links sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 668.0,
+    "y": 572.8,
+    "r": 67.1,
+    "text": "Die Fahnen im Ziel sind blau.",
+    "op": "color"
+   },
+   {
+    "x": 54.5,
+    "y": 375.0,
+    "r": 44.8,
+    "text": "Das Eichhörnchen ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 200.4,
+    "y": 498.5,
+    "r": 44.8,
+    "text": "Der Hund ist schwarz.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp12",
+  "name": "Bei den Murmeltieren",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp12_a.jpg",
+  "b": "levels/alp12_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 128.5,
+    "y": 593.0,
+    "r": 72.6,
+    "text": "Der Rucksack ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 398.5,
+    "y": 591.5,
+    "r": 49.0,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 788.5,
+    "y": 720.0,
+    "r": 44.8,
+    "text": "Die Trinkflasche ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 894.0,
+    "y": 728.5,
+    "r": 46.2,
+    "text": "Der orange Schmetterling ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 1202.5,
+    "y": 704.6,
+    "r": 44.8,
+    "text": "Der gelbe Schmetterling ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 122.0,
+    "y": 845.0,
+    "r": 102.3,
+    "text": "Die blauen Blumen sind rosa.",
+    "op": "color"
+   }
+  ]
  }
 ]

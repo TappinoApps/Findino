@@ -5754,5 +5754,1391 @@
     "text": "Das Seegras rechts ist rot."
    }
   ]
+ },
+ {
+  "id": "hof7",
+  "name": "Hühnerstall am Morgen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     80,
+     590,
+     215,
+     730
+    ],
+    "select": {
+     "hue": [
+      340,
+      20
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Eimer ist blau."
+   },
+   {
+    "box": [
+     610,
+     410,
+     700,
+     515
+    ],
+    "select": {
+     "hue": [
+      165,
+      240
+     ],
+     "minSat": 0.12
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.75,
+     "valMul": 1.05
+    },
+    "text": "Die Giesskanne ist gelb."
+   },
+   {
+    "box": [
+     355,
+     560,
+     495,
+     640
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1095,
+     475,
+     1225,
+     595
+    ],
+    "select": {
+     "hue": [
+      15,
+      40
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 100,
+     "satMul": 0.6,
+     "valMul": 0.85
+    },
+    "text": "Der Kürbis ist grün."
+   },
+   {
+    "box": [
+     1000,
+     505,
+     1105,
+     610
+    ],
+    "select": {
+     "hue": [
+      250,
+      320
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Stiefel sind rot."
+   },
+   {
+    "box": [
+     1100,
+     612,
+     1208,
+     715
+    ],
+    "select": {
+     "hue": [
+      320,
+      45
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 205
+    },
+    "text": "Der Schmetterling ist blau."
+   }
+  ],
+  "file": "tools/quelle/hof7.png"
+ },
+ {
+  "id": "hof8",
+  "name": "Heuernte",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     655,
+     480,
+     945,
+     690
+    ],
+    "select": {
+     "hue": [
+      340,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Traktor ist blau."
+   },
+   {
+    "box": [
+     355,
+     690,
+     440,
+     745
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1040,
+     808,
+     1122,
+     890
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Gummistiefel sind rot."
+   },
+   {
+    "box": [
+     1005,
+     640,
+     1090,
+     738
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.06
+    },
+    "text": "Die Katze ist grau."
+   },
+   {
+    "box": [
+     175,
+     390,
+     258,
+     442
+    ],
+    "select": {
+     "hue": [
+      320,
+      25
+     ],
+     "minSat": 0.08,
+     "minVal": 0.5,
+     "blob": true
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.5,
+     "valMul": 0.72
+    },
+    "text": "Das Schwein links ist braun."
+   },
+   {
+    "box": [
+     0,
+     170,
+     98,
+     265
+    ],
+    "select": {
+     "hue": [
+      0,
+      28
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das Hausdach ist blau."
+   },
+   {
+    "box": [
+     1205,
+     580,
+     1250,
+     642
+    ],
+    "select": {
+     "hue": [
+      80,
+      200
+     ],
+     "minSat": 0.1,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Giesskanne rechts ist rot."
+   },
+   {
+    "box": [
+     722,
+     855,
+     765,
+     892
+    ],
+    "select": {
+     "hue": [
+      55,
+      160
+     ],
+     "minSat": 0.22,
+     "blob": true
+    },
+    "change": {
+     "hue": 28
+    },
+    "text": "Der Frosch ist orange."
+   },
+   {
+    "box": [
+     240,
+     695,
+     268,
+     752
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Thermosflasche ist blau."
+   }
+  ],
+  "file": "tools/quelle/hof8.png"
+ },
+ {
+  "id": "hof9",
+  "name": "Kürbisfeld",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     850,
+     530,
+     1135,
+     705
+    ],
+    "select": {
+     "hue": [
+      150,
+      222
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Schubkarre ist rot."
+   },
+   {
+    "box": [
+     1150,
+     385,
+     1235,
+     475
+    ],
+    "select": {
+     "hue": [
+      215,
+      345
+     ],
+     "minSat": 0.05,
+     "minVal": 0.35,
+     "blob": true
+    },
+    "change": {
+     "hue": 115,
+     "sat": 0.6
+    },
+    "text": "Der Eimer ist grün."
+   },
+   {
+    "box": [
+     1045,
+     355,
+     1150,
+     460
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.06
+    },
+    "text": "Das Eichhörnchen ist grau."
+   },
+   {
+    "box": [
+     435,
+     578,
+     548,
+     650
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     790,
+     405,
+     890,
+     500
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.5,
+     "blob": true
+    },
+    "change": {
+     "hue": 52,
+     "sat": 0.8
+    },
+    "text": "Ein Kürbis ist gelb."
+   },
+   {
+    "box": [
+     95,
+     420,
+     215,
+     485
+    ],
+    "select": {
+     "hue": [
+      340,
+      24
+     ],
+     "minSat": 0.38
+    },
+    "change": {
+     "hue": 90
+    },
+    "text": "Die Äpfel im Korb sind grün."
+   }
+  ],
+  "file": "tools/quelle/hof9.png"
+ },
+ {
+  "id": "hof10",
+  "name": "Hofmarkt",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     368,
+     280,
+     640,
+     360
+    ],
+    "select": {
+     "hue": [
+      180,
+      250
+     ],
+     "minSat": 0.08,
+     "minVal": 0.4
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Das blaue Marktdach ist rot."
+   },
+   {
+    "box": [
+     790,
+     185,
+     890,
+     255
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Traktor hinten ist blau."
+   },
+   {
+    "box": [
+     325,
+     740,
+     435,
+     800
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1210,
+     590,
+     1252,
+     665
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 95
+    },
+    "text": "Die Trauben rechts sind grün."
+   },
+   {
+    "box": [
+     125,
+     500,
+     210,
+     555
+    ],
+    "select": {
+     "hue": [
+      345,
+      20
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 52,
+     "sat": 0.8
+    },
+    "text": "Die Äpfel in der Kiste sind gelb."
+   },
+   {
+    "box": [
+     165,
+     580,
+     225,
+     625
+    ],
+    "select": {
+     "hue": [
+      14,
+      40
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 100,
+     "satMul": 0.6,
+     "valMul": 0.85
+    },
+    "text": "Die Kürbisse sind grün."
+   },
+   {
+    "box": [
+     452,
+     650,
+     510,
+     725
+    ],
+    "select": {
+     "hue": [
+      0,
+      30
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 125
+    },
+    "text": "Der Junge hat ein grünes T-Shirt."
+   },
+   {
+    "box": [
+     70,
+     318,
+     385,
+     408
+    ],
+    "select": {
+     "hue": [
+      355,
+      26
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Das Marktdach links ist blau."
+   },
+   {
+    "box": [
+     888,
+     708,
+     978,
+     792
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.5
+    },
+    "change": {
+     "hue": 12
+    },
+    "text": "Die Sonnenblumen sind orange."
+   }
+  ],
+  "file": "tools/quelle/hof10.png"
+ },
+ {
+  "id": "hof11",
+  "name": "Ententeich",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     900,
+     420,
+     1170,
+     560
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 48,
+     "sat": 0.8
+    },
+    "text": "Das Ruderboot ist gelb."
+   },
+   {
+    "box": [
+     875,
+     580,
+     1010,
+     690
+    ],
+    "select": {
+     "hue": [
+      190,
+      235
+     ],
+     "minSat": 0.3,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Giesskanne ist rot."
+   },
+   {
+    "box": [
+     870,
+     815,
+     962,
+     905
+    ],
+    "select": {
+     "hue": [
+      38,
+      62
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Der Gummistiefel ist rot."
+   },
+   {
+    "box": [
+     220,
+     560,
+     348,
+     632
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     950,
+     95,
+     1120,
+     200
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Scheune ist blau."
+   },
+   {
+    "box": [
+     255,
+     400,
+     395,
+     515
+    ],
+    "select": {
+     "hue": [
+      12,
+      45
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 205
+    },
+    "text": "Die Libelle ist blau."
+   }
+  ],
+  "file": "tools/quelle/hof11.png"
+ },
+ {
+  "id": "alp8",
+  "name": "Auf der Alpweide",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     120,
+     590,
+     212,
+     685
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Eimer ist blau."
+   },
+   {
+    "box": [
+     45,
+     755,
+     215,
+     935
+    ],
+    "select": {
+     "hue": [
+      32,
+      56
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.65
+    },
+    "text": "Der Rucksack ist rot."
+   },
+   {
+    "box": [
+     295,
+     592,
+     428,
+     668
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     752,
+     28,
+     890,
+     172
+    ],
+    "select": {
+     "hue": [
+      35,
+      65
+     ],
+     "minSat": 0.22
+    },
+    "change": {
+     "hue": 18,
+     "sat": 0.75
+    },
+    "text": "Die Sonne ist orange."
+   },
+   {
+    "box": [
+     485,
+     618,
+     555,
+     682
+    ],
+    "select": {
+     "hue": [
+      12,
+      45
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Der Schmetterling ist lila."
+   },
+   {
+    "box": [
+     1195,
+     380,
+     1250,
+     425
+    ],
+    "select": {
+     "hue": [
+      180,
+      240
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Der Vogel ist rot."
+   }
+  ],
+  "file": "tools/quelle/alp8.png"
+ },
+ {
+  "id": "alp9",
+  "name": "Alpabzug im Dorf",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     418,
+     750,
+     530,
+     812
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1048,
+     545,
+     1250,
+     620
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das rote Marktdach rechts ist blau."
+   },
+   {
+    "box": [
+     208,
+     505,
+     360,
+     570
+    ],
+    "select": {
+     "hue": [
+      185,
+      240
+     ],
+     "minSat": 0.12
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.55
+    },
+    "text": "Das blaue Marktdach ist grün."
+   },
+   {
+    "box": [
+     0,
+     545,
+     178,
+     620
+    ],
+    "select": {
+     "hue": [
+      10,
+      40
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Das orange Marktdach ist lila."
+   },
+   {
+    "box": [
+     145,
+     345,
+     345,
+     395
+    ],
+    "select": {
+     "hue": [
+      340,
+      18
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 280
+    },
+    "text": "Die Blumen am linken Balkon sind lila."
+   },
+   {
+    "box": [
+     800,
+     375,
+     900,
+     460
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Fahne ist blau."
+   },
+   {
+    "box": [
+     808,
+     725,
+     850,
+     778
+    ],
+    "select": {
+     "hue": [
+      35,
+      58
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die grosse Kuhglocke ist blau."
+   },
+   {
+    "box": [
+     952,
+     785,
+     1018,
+     858
+    ],
+    "select": {
+     "hue": [
+      185,
+      240
+     ],
+     "minSat": 0.22
+    },
+    "change": {
+     "hue": 345,
+     "sat": 0.6
+    },
+    "text": "Das Mädchen rechts hat einen roten Rock."
+   },
+   {
+    "box": [
+     1052,
+     442,
+     1122,
+     548
+    ],
+    "select": {
+     "hue": [
+      34,
+      62
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 40,
+     "sat": 0.05,
+     "valMul": 1.05
+    },
+    "text": "Die Tuba ist silbern."
+   }
+  ],
+  "file": "tools/quelle/alp9.png"
+ },
+ {
+  "id": "alp11",
+  "name": "Skitag",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     300,
+     655,
+     420,
+     722
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     855,
+     158,
+     995,
+     245
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 48,
+     "sat": 0.8
+    },
+    "text": "Die Pistenmaschine ist gelb."
+   },
+   {
+    "box": [
+     1045,
+     470,
+     1130,
+     522
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der rote Schlittelreifen ist blau."
+   },
+   {
+    "box": [
+     950,
+     422,
+     1035,
+     482
+    ],
+    "select": {
+     "hue": [
+      18,
+      48
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der orange Schlittelreifen ist grün."
+   },
+   {
+    "box": [
+     0,
+     526,
+     215,
+     572
+    ],
+    "select": {
+     "hue": [
+      0,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Die Wimpel links sind grün."
+   },
+   {
+    "box": [
+     600,
+     530,
+     755,
+     605
+    ],
+    "select": {
+     "hue": [
+      355,
+      62
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 205
+    },
+    "text": "Die Fahnen im Ziel sind blau."
+   },
+   {
+    "box": [
+     30,
+     350,
+     78,
+     398
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.06
+    },
+    "text": "Das Eichhörnchen ist grau."
+   },
+   {
+    "box": [
+     175,
+     470,
+     245,
+     535
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.35,
+     "blob": true
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.12,
+     "valMul": 0.35
+    },
+    "text": "Der Hund ist schwarz."
+   }
+  ],
+  "file": "tools/quelle/alp11.png"
+ },
+ {
+  "id": "alp12",
+  "name": "Bei den Murmeltieren",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     45,
+     505,
+     212,
+     675
+    ],
+    "select": {
+     "hue": [
+      32,
+      58
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.65
+    },
+    "text": "Der Rucksack ist rot."
+   },
+   {
+    "box": [
+     340,
+     548,
+     470,
+     630
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     755,
+     655,
+     820,
+     755
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Trinkflasche ist blau."
+   },
+   {
+    "box": [
+     842,
+     678,
+     948,
+     778
+    ],
+    "select": {
+     "hue": [
+      12,
+      45
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Der orange Schmetterling ist lila."
+   },
+   {
+    "box": [
+     1155,
+     658,
+     1240,
+     742
+    ],
+    "select": {
+     "hue": [
+      38,
+      60
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der gelbe Schmetterling ist blau."
+   },
+   {
+    "box": [
+     15,
+     780,
+     235,
+     900
+    ],
+    "select": {
+     "hue": [
+      200,
+      255
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 320
+    },
+    "text": "Die blauen Blumen sind rosa."
+   }
+  ],
+  "file": "tools/quelle/alp12.png"
  }
 ]
