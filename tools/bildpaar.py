@@ -7,6 +7,7 @@ tools/bilder.json:
 select: welche Pixel in der Box betroffen sind
   {"hue": [von, bis]}       Farbton in Grad (über 360 hinweg erlaubt, z. B. [340, 15])
   {"minSat": 0.3, "minVal": 0.2, "maxSat": 1, "maxVal": 1}
+  {"blob": true, "seed": [x, y]}  nur das zusammenhängende Objekt an der Boxmitte (oder am Punkt seed)
 change: {"hue": neuer Farbton in Grad} oder {"shift": Grad}, optional "sat", "valMul"
 Ergebnis: app/src/main/assets/levels/<id>_a.jpg, <id>_b.jpg und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
@@ -66,6 +67,18 @@ for lv in cfg:
         if 'notHue' in sel: m &= ~(in_hue(h, *sel['notHue']) & (s > 0.15))
         m &= (s >= sel.get('minSat', 0)) & (s <= sel.get('maxSat', 1))
         m &= (v >= sel.get('minVal', 0)) & (v <= sel.get('maxVal', 1))
+        if sel.get('blob'):
+            # Nur das zusammenhängende Objekt nehmen, das die Boxmitte (bzw. 'seed') berührt: verhindert Ausbluten in den Hintergrund
+            import cv2
+            mc = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+            n_, lab = cv2.connectedComponents(mc)
+            sx, sy = sel.get('seed', [(x0 + x1) / 2, (y0 + y1) / 2])
+            cyy, cxx = int(sy - y0), int(sx - x0); rr = max(4, min(m.shape) // 6)
+            near = lab[max(0, cyy - rr):cyy + rr, max(0, cxx - rr):cxx + rr]
+            ids = [k for k in np.unique(near) if k > 0]
+            if ids:
+                best = max(ids, key=lambda k: (near == k).sum())
+                m = m & (lab == best)
         ch = d['change']
         if m.sum() < d.get('minPx', 120):
             print(f'⚠ {lv["id"]}: Unterschied «{d["text"]}» betrifft nur {int(m.sum())} Pixel, nicht eingebaut'); continue
