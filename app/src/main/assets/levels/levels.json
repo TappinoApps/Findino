@@ -3058,5 +3058,726 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "alp10",
+  "name": "In der Alp-Käserei",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp10_a.jpg",
+  "b": "levels/alp10_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1026.0,
+    "y": 853.5,
+    "r": 67.6,
+    "text": "Der Eimer ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 303.0,
+    "y": 555.5,
+    "r": 59.4,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 898.0,
+    "y": 655.0,
+    "r": 99.0,
+    "text": "Die Katze ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 1091.5,
+    "y": 476.5,
+    "r": 107.3,
+    "text": "Der Kessel ist silbern.",
+    "op": "color"
+   },
+   {
+    "x": 130.0,
+    "y": 195.5,
+    "r": 67.1,
+    "text": "Der Käse oben links ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 722.0,
+    "y": 527.5,
+    "r": 69.9,
+    "text": "Eine Milchkanne ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer11",
+  "name": "Am Leuchtturm",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer11_a.jpg",
+  "b": "levels/meer11_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 446.5,
+    "y": 237.0,
+    "r": 140.8,
+    "text": "Der Leuchtturm ist blau gestreift.",
+    "op": "color"
+   },
+   {
+    "x": 128.5,
+    "y": 499.0,
+    "r": 53.4,
+    "text": "Der Rettungsring ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 452.5,
+    "y": 841.0,
+    "r": 52.8,
+    "text": "Der Eimer ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 808.0,
+    "y": 833.0,
+    "r": 88.0,
+    "text": "Die Krabbe ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 865.0,
+    "y": 346.0,
+    "r": 52.8,
+    "text": "Das gelbe Segel ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 325.5,
+    "y": 548.5,
+    "r": 56.6,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer12",
+  "name": "Im Fischerhafen",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer12_a.jpg",
+  "b": "levels/meer12_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 411.5,
+    "y": 694.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 930.0,
+    "y": 175.0,
+    "r": 90.2,
+    "text": "Der Leuchtturm ist blau gestreift.",
+    "op": "color"
+   },
+   {
+    "x": 1187.5,
+    "y": 620.5,
+    "r": 63.3,
+    "text": "Das rote Boot rechts ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 585.0,
+    "y": 459.5,
+    "r": 68.2,
+    "text": "Das gelbe Ruderboot ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 96.5,
+    "y": 555.5,
+    "r": 44.8,
+    "text": "Der Fischer links hat eine rote Jacke.",
+    "op": "color"
+   },
+   {
+    "x": 569.0,
+    "y": 797.0,
+    "r": 44.8,
+    "text": "Die Katze vorne ist grau.",
+    "op": "color"
+   },
+   {
+    "x": 34.5,
+    "y": 621.0,
+    "r": 44.8,
+    "text": "Die Gummistiefel links sind blau.",
+    "op": "color"
+   },
+   {
+    "x": 1052.5,
+    "y": 855.0,
+    "r": 44.8,
+    "text": "Die Krabbe unten ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 106.0,
+    "y": 312.2,
+    "r": 68.2,
+    "text": "Das blaue Marktdach ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer13",
+  "name": "Bei den Delfinen",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer13_a.jpg",
+  "b": "levels/meer13_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 456.0,
+    "y": 766.0,
+    "r": 85.8,
+    "text": "Der Rettungsring ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 406.5,
+    "y": 713.5,
+    "r": 140.8,
+    "text": "Das Boot ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 1133.5,
+    "y": 666.0,
+    "r": 53.4,
+    "text": "Die Boje ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 835.0,
+    "y": 842.0,
+    "r": 44.8,
+    "text": "Der Seestern ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 435.0,
+    "y": 436.0,
+    "r": 62.7,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1064.0,
+    "y": 820.5,
+    "r": 104.5,
+    "text": "Die Schildkröte ist orange.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer14",
+  "name": "Schatzsuche unter Wasser",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer14_a.jpg",
+  "b": "levels/meer14_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 433.5,
+    "y": 622.0,
+    "r": 47.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1053.0,
+    "y": 520.8,
+    "r": 76.7,
+    "text": "Der Krake ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 278.0,
+    "y": 174.4,
+    "r": 92.4,
+    "text": "Die gelben Fische sind rosa.",
+    "op": "color"
+   },
+   {
+    "x": 463.5,
+    "y": 259.0,
+    "r": 66.6,
+    "text": "Die blauen Fische sind grün.",
+    "op": "color"
+   },
+   {
+    "x": 747.5,
+    "y": 314.0,
+    "r": 53.4,
+    "text": "Die Taucherin trägt einen blauen Anzug.",
+    "op": "color"
+   },
+   {
+    "x": 512.0,
+    "y": 431.5,
+    "r": 59.4,
+    "text": "Die Schildkröte ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 565.0,
+    "y": 799.0,
+    "r": 44.8,
+    "text": "Der Seestern ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 145.0,
+    "y": 789.0,
+    "r": 53.9,
+    "text": "Die gelben Röhrenkorallen sind lila.",
+    "op": "color"
+   },
+   {
+    "x": 1227.5,
+    "y": 548.0,
+    "r": 44.8,
+    "text": "Die Krabbe rechts ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer15",
+  "name": "Am Felsenstrand",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer15_a.jpg",
+  "b": "levels/meer15_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1120.5,
+    "y": 624.5,
+    "r": 63.3,
+    "text": "Der Eimer ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 1117.5,
+    "y": 794.5,
+    "r": 67.6,
+    "text": "Die Gummistiefel sind rot.",
+    "op": "color"
+   },
+   {
+    "x": 166.0,
+    "y": 826.5,
+    "r": 61.6,
+    "text": "Der orange Seestern ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 318.0,
+    "y": 884.8,
+    "r": 53.9,
+    "text": "Der lila Seestern ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 976.5,
+    "y": 545.0,
+    "r": 44.8,
+    "text": "Der kleine Fisch ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 351.0,
+    "y": 457.5,
+    "r": 52.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer16",
+  "name": "Die Unterwasser-Station",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer16_a.jpg",
+  "b": "levels/meer16_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 385.5,
+    "y": 648.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 323.0,
+    "y": 328.0,
+    "r": 83.6,
+    "text": "Das U-Boot ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 1176.2,
+    "y": 734.0,
+    "r": 44.8,
+    "text": "Ein Clownfisch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1065.0,
+    "y": 120.5,
+    "r": 44.8,
+    "text": "Der Taucher oben rechts hat einen grünen Anzug.",
+    "op": "color"
+   },
+   {
+    "x": 1160.2,
+    "y": 349.0,
+    "r": 44.8,
+    "text": "Der Taucher rechts hat einen lila Anzug.",
+    "op": "color"
+   },
+   {
+    "x": 692.5,
+    "y": 901.5,
+    "r": 44.8,
+    "text": "Die Krabbe unten ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1134.9,
+    "y": 842.0,
+    "r": 44.8,
+    "text": "Der Kugelfisch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1220.1,
+    "y": 875.5,
+    "r": 54.4,
+    "text": "Die gelben Röhrenkorallen rechts sind lila.",
+    "op": "color"
+   },
+   {
+    "x": 463.5,
+    "y": 906.5,
+    "r": 44.8,
+    "text": "Der Seestern unten ist lila.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer17",
+  "name": "Bei den Seeottern",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer17_a.jpg",
+  "b": "levels/meer17_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 315.0,
+    "y": 303.0,
+    "r": 77.0,
+    "text": "Der orange Fisch ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1137.5,
+    "y": 507.5,
+    "r": 84.2,
+    "text": "Der lila Fisch ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 527.5,
+    "y": 889.0,
+    "r": 71.0,
+    "text": "Der Seestern ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 878.0,
+    "y": 855.5,
+    "r": 68.2,
+    "text": "Die Krabbe ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 361.5,
+    "y": 531.2,
+    "r": 61.0,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 801.0,
+    "y": 747.5,
+    "r": 44.8,
+    "text": "Der Seeigel ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer18",
+  "name": "Das Muschelschloss",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer18_a.jpg",
+  "b": "levels/meer18_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 338.0,
+    "y": 670.5,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1036.5,
+    "y": 759.5,
+    "r": 44.8,
+    "text": "Das lila Seepferdchen ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 979.5,
+    "y": 784.4,
+    "r": 62.2,
+    "text": "Das gelbe Seepferdchen ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 925.3,
+    "y": 789.0,
+    "r": 66.0,
+    "text": "Das türkise Seepferdchen ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 296.0,
+    "y": 184.0,
+    "r": 67.1,
+    "text": "Die Schildkröte oben links ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1037.5,
+    "y": 867.0,
+    "r": 44.8,
+    "text": "Der gelbe Seestern ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 1168.0,
+    "y": 701.0,
+    "r": 51.7,
+    "text": "Der Krake ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 188.0,
+    "y": 668.0,
+    "r": 44.8,
+    "text": "Der Seestern links ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1150.5,
+    "y": 461.0,
+    "r": 44.8,
+    "text": "Der Panzer der Schildkröte rechts ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer19",
+  "name": "Strand bei Nacht",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer19_a.jpg",
+  "b": "levels/meer19_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1130.5,
+    "y": 796.5,
+    "r": 69.9,
+    "text": "Der Eimer ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 956.0,
+    "y": 863.5,
+    "r": 53.9,
+    "text": "Die Krabbe ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 166.0,
+    "y": 823.5,
+    "r": 62.7,
+    "text": "Der Seestern ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 756.0,
+    "y": 612.5,
+    "r": 44.8,
+    "text": "Das Fähnchen auf der Sandburg ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 315.0,
+    "y": 882.0,
+    "r": 44.8,
+    "text": "Die lila Muschel ist orange.",
+    "op": "color"
+   },
+   {
+    "x": 356.0,
+    "y": 459.0,
+    "r": 58.3,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer20",
+  "name": "Strandfest",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer20_a.jpg",
+  "b": "levels/meer20_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 342.0,
+    "y": 738.0,
+    "r": 44.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 727.5,
+    "y": 155.0,
+    "r": 44.8,
+    "text": "Der Kraken-Drachen ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 440.0,
+    "y": 118.0,
+    "r": 44.8,
+    "text": "Der grüne Drachen ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 122.5,
+    "y": 377.5,
+    "r": 44.8,
+    "text": "Der Flamingo ist gelb.",
+    "op": "color"
+   },
+   {
+    "x": 267.5,
+    "y": 376.0,
+    "r": 50.1,
+    "text": "Das Krokodil ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 571.0,
+    "y": 664.0,
+    "r": 44.8,
+    "text": "Der Leiterwagen ist blau.",
+    "op": "color"
+   },
+   {
+    "x": 1188.0,
+    "y": 834.1,
+    "r": 44.8,
+    "text": "Die Kühlbox ist rot.",
+    "op": "color"
+   },
+   {
+    "x": 878.0,
+    "y": 165.5,
+    "r": 44.8,
+    "text": "Der Fisch-Drachen ist lila.",
+    "op": "color"
+   },
+   {
+    "x": 1185.0,
+    "y": 252.0,
+    "r": 44.8,
+    "text": "Der Rettungsring am Turm ist grün.",
+    "op": "color"
+   }
+  ]
  }
 ]
