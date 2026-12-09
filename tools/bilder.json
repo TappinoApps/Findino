@@ -8851,5 +8851,1597 @@
    }
   ],
   "file": "tools/quelle/meer20.png"
+ },
+ {
+  "id": "all11",
+  "name": "Weltraum-Spielplatz",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     720,
+     80,
+     1050,
+     425
+    ],
+    "select": {
+     "hue": [
+      28,
+      66
+     ],
+     "minSat": 0.15,
+     "minVal": 0.55
+    },
+    "change": {
+     "hue": 200,
+     "sat": 0.5
+    },
+    "text": "Der Mond ist blau."
+   },
+   {
+    "box": [
+     305,
+     345,
+     555,
+     580
+    ],
+    "select": {
+     "hue": [
+      12,
+      42
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Die Rutsche ist grün."
+   },
+   {
+    "box": [
+     688,
+     568,
+     755,
+     640
+    ],
+    "select": {
+     "hue": [
+      185,
+      240
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Der Eimer ist rot."
+   },
+   {
+    "box": [
+     1025,
+     385,
+     1130,
+     585
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3,
+     "blob": true
+    },
+    "change": {
+     "hue": 320
+    },
+    "text": "Das grüne Alien ist rosa."
+   },
+   {
+    "box": [
+     100,
+     100,
+     200,
+     200
+    ],
+    "select": {
+     "hue": [
+      340,
+      40
+     ],
+     "minSat": 0.3,
+     "minVal": 0.3
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der orange Planet ist blau."
+   },
+   {
+    "box": [
+     240,
+     575,
+     355,
+     635
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   }
+  ],
+  "file": "tools/quelle/all11.png"
+ },
+ {
+  "id": "all12",
+  "name": "Im Raumschiff-Cockpit",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     342,
+     630,
+     435,
+     685
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     665,
+     745,
+     848,
+     915
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Werkzeugkasten ist blau."
+   },
+   {
+    "box": [
+     840,
+     470,
+     985,
+     680
+    ],
+    "select": {
+     "hue": [
+      310,
+      360
+     ],
+     "minSat": 0.15
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.5
+    },
+    "text": "Der rosa Krake ist grün."
+   },
+   {
+    "box": [
+     1000,
+     615,
+     1105,
+     770
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der gelbe Roboter ist blau."
+   },
+   {
+    "box": [
+     515,
+     325,
+     615,
+     535
+    ],
+    "select": {
+     "hue": [
+      185,
+      240
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Das blaue Alien ist orange."
+   },
+   {
+    "box": [
+     215,
+     375,
+     290,
+     480
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.75
+    },
+    "text": "Das grüne Alien links ist gelb."
+   },
+   {
+    "box": [
+     768,
+     712,
+     858,
+     755
+    ],
+    "select": {
+     "hue": [
+      245,
+      325
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Die Pantoffeln sind rot."
+   },
+   {
+    "box": [
+     952,
+     440,
+     985,
+     512
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der Feuerlöscher ist grün."
+   },
+   {
+    "box": [
+     432,
+     632,
+     502,
+     708
+    ],
+    "select": {
+     "hue": [
+      165,
+      220
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Der Rucksack ist rot."
+   }
+  ],
+  "file": "tools/quelle/all12.png"
+ },
+ {
+  "id": "all13",
+  "name": "Mondlandung",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     125,
+     245,
+     305,
+     515
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Rakete ist blau-weiss."
+   },
+   {
+    "box": [
+     612,
+     490,
+     755,
+     600
+    ],
+    "select": {
+     "hue": [
+      0,
+      36
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Die Fahne ist grün."
+   },
+   {
+    "box": [
+     245,
+     800,
+     345,
+     885
+    ],
+    "select": {
+     "hue": [
+      30,
+      58
+     ],
+     "minSat": 0.4,
+     "blob": true,
+     "seed": [
+      290,
+      850
+     ]
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die Schaufel ist blau."
+   },
+   {
+    "box": [
+     140,
+     735,
+     298,
+     865
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 48,
+     "sat": 0.8
+    },
+    "text": "Der Koffer ist gelb."
+   },
+   {
+    "box": [
+     1078,
+     398,
+     1185,
+     498
+    ],
+    "select": {
+     "hue": [
+      36,
+      60
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Die Satellitenschüssel ist rot."
+   },
+   {
+    "box": [
+     438,
+     415,
+     572,
+     505
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   }
+  ],
+  "file": "tools/quelle/all13.png"
+ },
+ {
+  "id": "all14",
+  "name": "Im Alien-Zoo",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     285,
+     622,
+     378,
+     675
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     835,
+     20,
+     995,
+     125
+    ],
+    "select": {
+     "hue": [
+      18,
+      46
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Der grosse Ringplanet ist blau."
+   },
+   {
+    "box": [
+     535,
+     335,
+     668,
+     395
+    ],
+    "select": {
+     "hue": [
+      210,
+      285
+     ],
+     "minSat": 0.18
+    },
+    "change": {
+     "hue": 330,
+     "sat": 0.55
+    },
+    "text": "Der Wal ist rosa."
+   },
+   {
+    "box": [
+     785,
+     342,
+     880,
+     402
+    ],
+    "select": {
+     "hue": [
+      330,
+      45
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Ein Fisch im Aquarium ist blau."
+   },
+   {
+    "box": [
+     1025,
+     640,
+     1105,
+     738
+    ],
+    "select": {
+     "hue": [
+      12,
+      40
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Das orange Monster ist grün."
+   },
+   {
+    "box": [
+     110,
+     550,
+     185,
+     595
+    ],
+    "select": {
+     "hue": [
+      8,
+      40
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Ein Wegweiser-Pfeil ist blau."
+   },
+   {
+    "box": [
+     712,
+     792,
+     785,
+     858
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.75
+    },
+    "text": "Der Kinderwagen ist gelb."
+   },
+   {
+    "box": [
+     728,
+     468,
+     892,
+     525
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Das Kiosk-Dach ist blau."
+   },
+   {
+    "box": [
+     1088,
+     215,
+     1185,
+     305
+    ],
+    "select": {
+     "hue": [
+      12,
+      48
+     ],
+     "minSat": 0.2,
+     "minVal": 0.45
+    },
+    "change": {
+     "hue": 210,
+     "sat": 0.6
+    },
+    "text": "Der Drache in der Kuppel ist blau."
+   }
+  ],
+  "file": "tools/quelle/all14.png"
+ },
+ {
+  "id": "all15",
+  "name": "In der Sternwarte",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     130,
+     75,
+     280,
+     235
+    ],
+    "select": {
+     "hue": [
+      36,
+      64
+     ],
+     "minSat": 0.22,
+     "minVal": 0.5
+    },
+    "change": {
+     "hue": 200,
+     "sat": 0.5
+    },
+    "text": "Der Mond ist blau."
+   },
+   {
+    "box": [
+     158,
+     582,
+     212,
+     692
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Thermosflasche ist blau."
+   },
+   {
+    "box": [
+     862,
+     605,
+     1050,
+     668
+    ],
+    "select": {
+     "hue": [
+      215,
+      360
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.45
+    },
+    "text": "Die Decke ist grün."
+   },
+   {
+    "box": [
+     1072,
+     280,
+     1185,
+     415
+    ],
+    "select": {
+     "hue": [
+      15,
+      45
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 30,
+     "sat": 0.07
+    },
+    "text": "Die Eule ist grau."
+   },
+   {
+    "box": [
+     420,
+     575,
+     540,
+     642
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     535,
+     582,
+     705,
+     690
+    ],
+    "select": {
+     "hue": [
+      192,
+      250
+     ],
+     "minSat": 0.15,
+     "minVal": 0.15
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.6
+    },
+    "text": "Das Fernrohr ist rot."
+   }
+  ],
+  "file": "tools/quelle/all15.png"
+ },
+ {
+  "id": "all16",
+  "name": "Kristall-Bergwerk",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     222,
+     598,
+     330,
+     660
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     1005,
+     140,
+     1155,
+     272
+    ],
+    "select": {
+     "hue": [
+      25,
+      58
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.65
+    },
+    "text": "Der Bohrer rechts ist rot."
+   },
+   {
+    "box": [
+     750,
+     118,
+     895,
+     258
+    ],
+    "select": {
+     "hue": [
+      25,
+      58
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Bagger oben ist grün."
+   },
+   {
+    "box": [
+     495,
+     605,
+     578,
+     705
+    ],
+    "select": {
+     "hue": [
+      325,
+      20
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Das rosa Alien ist blau."
+   },
+   {
+    "box": [
+     390,
+     630,
+     435,
+     675
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Der kleine Werkzeugkasten ist grün."
+   },
+   {
+    "box": [
+     430,
+     550,
+     500,
+     665
+    ],
+    "select": {
+     "hue": [
+      188,
+      240
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Das blaue Alien ist orange."
+   },
+   {
+    "box": [
+     358,
+     518,
+     435,
+     610
+    ],
+    "select": {
+     "hue": [
+      255,
+      325
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.5
+    },
+    "text": "Die lila Kristallhöhle ist grün."
+   },
+   {
+    "box": [
+     1198,
+     775,
+     1258,
+     898
+    ],
+    "select": {
+     "hue": [
+      340,
+      22
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der rote Kristall rechts ist blau."
+   },
+   {
+    "box": [
+     670,
+     630,
+     795,
+     715
+    ],
+    "select": {
+     "hue": [
+      14,
+      40
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die orange Lore ist blau."
+   }
+  ],
+  "file": "tools/quelle/all16.png"
+ },
+ {
+  "id": "all17",
+  "name": "Eislaufen im Weltall",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     888,
+     655,
+     1098,
+     755
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Schlitten ist grün."
+   },
+   {
+    "box": [
+     855,
+     552,
+     922,
+     665
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Thermosflasche ist rot."
+   },
+   {
+    "box": [
+     968,
+     760,
+     1058,
+     898
+    ],
+    "select": {
+     "hue": [
+      185,
+      240
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 48,
+     "sat": 0.8
+    },
+    "text": "Der Eimer ist gelb."
+   },
+   {
+    "box": [
+     455,
+     425,
+     570,
+     610
+    ],
+    "select": {
+     "hue": [
+      65,
+      148
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 28,
+     "sat": 0.7
+    },
+    "text": "Das grüne Alien ist orange."
+   },
+   {
+    "box": [
+     1110,
+     495,
+     1242,
+     632
+    ],
+    "select": {
+     "hue": [
+      250,
+      325
+     ],
+     "minSat": 0.15
+    },
+    "change": {
+     "hue": 140,
+     "sat": 0.5
+    },
+    "text": "Der lila Kristall ist grün."
+   },
+   {
+    "box": [
+     240,
+     510,
+     362,
+     585
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   }
+  ],
+  "file": "tools/quelle/all17.png"
+ },
+ {
+  "id": "all18",
+  "name": "Die Roboter-Fabrik",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     296,
+     600,
+     400,
+     668
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     925,
+     535,
+     1028,
+     690
+    ],
+    "select": {
+     "hue": [
+      22,
+      48
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Der Greifarm rechts ist blau."
+   },
+   {
+    "box": [
+     205,
+     535,
+     260,
+     595
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die grüne Farbe im Topf ist rot."
+   },
+   {
+    "box": [
+     350,
+     510,
+     395,
+     555
+    ],
+    "select": {
+     "hue": [
+      295,
+      355
+     ],
+     "minSat": 0.25
+    },
+    "change": {
+     "hue": 200
+    },
+    "text": "Die rosa Farbe ist blau."
+   },
+   {
+    "box": [
+     118,
+     430,
+     155,
+     500
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der kleine rote Roboter ist blau."
+   },
+   {
+    "box": [
+     1200,
+     662,
+     1270,
+     742
+    ],
+    "select": {
+     "hue": [
+      345,
+      28
+     ],
+     "minSat": 0.4,
+     "blob": true
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Werkzeugkasten rechts ist grün."
+   },
+   {
+    "box": [
+     910,
+     800,
+     948,
+     850
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Der Kanister ist blau."
+   },
+   {
+    "box": [
+     565,
+     518,
+     618,
+     585
+    ],
+    "select": {
+     "hue": [
+      22,
+      48
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der orange Roboter in der Mitte ist grün."
+   },
+   {
+    "box": [
+     652,
+     640,
+     708,
+     730
+    ],
+    "select": {
+     "hue": [
+      33,
+      58
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 280
+    },
+    "text": "Der gelbe Roboter unten ist lila."
+   }
+  ],
+  "file": "tools/quelle/all18.png"
+ },
+ {
+  "id": "all19",
+  "name": "Garten auf dem Mars",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     440,
+     738,
+     640,
+     832
+    ],
+    "select": {
+     "hue": [
+      55,
+      222
+     ],
+     "minSat": 0.1,
+     "minVal": 0.35
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.65
+    },
+    "text": "Die Schubkarre ist rot."
+   },
+   {
+    "box": [
+     712,
+     665,
+     856,
+     785
+    ],
+    "select": {
+     "hue": [
+      33,
+      62
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die Giesskanne ist blau."
+   },
+   {
+    "box": [
+     968,
+     615,
+     1056,
+     712
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Eimer ist grün."
+   },
+   {
+    "box": [
+     935,
+     768,
+     1088,
+     895
+    ],
+    "select": {
+     "hue": [
+      245,
+      325
+     ],
+     "minSat": 0.18
+    },
+    "change": {
+     "hue": 110,
+     "sat": 0.5
+    },
+    "text": "Der Kohl ist grün."
+   },
+   {
+    "box": [
+     1176,
+     585,
+     1265,
+     672
+    ],
+    "select": {
+     "hue": [
+      36,
+      62
+     ],
+     "minSat": 0.45
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.7
+    },
+    "text": "Die Gummistiefel sind rot."
+   },
+   {
+    "box": [
+     72,
+     745,
+     250,
+     912
+    ],
+    "select": {
+     "hue": [
+      14,
+      42
+     ],
+     "minSat": 0.55,
+     "blob": true
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.8
+    },
+    "text": "Der grosse Kürbis ist gelb."
+   }
+  ],
+  "file": "tools/quelle/all19.png"
+ },
+ {
+  "id": "all20",
+  "name": "Weltraum-Bahnhof",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     222,
+     598,
+     322,
+     660
+    ],
+    "select": {
+     "hue": [
+      240,
+      330
+     ],
+     "minSat": 0.08
+    },
+    "change": {
+     "hue": 120
+    },
+    "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     125,
+     238,
+     245,
+     315
+    ],
+    "select": {
+     "hue": [
+      25,
+      62
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 0,
+     "sat": 0.65
+    },
+    "text": "Die gelbe Rakete links ist rot."
+   },
+   {
+    "box": [
+     190,
+     140,
+     340,
+     212
+    ],
+    "select": {
+     "hue": [
+      25,
+      62
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Die Rakete oben links ist blau."
+   },
+   {
+    "box": [
+     680,
+     45,
+     810,
+     185
+    ],
+    "select": {
+     "hue": [
+      30,
+      58
+     ],
+     "minSat": 0.35
+    },
+    "change": {
+     "hue": 40,
+     "sat": 0.06,
+     "valMul": 1.05
+    },
+    "text": "Die Uhr ist silbern."
+   },
+   {
+    "box": [
+     905,
+     592,
+     962,
+     708
+    ],
+    "select": {
+     "hue": [
+      275,
+      345
+     ],
+     "minSat": 0.2
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.55
+    },
+    "text": "Das lila Alien rechts ist grün."
+   },
+   {
+    "box": [
+     655,
+     495,
+     715,
+     615
+    ],
+    "select": {
+     "hue": [
+      12,
+      42
+     ],
+     "minSat": 0.45,
+     "blob": true
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Das orange Alien ist blau."
+   },
+   {
+    "box": [
+     360,
+     552,
+     480,
+     618
+    ],
+    "select": {
+     "hue": [
+      235,
+      330
+     ],
+     "minSat": 0.1
+    },
+    "change": {
+     "hue": 50,
+     "sat": 0.75
+    },
+    "text": "Der lila Koffer ist gelb."
+   },
+   {
+    "box": [
+     730,
+     778,
+     795,
+     850
+    ],
+    "select": {
+     "hue": [
+      3,
+      40
+     ],
+     "minSat": 0.38
+    },
+    "change": {
+     "hue": 210
+    },
+    "text": "Das kleine orange Tier ist blau."
+   },
+   {
+    "box": [
+     488,
+     568,
+     555,
+     712
+    ],
+    "select": {
+     "hue": [
+      65,
+      145
+     ],
+     "minSat": 0.3
+    },
+    "change": {
+     "hue": 310
+    },
+    "text": "Das grüne Alien mit dem Koffer ist rosa."
+   }
+  ],
+  "file": "tools/quelle/all20.png"
  }
 ]
