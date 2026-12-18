@@ -10454,83 +10454,47 @@
   "diffs": [
    {
     "box": [
-     135,
-     95,
-     298,
-     400
+     715,
+     134,
+     922,
+     448
     ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der Papagei ist grün."
+    "patch": true,
+    "text": "Ein Affe fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     440,
-     325,
-     555,
-     435
+     980,
+     748,
+     1118,
+     865
     ],
-    "select": {
-     "hue": [
-      192,
-      238
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der blaue Schmetterling ist rot."
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     1022,
-     345,
-     1145,
-     505
+     824,
+     807,
+     941,
+     927
     ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 100,
-     "sat": 0.6
-    },
-    "text": "Die Bananen sind grün."
+    "patch": true,
+    "text": "Ein Apfel statt der Kokosnuss.",
+    "op": "swap"
    },
    {
     "box": [
-     1000,
-     592,
-     1105,
-     698
+     182,
+     400,
+     274,
+     493
     ],
-    "select": {
-     "hue": [
-      315,
-      360
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 48,
-     "sat": 0.8
-    },
-    "text": "Die rosa Blüte ist gelb."
+    "patch": true,
+    "text": "Ein gelber Vogel ist dazugekommen.",
+    "op": "add"
    },
    {
     "box": [
@@ -10553,25 +10517,27 @@
    },
    {
     "box": [
-     312,
-     362,
-     388,
-     414
+     440,
+     325,
+     555,
+     435
     ],
     "select": {
      "hue": [
-      15,
-      45
+      192,
+      238
      ],
-     "minSat": 0.45
+     "minSat": 0.3
     },
     "change": {
-     "hue": 210
+     "hue": 0,
+     "sat": 0.7
     },
-    "text": "Der Schnabel vom Tukan ist blau."
+    "text": "Der blaue Schmetterling ist rot."
    }
   ],
-  "file": "tools/quelle/dsch1.png"
+  "file": "tools/quelle/dsch1.png",
+  "edit": "tools/quelle/dsch1_edit.png"
  },
  {
   "id": "dsch2",
@@ -10581,6 +10547,61 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     540,
+     204,
+     1004,
+     426
+    ],
+    "patch": true,
+    "text": "Der Regenbogen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     92,
+     770,
+     241,
+     886
+    ],
+    "patch": true,
+    "text": "Ein roter Koffer statt dem Rucksack.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1029,
+     508,
+     1154,
+     656
+    ],
+    "patch": true,
+    "text": "Der Waschbär fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     423,
+     505,
+     507,
+     604
+    ],
+    "patch": true,
+    "text": "Ein Flamingo fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     856,
+     558,
+     924,
+     623
+    ],
+    "patch": true,
+    "text": "Ein gelber Vogel sitzt auf dem Krokodil.",
+    "op": "add"
+   },
    {
     "box": [
      358,
@@ -10621,26 +10642,6 @@
    },
    {
     "box": [
-     248,
-     505,
-     495,
-     592
-    ],
-    "select": {
-     "hue": [
-      318,
-      360
-     ],
-     "minSat": 0.22
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.7
-    },
-    "text": "Die Flamingos sind gelb."
-   },
-   {
-    "box": [
      680,
      552,
      832,
@@ -10658,110 +10659,10 @@
      "sat": 0.55
     },
     "text": "Das Kanu ist grün."
-   },
-   {
-    "box": [
-     752,
-     592,
-     1008,
-     672
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 25,
-     "sat": 0.55,
-     "valMul": 0.85
-    },
-    "text": "Das Krokodil ist braun."
-   },
-   {
-    "box": [
-     1128,
-     592,
-     1240,
-     672
-    ],
-    "select": {
-     "hue": [
-      265,
-      335
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 200,
-     "sat": 0.6
-    },
-    "text": "Die lila Blumen sind blau."
-   },
-   {
-    "box": [
-     998,
-     708,
-     1038,
-     752
-    ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Ein Entlein ist blau."
-   },
-   {
-    "box": [
-     104,
-     775,
-     192,
-     872
-    ],
-    "select": {
-     "hue": [
-      22,
-      48
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.5
-    },
-    "text": "Der Rucksack ist grün."
-   },
-   {
-    "box": [
-     1200,
-     145,
-     1250,
-     225
-    ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.8
-    },
-    "text": "Der rote Papagei oben ist gelb."
    }
   ],
-  "file": "tools/quelle/dsch2.png"
+  "file": "tools/quelle/dsch2.png",
+  "edit": "tools/quelle/dsch2_edit.png"
  },
  {
   "id": "dsch3",
@@ -10773,81 +10674,47 @@
   "diffs": [
    {
     "box": [
-     495,
-     550,
-     585,
-     625
+     818,
+     159,
+     1028,
+     461
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Eimer im Boot ist blau."
+    "patch": true,
+    "text": "Der Reiher fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     480,
-     145,
-     600,
-     248
+     1059,
+     377,
+     1232,
+     537
     ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Die orange Libelle ist blau."
+    "patch": true,
+    "text": "Eine Ente statt der Schildkröte.",
+    "op": "swap"
    },
    {
     "box": [
-     608,
-     208,
-     735,
-     320
+     67,
+     747,
+     202,
+     882
     ],
-    "select": {
-     "hue": [
-      245,
-      330
-     ],
-     "minSat": 0.07
-    },
-    "change": {
-     "hue": 120,
-     "satMul": 2.2
-    },
-    "text": "Die lila Libelle ist grün."
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     1065,
-     185,
-     1168,
-     298
+     578,
+     738,
+     711,
+     842
     ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 100,
-     "sat": 0.6
-    },
-    "text": "Die Bananen sind grün."
+    "patch": true,
+    "text": "Ein Fisch springt aus dem Wasser.",
+    "op": "add"
    },
    {
     "box": [
@@ -10870,27 +10737,26 @@
    },
    {
     "box": [
-     1105,
-     720,
-     1248,
-     850
+     495,
+     550,
+     585,
+     625
     ],
     "select": {
      "hue": [
-      65,
-      145
+      345,
+      22
      ],
-     "minSat": 0.35,
-     "blob": true
+     "minSat": 0.4
     },
     "change": {
-     "hue": 28,
-     "sat": 0.7
+     "hue": 215
     },
-    "text": "Der Frosch rechts ist orange."
+    "text": "Der Eimer im Boot ist blau."
    }
   ],
-  "file": "tools/quelle/dsch3.png"
+  "file": "tools/quelle/dsch3.png",
+  "edit": "tools/quelle/dsch3_edit.png"
  },
  {
   "id": "dsch4",
@@ -10900,6 +10766,83 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     957,
+     89,
+     1165,
+     247
+    ],
+    "patch": true,
+    "text": "Der Affe rechts fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     371,
+     240,
+     478,
+     314
+    ],
+    "patch": true,
+    "text": "Eine Fledermaus fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     851,
+     163,
+     956,
+     223
+    ],
+    "patch": true,
+    "text": "Die zweite Fledermaus fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     922,
+     729,
+     987,
+     801
+    ],
+    "patch": true,
+    "text": "Der goldene Becher fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     377,
+     862,
+     446,
+     926
+    ],
+    "patch": true,
+    "text": "Ein blauer Schmetterling auf der Treppe.",
+    "op": "add"
+   },
+   {
+    "box": [
+     915,
+     549,
+     979,
+     605
+    ],
+    "patch": true,
+    "text": "Der Forscher trägt eine rote Mütze.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     732,
+     578,
+     812,
+     642
+    ],
+    "patch": true,
+    "text": "Ein Korb statt dem Fass.",
+    "op": "swap"
+   },
    {
     "box": [
      325,
@@ -10921,45 +10864,6 @@
    },
    {
     "box": [
-     140,
-     55,
-     210,
-     195
-    ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der Papagei links ist blau."
-   },
-   {
-    "box": [
-     1140,
-     55,
-     1235,
-     180
-    ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der Papagei oben rechts ist grün."
-   },
-   {
-    "box": [
      955,
      255,
      1125,
@@ -10977,108 +10881,10 @@
      "sat": 0.65
     },
     "text": "Der Leguan ist orange."
-   },
-   {
-    "box": [
-     1190,
-     478,
-     1242,
-     530
-    ],
-    "select": {
-     "hue": [
-      192,
-      238
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.8
-    },
-    "text": "Der blaue Schmetterling ist gelb."
-   },
-   {
-    "box": [
-     1125,
-     452,
-     1180,
-     498
-    ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Der orange Schmetterling rechts ist lila."
-   },
-   {
-    "box": [
-     30,
-     510,
-     98,
-     595
-    ],
-    "select": {
-     "hue": [
-      10,
-      36
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 210,
-     "sat": 0.55
-    },
-    "text": "Die Vase links ist blau."
-   },
-   {
-    "box": [
-     312,
-     566,
-     364,
-     604
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Der kleine Frosch ist rot."
-   },
-   {
-    "box": [
-     235,
-     310,
-     268,
-     348
-    ],
-    "select": {
-     "hue": [
-      12,
-      40
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der orange Schmetterling links ist blau."
    }
   ],
-  "file": "tools/quelle/dsch4.png"
+  "file": "tools/quelle/dsch4.png",
+  "edit": "tools/quelle/dsch4_edit.png"
  },
  {
   "id": "dsch5",
@@ -11088,6 +10894,50 @@
    "kids"
   ],
   "diffs": [
+   {
+    "box": [
+     808,
+     472,
+     1002,
+     790
+    ],
+    "patch": true,
+    "text": "Eine Wassermelone statt der Ananas.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     742,
+     76,
+     941,
+     252
+    ],
+    "patch": true,
+    "text": "Der Kolibri fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     663,
+     775,
+     782,
+     868
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     578,
+     366,
+     693,
+     478
+    ],
+    "patch": true,
+    "text": "Ein gelber Schmetterling ist dazugekommen.",
+    "op": "add"
+   },
    {
     "box": [
      208,
@@ -11125,94 +10975,10 @@
      "hue": 215
     },
     "text": "Die rote Blüte ist blau."
-   },
-   {
-    "box": [
-     717,
-     419,
-     851,
-     552
-    ],
-    "select": {
-     "hue": [
-      190,
-      245
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 330
-    },
-    "text": "Der blaue Schmetterling ist rosa."
-   },
-   {
-    "box": [
-     1024,
-     448,
-     1176,
-     600
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 100,
-     "sat": 0.6
-    },
-    "text": "Die Bananen sind grün."
-   },
-   {
-    "box": [
-     944,
-     150,
-     1064,
-     238
-    ],
-    "select": {
-     "hue": [
-      10,
-      50
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 320
-    },
-    "text": "Der Schnabel des Tukans ist rosa."
-   },
-   {
-    "box": [
-     1024,
-     672,
-     1224,
-     848
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.45,
-     "blob": true,
-     "seed": [
-      1104,
-      744
-     ],
-     "minVal": 0.55
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.7
-    },
-    "text": "Der Frosch hat einen orangen Rücken."
    }
   ],
-  "file": "tools/quelle/dsch5.png"
+  "file": "tools/quelle/dsch5.png",
+  "edit": "tools/quelle/dsch5_edit.png"
  },
  {
   "id": "dsch6",
@@ -11222,6 +10988,50 @@
    "kids"
   ],
   "diffs": [
+   {
+    "box": [
+     664,
+     703,
+     905,
+     863
+    ],
+    "patch": true,
+    "text": "Ein Krebs statt der Schildkröte.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1023,
+     526,
+     1163,
+     657
+    ],
+    "patch": true,
+    "text": "Ein Entlein statt dem Schmetterling.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     916,
+     798,
+     1023,
+     903
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1118,
+     495,
+     1224,
+     596
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      208,
@@ -11259,87 +11069,10 @@
      "hue": 215
     },
     "text": "Der Eimer ist blau."
-   },
-   {
-    "box": [
-     1032,
-     536,
-     1120,
-     624
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der gelbe Schmetterling ist blau."
-   },
-   {
-    "box": [
-     1024,
-     160,
-     1128,
-     264
-    ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der Eisvogel hat einen grünen Bauch."
-   },
-   {
-    "box": [
-     896,
-     616,
-     1016,
-     704
-    ],
-    "select": {
-     "hue": [
-      305,
-      10
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Die rosa Seerose ist blau."
-   },
-   {
-    "box": [
-     480,
-     832,
-     568,
-     928
-    ],
-    "select": {
-     "hue": [
-      30,
-      62
-     ],
-     "minSat": 0.55,
-     "blob": true,
-     "minVal": 0.5
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Die Schaufel ist grün."
    }
   ],
-  "file": "tools/quelle/dsch6.png"
+  "file": "tools/quelle/dsch6.png",
+  "edit": "tools/quelle/dsch6_edit.png"
  },
  {
   "id": "dsch7",
@@ -11349,6 +11082,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     700,
+     450,
+     791,
+     549
+    ],
+    "patch": true,
+    "text": "Ein rotes Handtuch statt der Decke an der Wäscheleine.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     317,
+     293,
+     422,
+     384
+    ],
+    "patch": true,
+    "text": "Das Faultier fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     732,
+     680,
+     813,
+     774
+    ],
+    "patch": true,
+    "text": "Eine Katze ist auf der Brücke.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1020,
+     39,
+     1107,
+     125
+    ],
+    "patch": true,
+    "text": "Der Tukan auf dem Dach fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     870,
+     180,
+     952,
+     245
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     906,
+     291,
+     953,
+     387
+    ],
+    "patch": true,
+    "text": "Das Windspiel fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      344,
@@ -11389,69 +11188,6 @@
    },
    {
     "box": [
-     1104,
-     440,
-     1240,
-     509
-    ],
-    "select": {
-     "hue": [
-      355,
-      24
-     ],
-     "minSat": 0.45,
-     "minVal": 0.55,
-     "blob": true,
-     "seed": [
-      1176,
-      488
-     ]
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Die Hängematte rechts ist grün."
-   },
-   {
-    "box": [
-     541,
-     528,
-     576,
-     576
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Das Kind auf der Brücke trägt ein blaues T-Shirt."
-   },
-   {
-    "box": [
-     664,
-     696,
-     704,
-     744
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 350
-    },
-    "text": "Der Junge vorne trägt ein rotes T-Shirt."
-   },
-   {
-    "box": [
      840,
      896,
      912,
@@ -11468,69 +11204,10 @@
      "hue": 215
     },
     "text": "Die Kiste unten ist blau."
-   },
-   {
-    "box": [
-     528,
-     768,
-     576,
-     808
-    ],
-    "select": {
-     "hue": [
-      165,
-      215
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.7
-    },
-    "text": "Der Junge links trägt ein oranges T-Shirt."
-   },
-   {
-    "box": [
-     888,
-     856,
-     936,
-     896
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.5,
-     "blob": true
-    },
-    "change": {
-     "hue": 100,
-     "sat": 0.6
-    },
-    "text": "Die Bananen in der Hängematte sind grün."
-   },
-   {
-    "box": [
-     1036,
-     52,
-     1090,
-     84
-    ],
-    "select": {
-     "hue": [
-      15,
-      55
-     ],
-     "minSat": 0.5
-    },
-    "change": {
-     "hue": 320
-    },
-    "text": "Beim Tukan auf dem Dach ist das Gelb rosa."
    }
   ],
-  "file": "tools/quelle/dsch7.png"
+  "file": "tools/quelle/dsch7.png",
+  "edit": "tools/quelle/dsch7_edit.png"
  },
  {
   "id": "dsch8",
@@ -11540,6 +11217,50 @@
    "kids"
   ],
   "diffs": [
+   {
+    "box": [
+     747,
+     776,
+     941,
+     931
+    ],
+    "patch": true,
+    "text": "Ein roter Eimer statt der Giesskanne.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     672,
+     595,
+     844,
+     742
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     760,
+     185,
+     951,
+     338
+    ],
+    "patch": true,
+    "text": "Ein blauer Vogel ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     52,
+     559,
+     219,
+     681
+    ],
+    "patch": true,
+    "text": "Die Raupe fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      280,
@@ -11561,25 +11282,6 @@
    },
    {
     "box": [
-     320,
-     115,
-     451,
-     243
-    ],
-    "select": {
-     "hue": [
-      190,
-      245
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der blaue Schmetterling ist grün."
-   },
-   {
-    "box": [
      131,
      419,
      256,
@@ -11596,66 +11298,10 @@
      "hue": 215
     },
     "text": "Der Marienkäfer ist blau."
-   },
-   {
-    "box": [
-     760,
-     784,
-     928,
-     912
-    ],
-    "select": {
-     "hue": [
-      185,
-      235
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 0
-    },
-    "text": "Die Giesskanne ist rot."
-   },
-   {
-    "box": [
-     629,
-     120,
-     760,
-     245
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der gelbe Schmetterling ist blau."
-   },
-   {
-    "box": [
-     952,
-     800,
-     1048,
-     864
-    ],
-    "select": {
-     "hue": [
-      340,
-      35
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Pilz ist blau."
    }
   ],
-  "file": "tools/quelle/dsch8.png"
+  "file": "tools/quelle/dsch8.png",
+  "edit": "tools/quelle/dsch8_edit.png"
  },
  {
   "id": "dsch9",
@@ -11665,6 +11311,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     262,
+     508,
+     461,
+     605
+    ],
+    "patch": true,
+    "text": "Der Ameisenbär fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     77,
+     128,
+     152,
+     231
+    ],
+    "patch": true,
+    "text": "Eine Eule fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1086,
+     664,
+     1173,
+     751
+    ],
+    "patch": true,
+    "text": "Ein weisser Hase ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     419,
+     321,
+     528,
+     408
+    ],
+    "patch": true,
+    "text": "Die zwei Tukane fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     906,
+     604,
+     973,
+     672
+    ],
+    "patch": true,
+    "text": "Eine Trommel statt der Gitarre.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     151,
+     692,
+     222,
+     748
+    ],
+    "patch": true,
+    "text": "Das Fernglas fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      296,
@@ -11705,124 +11417,6 @@
    },
    {
     "box": [
-     1176,
-     712,
-     1248,
-     760
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Die rote Kiste ist grün."
-   },
-   {
-    "box": [
-     760,
-     800,
-     832,
-     856
-    ],
-    "select": {
-     "hue": [
-      15,
-      45
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der orange Frosch ist grün."
-   },
-   {
-    "box": [
-     672,
-     744,
-     739,
-     792
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3,
-     "blob": true
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.7
-    },
-    "text": "Der grüne Frosch ist orange."
-   },
-   {
-    "box": [
-     136,
-     624,
-     200,
-     696
-    ],
-    "select": {
-     "hue": [
-      18,
-      45
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Rucksack ist blau."
-   },
-   {
-    "box": [
-     960,
-     304,
-     1016,
-     352
-    ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der Schmetterling ist blau."
-   },
-   {
-    "box": [
-     979,
-     600,
-     1032,
-     632
-    ],
-    "select": {
-     "hue": [
-      165,
-      225
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.55
-    },
-    "text": "Der Schlafsack ist rot."
-   },
-   {
-    "box": [
      1160,
      824,
      1200,
@@ -11843,7 +11437,8 @@
     "text": "Das Chamäleon ist orange."
    }
   ],
-  "file": "tools/quelle/dsch9.png"
+  "file": "tools/quelle/dsch9.png",
+  "edit": "tools/quelle/dsch9_edit.png"
  },
  {
   "id": "dsch10",
@@ -11853,6 +11448,61 @@
    "kids"
   ],
   "diffs": [
+   {
+    "box": [
+     746,
+     751,
+     875,
+     854
+    ],
+    "patch": true,
+    "text": "Statt der Schildkröte sitzt ein Frosch auf dem Stein.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     557,
+     839,
+     664,
+     933
+    ],
+    "patch": true,
+    "text": "Neben dem Eimer sitzt eine Maus.",
+    "op": "add"
+   },
+   {
+    "box": [
+     510,
+     755,
+     594,
+     862
+    ],
+    "patch": true,
+    "text": "Im Eimer steckt ein Windrad statt einer Schaufel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1118,
+     704,
+     1206,
+     775
+    ],
+    "patch": true,
+    "text": "Die Schnecke auf dem Stein fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     291,
+     442,
+     385,
+     521
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      240,
@@ -11871,106 +11521,9 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     872,
-     608,
-     968,
-     792
-    ],
-    "select": {
-     "hue": [
-      320,
-      10
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 270
-    },
-    "text": "Der Flamingo ist lila."
-   },
-   {
-    "box": [
-     480,
-     824,
-     563,
-     912
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der gelbe Eimer ist blau."
-   },
-   {
-    "box": [
-     109,
-     608,
-     173,
-     669
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der gelbe Schmetterling ist blau."
-   },
-   {
-    "box": [
-     1088,
-     269,
-     1149,
-     365
-    ],
-    "select": {
-     "hue": [
-      170,
-      240
-     ],
-     "minSat": 0.15
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Der Papagei hat einen roten Kopf."
-   },
-   {
-    "box": [
-     653,
-     733,
-     728,
-     787
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 50
-    },
-    "text": "Die Seerose ist gelb."
    }
   ],
-  "file": "tools/quelle/dsch10.png"
+  "file": "tools/quelle/dsch10.png",
+  "edit": "tools/quelle/dsch10_edit.png"
  }
 ]

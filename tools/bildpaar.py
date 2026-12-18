@@ -9,6 +9,13 @@ select: welche Pixel in der Box betroffen sind
   {"minSat": 0.3, "minVal": 0.2, "maxSat": 1, "maxVal": 1}
   {"blob": true, "seed": [x, y]}  nur das zusammenhängende Objekt an der Boxmitte (oder am Punkt seed)
 change: {"hue": neuer Farbton in Grad} oder {"shift": Grad}, optional "sat", "valMul"
+
+Bearbeitete Fassung (weglassen, dazufügen, austauschen):
+  Der Eintrag bekommt "edit": "tools/quelle/<id>_edit.png", eine Fassung desselben Bildes,
+  in der nur einzelne Dinge geändert sind (z. B. per Gemini-Bearbeitung).
+  Ein Unterschied mit "patch": true übernimmt in seiner Box nur die Pixel, die sich in der
+  bearbeiteten Fassung deutlich unterscheiden (Schwelle "thr", Standard 0.17; mindestens
+  "minPx" Pixel, Standard 120), weich eingeblendet. "op" ist "remove", "add" oder "swap".
 Ergebnis: app/src/main/assets/levels/<id>_a.jpg, <id>_b.jpg und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
 import json, os
@@ -57,8 +64,26 @@ for lv in cfg:
     a = np.asarray(img).astype(np.float64) / 255
     b = a.copy()
     diffs = []
+    edit = None
+    if lv.get('edit'):
+        edit = np.asarray(Image.open(lv['edit']).convert('RGB').resize((W, H), Image.LANCZOS)).astype(np.float64) / 255
     for d in lv['diffs']:
         x0, y0, x1, y1 = [int(v) for v in d['box']]
+        if d.get('patch'):
+            # Stelle aus dem von Gemini bearbeiteten Bild übernehmen (nur dort, wo es sich wirklich unterscheidet)
+            import cv2
+            diff = (np.abs(edit[y0:y1, x0:x1] - a[y0:y1, x0:x1]).max(-1) > d.get('thr', 0.17)).astype(np.uint8)
+            diff = cv2.morphologyEx(diff, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+            diff = cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+            if diff.sum() < d.get('minPx', 120):
+                print(f'⚠ {lv["id"]}: Unterschied «{d["text"]}» betrifft nur {int(diff.sum())} Pixel, nicht eingebaut'); continue
+            soft = cv2.GaussianBlur(cv2.dilate(diff, np.ones((13, 13), np.uint8)).astype(np.float64), (0, 0), 3)[..., None]
+            b[y0:y1, x0:x1] = edit[y0:y1, x0:x1] * soft + b[y0:y1, x0:x1] * (1 - soft)
+            ys, xs = np.nonzero(diff); n = len(xs)
+            qx0, qx1 = np.percentile(xs, [3, 97]) + x0; qy0, qy1 = np.percentile(ys, [3, 97]) + y0
+            cx, cy = (qx0 + qx1) / 2, (qy0 + qy1) / 2; r = max(qx1 - qx0, qy1 - qy0) / 2 * 1.1
+            diffs.append({'x': round(cx, 1), 'y': round(cy, 1), 'r': round(min(max(r, W * 0.035), W * 0.11), 1), 'text': d['text'], 'op': d.get('op', 'swap')})
+            print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel aus Bearbeitung)'); continue
         reg = b[y0:y1, x0:x1]
         h, s, v = rgb_to_hsv(reg)
         sel = d.get('select', {})
