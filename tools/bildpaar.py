@@ -14,7 +14,8 @@ Bearbeitete Fassung (weglassen, dazufügen, austauschen):
   Der Eintrag bekommt "edit": "tools/quelle/<id>_edit.png", eine Fassung desselben Bildes,
   in der nur einzelne Dinge geändert sind (z. B. per Gemini-Bearbeitung).
   Ein Unterschied mit "patch": true übernimmt in seiner Box nur die Pixel, die sich in der
-  bearbeiteten Fassung deutlich unterscheiden (Schwelle "thr", Standard 0.17; mindestens
+  bearbeiteten Fassung deutlich unterscheiden (Schwelle "thr", Standard 0.17, beim
+  Weglassen 0.10; Löcher werden gefüllt; mindestens
   "minPx" Pixel, Standard 120), weich eingeblendet. "op" ist "remove", "add" oder "swap".
 Ergebnis: app/src/main/assets/levels/<id>_a.jpg, <id>_b.jpg und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
@@ -72,9 +73,13 @@ for lv in cfg:
         if d.get('patch'):
             # Stelle aus dem von Gemini bearbeiteten Bild übernehmen (nur dort, wo es sich wirklich unterscheidet)
             import cv2
-            diff = (np.abs(edit[y0:y1, x0:x1] - a[y0:y1, x0:x1]).max(-1) > d.get('thr', 0.17)).astype(np.uint8)
+            thr = d.get('thr', 0.10 if d.get('op') == 'remove' else 0.17)
+            diff = (np.abs(edit[y0:y1, x0:x1] - a[y0:y1, x0:x1]).max(-1) > thr).astype(np.uint8)
             diff = cv2.morphologyEx(diff, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
-            diff = cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+            diff = cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8))
+            # Löcher füllen, damit von entfernten Dingen keine hellen Teile stehen bleiben
+            ff = np.pad(diff, 1).copy(); cv2.floodFill(ff, None, (0, 0), 1)
+            diff = diff | (1 - ff[1:-1, 1:-1])
             if diff.sum() < d.get('minPx', 120):
                 print(f'⚠ {lv["id"]}: Unterschied «{d["text"]}» betrifft nur {int(diff.sum())} Pixel, nicht eingebaut'); continue
             soft = cv2.GaussianBlur(cv2.dilate(diff, np.ones((13, 13), np.uint8)).astype(np.float64), (0, 0), 3)[..., None]

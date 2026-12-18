@@ -5765,43 +5765,47 @@
   "diffs": [
    {
     "box": [
-     80,
-     590,
-     215,
-     730
+     218,
+     143,
+     368,
+     260
     ],
-    "select": {
-     "hue": [
-      340,
-      20
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Eimer ist blau."
+    "patch": true,
+    "text": "Eine Katze liegt auf dem Dach.",
+    "op": "add"
    },
    {
     "box": [
-     610,
-     410,
-     700,
-     515
+     1106,
+     793,
+     1229,
+     922
     ],
-    "select": {
-     "hue": [
-      165,
-      240
-     ],
-     "minSat": 0.12
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.75,
-     "valMul": 1.05
-    },
-    "text": "Die Giesskanne ist gelb."
+    "patch": true,
+    "text": "Die Maus fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     956,
+     794,
+     1049,
+     912
+    ],
+    "patch": true,
+    "text": "Eine Birne statt dem Apfel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     124,
+     779,
+     199,
+     848
+    ],
+    "patch": true,
+    "text": "Der Marienkäfer fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -5824,66 +5828,26 @@
    },
    {
     "box": [
-     1095,
-     475,
-     1225,
-     595
+     80,
+     590,
+     215,
+     730
     ],
     "select": {
      "hue": [
-      15,
-      40
+      340,
+      20
      ],
-     "minSat": 0.5
+     "minSat": 0.35
     },
     "change": {
-     "hue": 100,
-     "satMul": 0.6,
-     "valMul": 0.85
+     "hue": 215
     },
-    "text": "Der Kürbis ist grün."
-   },
-   {
-    "box": [
-     1000,
-     505,
-     1105,
-     610
-    ],
-    "select": {
-     "hue": [
-      250,
-      320
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Stiefel sind rot."
-   },
-   {
-    "box": [
-     1100,
-     612,
-     1208,
-     715
-    ],
-    "select": {
-     "hue": [
-      320,
-      45
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 205
-    },
-    "text": "Der Schmetterling ist blau."
+    "text": "Der Eimer ist blau."
    }
   ],
-  "file": "tools/quelle/hof7.png"
+  "file": "tools/quelle/hof7.png",
+  "edit": "tools/quelle/hof7_edit.png"
  },
  {
   "id": "hof8",
@@ -5895,22 +5859,69 @@
   "diffs": [
    {
     "box": [
-     655,
-     480,
-     945,
-     690
+     820,
+     45,
+     1007,
+     246
     ],
-    "select": {
-     "hue": [
-      340,
-      20
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Traktor ist blau."
+    "patch": true,
+    "text": "Die Windmühle fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     670,
+     664,
+     819,
+     794
+    ],
+    "patch": true,
+    "text": "Der Hund fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     148,
+     828,
+     246,
+     948
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Hasen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1126,
+     196,
+     1218,
+     297
+    ],
+    "patch": true,
+    "text": "Die Vogelscheuche fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     907,
+     883,
+     1012,
+     946
+    ],
+    "patch": true,
+    "text": "Eine Schildkröte statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1071,
+     38,
+     1146,
+     127
+    ],
+    "patch": true,
+    "text": "Ein Vogel am Himmel fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -5930,27 +5941,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     1040,
-     808,
-     1122,
-     890
-    ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Gummistiefel sind rot."
    },
    {
     "box": [
@@ -5975,108 +5965,28 @@
    },
    {
     "box": [
-     175,
-     390,
-     258,
-     442
+     1040,
+     808,
+     1122,
+     890
     ],
     "select": {
      "hue": [
-      320,
-      25
+      38,
+      62
      ],
-     "minSat": 0.08,
-     "minVal": 0.5,
-     "blob": true
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.5,
-     "valMul": 0.72
-    },
-    "text": "Das Schwein links ist braun."
-   },
-   {
-    "box": [
-     0,
-     170,
-     98,
-     265
-    ],
-    "select": {
-     "hue": [
-      0,
-      28
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Das Hausdach ist blau."
-   },
-   {
-    "box": [
-     1205,
-     580,
-     1250,
-     642
-    ],
-    "select": {
-     "hue": [
-      80,
-      200
-     ],
-     "minSat": 0.1,
+     "minSat": 0.45,
      "blob": true
     },
     "change": {
      "hue": 0,
      "sat": 0.7
     },
-    "text": "Die Giesskanne rechts ist rot."
-   },
-   {
-    "box": [
-     722,
-     855,
-     765,
-     892
-    ],
-    "select": {
-     "hue": [
-      55,
-      160
-     ],
-     "minSat": 0.22,
-     "blob": true
-    },
-    "change": {
-     "hue": 28
-    },
-    "text": "Der Frosch ist orange."
-   },
-   {
-    "box": [
-     240,
-     695,
-     268,
-     752
-    ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Thermosflasche ist blau."
+    "text": "Die Gummistiefel sind rot."
    }
   ],
-  "file": "tools/quelle/hof8.png"
+  "file": "tools/quelle/hof8.png",
+  "edit": "tools/quelle/hof8_edit.png"
  },
  {
   "id": "hof9",
@@ -6088,66 +5998,47 @@
   "diffs": [
    {
     "box": [
-     850,
-     530,
-     1135,
-     705
+     823,
+     754,
+     980,
+     893
     ],
-    "select": {
-     "hue": [
-      150,
-      222
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Schubkarre ist rot."
+    "patch": true,
+    "text": "Ein Hase statt dem Igel.",
+    "op": "swap"
    },
    {
     "box": [
-     1150,
-     385,
-     1235,
-     475
+     164,
+     219,
+     296,
+     349
     ],
-    "select": {
-     "hue": [
-      215,
-      345
-     ],
-     "minSat": 0.05,
-     "minVal": 0.35,
-     "blob": true
-    },
-    "change": {
-     "hue": 115,
-     "sat": 0.6
-    },
-    "text": "Der Eimer ist grün."
+    "patch": true,
+    "text": "Eine Krähe fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     1045,
-     355,
-     1150,
-     460
+     1141,
+     825,
+     1242,
+     910
     ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.06
-    },
-    "text": "Das Eichhörnchen ist grau."
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     47,
+     657,
+     123,
+     724
+    ],
+    "patch": true,
+    "text": "Ein gelber Schmetterling ist dazugekommen.",
+    "op": "add"
    },
    {
     "box": [
@@ -6170,46 +6061,27 @@
    },
    {
     "box": [
-     790,
-     405,
-     890,
-     500
+     850,
+     530,
+     1135,
+     705
     ],
     "select": {
      "hue": [
-      12,
-      40
+      150,
+      222
      ],
-     "minSat": 0.5,
-     "blob": true
+     "minSat": 0.1
     },
     "change": {
-     "hue": 52,
-     "sat": 0.8
+     "hue": 0,
+     "sat": 0.7
     },
-    "text": "Ein Kürbis ist gelb."
-   },
-   {
-    "box": [
-     95,
-     420,
-     215,
-     485
-    ],
-    "select": {
-     "hue": [
-      340,
-      24
-     ],
-     "minSat": 0.38
-    },
-    "change": {
-     "hue": 90
-    },
-    "text": "Die Äpfel im Korb sind grün."
+    "text": "Die Schubkarre ist rot."
    }
   ],
-  "file": "tools/quelle/hof9.png"
+  "file": "tools/quelle/hof9.png",
+  "edit": "tools/quelle/hof9_edit.png"
  },
  {
   "id": "hof10",
@@ -6221,43 +6093,69 @@
   "diffs": [
    {
     "box": [
-     368,
-     280,
-     640,
-     360
+     531,
+     516,
+     764,
+     762
     ],
-    "select": {
-     "hue": [
-      180,
-      250
-     ],
-     "minSat": 0.08,
-     "minVal": 0.4
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Das blaue Marktdach ist rot."
+    "patch": true,
+    "text": "Ein weisses Pferd statt dem Esel.",
+    "op": "swap"
    },
    {
     "box": [
-     790,
-     185,
-     890,
-     255
+     1130,
+     229,
+     1269,
+     351
     ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Traktor hinten ist blau."
+    "patch": true,
+    "text": "Die Ballons rechts fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     11,
+     377,
+     121,
+     496
+    ],
+    "patch": true,
+    "text": "Die Ballons links fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     779,
+     818,
+     881,
+     930
+    ],
+    "patch": true,
+    "text": "Eine Gans fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     222,
+     764,
+     287,
+     851
+    ],
+    "patch": true,
+    "text": "Eine schwarze Katze ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1150,
+     95,
+     1228,
+     165
+    ],
+    "patch": true,
+    "text": "Der Hahn fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -6280,29 +6178,10 @@
    },
    {
     "box": [
-     1210,
-     590,
-     1252,
-     665
-    ],
-    "select": {
-     "hue": [
-      240,
-      330
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 95
-    },
-    "text": "Die Trauben rechts sind grün."
-   },
-   {
-    "box": [
-     125,
-     500,
-     210,
-     555
+     790,
+     185,
+     890,
+     255
     ],
     "select": {
      "hue": [
@@ -6312,70 +6191,9 @@
      "minSat": 0.4
     },
     "change": {
-     "hue": 52,
-     "sat": 0.8
+     "hue": 215
     },
-    "text": "Die Äpfel in der Kiste sind gelb."
-   },
-   {
-    "box": [
-     165,
-     580,
-     225,
-     625
-    ],
-    "select": {
-     "hue": [
-      14,
-      40
-     ],
-     "minSat": 0.5
-    },
-    "change": {
-     "hue": 100,
-     "satMul": 0.6,
-     "valMul": 0.85
-    },
-    "text": "Die Kürbisse sind grün."
-   },
-   {
-    "box": [
-     452,
-     650,
-     510,
-     725
-    ],
-    "select": {
-     "hue": [
-      0,
-      30
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 125
-    },
-    "text": "Der Junge hat ein grünes T-Shirt."
-   },
-   {
-    "box": [
-     70,
-     318,
-     385,
-     408
-    ],
-    "select": {
-     "hue": [
-      355,
-      26
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Das Marktdach links ist blau."
+    "text": "Der Traktor hinten ist blau."
    },
    {
     "box": [
@@ -6397,7 +6215,8 @@
     "text": "Die Sonnenblumen sind orange."
    }
   ],
-  "file": "tools/quelle/hof10.png"
+  "file": "tools/quelle/hof10.png",
+  "edit": "tools/quelle/hof10_edit.png"
  },
  {
   "id": "hof11",
@@ -6409,65 +6228,47 @@
   "diffs": [
    {
     "box": [
-     900,
-     420,
-     1170,
-     560
+     845,
+     711,
+     968,
+     819
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 48,
-     "sat": 0.8
-    },
-    "text": "Das Ruderboot ist gelb."
+    "patch": true,
+    "text": "Ein Igel ist dazugekommen.",
+    "op": "add"
    },
    {
     "box": [
-     875,
-     580,
-     1010,
-     690
+     811,
+     260,
+     965,
+     408
     ],
-    "select": {
-     "hue": [
-      190,
-      235
-     ],
-     "minSat": 0.3,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Giesskanne ist rot."
+    "patch": true,
+    "text": "Die Schildkröte fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     870,
-     815,
-     962,
-     905
+     388,
+     508,
+     513,
+     677
     ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der Gummistiefel ist rot."
+    "patch": true,
+    "text": "Ein Vogel statt dem Frosch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     72,
+     844,
+     163,
+     920
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -6490,44 +6291,27 @@
    },
    {
     "box": [
-     950,
-     95,
-     1120,
-     200
+     900,
+     420,
+     1170,
+     560
     ],
     "select": {
      "hue": [
       345,
       22
      ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Scheune ist blau."
-   },
-   {
-    "box": [
-     255,
-     400,
-     395,
-     515
-    ],
-    "select": {
-     "hue": [
-      12,
-      45
-     ],
      "minSat": 0.4
     },
     "change": {
-     "hue": 205
+     "hue": 48,
+     "sat": 0.8
     },
-    "text": "Die Libelle ist blau."
+    "text": "Das Ruderboot ist gelb."
    }
   ],
-  "file": "tools/quelle/hof11.png"
+  "file": "tools/quelle/hof11.png",
+  "edit": "tools/quelle/hof11_edit.png"
  },
  {
   "id": "alp8",
@@ -6539,43 +6323,47 @@
   "diffs": [
    {
     "box": [
-     120,
-     590,
-     212,
-     685
+     928,
+     526,
+     1079,
+     691
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Eimer ist blau."
+    "patch": true,
+    "text": "Eine Giesskanne statt der Milchkanne.",
+    "op": "swap"
    },
    {
     "box": [
-     45,
-     755,
-     215,
-     935
+     20,
+     636,
+     160,
+     738
     ],
-    "select": {
-     "hue": [
-      32,
-      56
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65
-    },
-    "text": "Der Rucksack ist rot."
+    "patch": true,
+    "text": "Der Igel fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     653,
+     537,
+     752,
+     623
+    ],
+    "patch": true,
+    "text": "Ein Vogel sitzt auf dem Hocker.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1125,
+     828,
+     1195,
+     884
+    ],
+    "patch": true,
+    "text": "Der Marienkäfer fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -6598,65 +6386,26 @@
    },
    {
     "box": [
-     752,
-     28,
-     890,
-     172
+     120,
+     590,
+     212,
+     685
     ],
     "select": {
      "hue": [
-      35,
-      65
-     ],
-     "minSat": 0.22
-    },
-    "change": {
-     "hue": 18,
-     "sat": 0.75
-    },
-    "text": "Die Sonne ist orange."
-   },
-   {
-    "box": [
-     485,
-     618,
-     555,
-     682
-    ],
-    "select": {
-     "hue": [
-      12,
-      45
+      345,
+      22
      ],
      "minSat": 0.4
     },
     "change": {
-     "hue": 285
+     "hue": 215
     },
-    "text": "Der Schmetterling ist lila."
-   },
-   {
-    "box": [
-     1195,
-     380,
-     1250,
-     425
-    ],
-    "select": {
-     "hue": [
-      180,
-      240
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der Vogel ist rot."
+    "text": "Der Eimer ist blau."
    }
   ],
-  "file": "tools/quelle/alp8.png"
+  "file": "tools/quelle/alp8.png",
+  "edit": "tools/quelle/alp8_edit.png"
  },
  {
   "id": "alp9",
@@ -6666,6 +6415,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     1036,
+     774,
+     1235,
+     933
+    ],
+    "patch": true,
+    "text": "Der Heuwagen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     809,
+     803,
+     969,
+     947
+    ],
+    "patch": true,
+    "text": "Der Hund fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     651,
+     800,
+     786,
+     929
+    ],
+    "patch": true,
+    "text": "Ein schwarzes Schaf statt der Ziege.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     423,
+     26,
+     527,
+     158
+    ],
+    "patch": true,
+    "text": "Ein Heissluftballon ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     795,
+     362,
+     908,
+     466
+    ],
+    "patch": true,
+    "text": "Die Fahne fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     119,
+     806,
+     179,
+     883
+    ],
+    "patch": true,
+    "text": "Die Ente fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      418,
@@ -6706,45 +6521,6 @@
    },
    {
     "box": [
-     208,
-     505,
-     360,
-     570
-    ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.12
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.55
-    },
-    "text": "Das blaue Marktdach ist grün."
-   },
-   {
-    "box": [
-     0,
-     545,
-     178,
-     620
-    ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Das orange Marktdach ist lila."
-   },
-   {
-    "box": [
      145,
      345,
      345,
@@ -6761,88 +6537,10 @@
      "hue": 280
     },
     "text": "Die Blumen am linken Balkon sind lila."
-   },
-   {
-    "box": [
-     800,
-     375,
-     900,
-     460
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Fahne ist blau."
-   },
-   {
-    "box": [
-     808,
-     725,
-     850,
-     778
-    ],
-    "select": {
-     "hue": [
-      35,
-      58
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Die grosse Kuhglocke ist blau."
-   },
-   {
-    "box": [
-     952,
-     785,
-     1018,
-     858
-    ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.22
-    },
-    "change": {
-     "hue": 345,
-     "sat": 0.6
-    },
-    "text": "Das Mädchen rechts hat einen roten Rock."
-   },
-   {
-    "box": [
-     1052,
-     442,
-     1122,
-     548
-    ],
-    "select": {
-     "hue": [
-      34,
-      62
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 40,
-     "sat": 0.05,
-     "valMul": 1.05
-    },
-    "text": "Die Tuba ist silbern."
    }
   ],
-  "file": "tools/quelle/alp9.png"
+  "file": "tools/quelle/alp9.png",
+  "edit": "tools/quelle/alp9_edit.png"
  },
  {
   "id": "alp11",
@@ -6852,6 +6550,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     235,
+     450,
+     356,
+     612
+    ],
+    "patch": true,
+    "text": "Der Pinguin fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1167,
+     249,
+     1280,
+     341
+    ],
+    "patch": true,
+    "text": "Die Rehe fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     861,
+     833,
+     969,
+     932
+    ],
+    "patch": true,
+    "text": "Die Krähe fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1046,
+     628,
+     1136,
+     711
+    ],
+    "patch": true,
+    "text": "Der Schneemann trägt einen Eimer.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     307,
+     262,
+     373,
+     321
+    ],
+    "patch": true,
+    "text": "Ein gelber Vogel auf dem Dach.",
+    "op": "add"
+   },
+   {
+    "box": [
+     42,
+     791,
+     180,
+     935
+    ],
+    "patch": true,
+    "text": "Der Hase fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      300,
@@ -6893,83 +6657,6 @@
    },
    {
     "box": [
-     1045,
-     470,
-     1130,
-     522
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der rote Schlittelreifen ist blau."
-   },
-   {
-    "box": [
-     950,
-     422,
-     1035,
-     482
-    ],
-    "select": {
-     "hue": [
-      18,
-      48
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der orange Schlittelreifen ist grün."
-   },
-   {
-    "box": [
-     0,
-     526,
-     215,
-     572
-    ],
-    "select": {
-     "hue": [
-      0,
-      62
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Die Wimpel links sind grün."
-   },
-   {
-    "box": [
-     600,
-     530,
-     755,
-     605
-    ],
-    "select": {
-     "hue": [
-      355,
-      62
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 205
-    },
-    "text": "Die Fahnen im Ziel sind blau."
-   },
-   {
-    "box": [
      30,
      350,
      78,
@@ -6987,31 +6674,10 @@
      "sat": 0.06
     },
     "text": "Das Eichhörnchen ist grau."
-   },
-   {
-    "box": [
-     175,
-     470,
-     245,
-     535
-    ],
-    "select": {
-     "hue": [
-      12,
-      40
-     ],
-     "minSat": 0.35,
-     "blob": true
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.12,
-     "valMul": 0.35
-    },
-    "text": "Der Hund ist schwarz."
    }
   ],
-  "file": "tools/quelle/alp11.png"
+  "file": "tools/quelle/alp11.png",
+  "edit": "tools/quelle/alp11_edit.png"
  },
  {
   "id": "alp12",
@@ -7023,24 +6689,47 @@
   "diffs": [
    {
     "box": [
-     45,
-     505,
-     212,
-     675
+     969,
+     60,
+     1189,
+     322
     ],
-    "select": {
-     "hue": [
-      32,
-      58
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65
-    },
-    "text": "Der Rucksack ist rot."
+    "patch": true,
+    "text": "Ein Schaf statt dem Steinbock.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     700,
+     792,
+     845,
+     895
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     899,
+     372,
+     1011,
+     465
+    ],
+    "patch": true,
+    "text": "Der Vogel auf der Brücke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     851,
+     884,
+     928,
+     948
+    ],
+    "patch": true,
+    "text": "Der Marienkäfer fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -7063,83 +6752,28 @@
    },
    {
     "box": [
-     755,
-     655,
-     820,
-     755
+     45,
+     505,
+     212,
+     675
     ],
     "select": {
      "hue": [
-      345,
-      22
+      32,
+      58
      ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Trinkflasche ist blau."
-   },
-   {
-    "box": [
-     842,
-     678,
-     948,
-     778
-    ],
-    "select": {
-     "hue": [
-      12,
-      45
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Der orange Schmetterling ist lila."
-   },
-   {
-    "box": [
-     1155,
-     658,
-     1240,
-     742
-    ],
-    "select": {
-     "hue": [
-      38,
-      60
-     ],
-     "minSat": 0.45,
+     "minSat": 0.4,
      "blob": true
     },
     "change": {
-     "hue": 210
+     "hue": 0,
+     "sat": 0.65
     },
-    "text": "Der gelbe Schmetterling ist blau."
-   },
-   {
-    "box": [
-     15,
-     780,
-     235,
-     900
-    ],
-    "select": {
-     "hue": [
-      200,
-      255
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 320
-    },
-    "text": "Die blauen Blumen sind rosa."
+    "text": "Der Rucksack ist rot."
    }
   ],
-  "file": "tools/quelle/alp12.png"
+  "file": "tools/quelle/alp12.png",
+  "edit": "tools/quelle/alp12_edit.png"
  },
  {
   "id": "alp10",
@@ -7151,22 +6785,47 @@
   "diffs": [
    {
     "box": [
-     965,
-     782,
-     1090,
-     920
+     1079,
+     729,
+     1262,
+     926
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Eimer ist blau."
+    "patch": true,
+    "text": "Ein Apfelkorb statt dem Hocker.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     822,
+     297,
+     942,
+     428
+    ],
+    "patch": true,
+    "text": "Ein Vogel statt der Ziege im Fenster.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     729,
+     353,
+     809,
+     414
+    ],
+    "patch": true,
+    "text": "Das kleine Tier draussen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1186,
+     618,
+     1253,
+     679
+    ],
+    "patch": true,
+    "text": "Die Maus fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -7189,48 +6848,6 @@
    },
    {
     "box": [
-     800,
-     560,
-     975,
-     770
-    ],
-    "select": {
-     "hue": [
-      12,
-      40
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.06
-    },
-    "text": "Die Katze ist grau."
-   },
-   {
-    "box": [
-     985,
-     392,
-     1200,
-     555
-    ],
-    "select": {
-     "hue": [
-      5,
-      32
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.07,
-     "valMul": 1.1
-    },
-    "text": "Der Kessel ist silbern."
-   },
-   {
-    "box": [
      35,
      170,
      196,
@@ -7250,32 +6867,10 @@
      "sat": 0.7
     },
     "text": "Der Käse oben links ist orange."
-   },
-   {
-    "box": [
-     672,
-     452,
-     762,
-     615
-    ],
-    "select": {
-     "maxSat": 0.13,
-     "minVal": 0.45,
-     "blob": true,
-     "seed": [
-      712,
-      540
-     ]
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65,
-     "valMul": 0.85
-    },
-    "text": "Eine Milchkanne ist rot."
    }
   ],
-  "file": "tools/quelle/alp10.png"
+  "file": "tools/quelle/alp10.png",
+  "edit": "tools/quelle/alp10_edit.png"
  },
  {
   "id": "meer11",
@@ -7287,101 +6882,47 @@
   "diffs": [
    {
     "box": [
-     385,
-     60,
-     512,
-     400
+     951,
+     422,
+     1254,
+     658
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Leuchtturm ist blau gestreift."
+    "patch": true,
+    "text": "Der Seehund fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     70,
-     440,
-     185,
-     555
+     377,
+     449,
+     581,
+     552
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der Rettungsring ist grün."
+    "patch": true,
+    "text": "Das Holzboot fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     398,
-     782,
-     505,
-     898
+     939,
+     836,
+     1105,
+     943
     ],
-    "select": {
-     "hue": [
-      36,
-      60
-     ],
-     "minSat": 0.5,
-     "blob": true
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der Eimer ist rot."
+    "patch": true,
+    "text": "Eine Schildkröte statt dem Seestern.",
+    "op": "swap"
    },
    {
     "box": [
-     710,
-     758,
-     898,
-     905
+     992,
+     333,
+     1109,
+     428
     ],
-    "select": {
-     "hue": [
-      345,
-      25
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Die Krabbe ist lila."
-   },
-   {
-    "box": [
-     830,
-     280,
-     900,
-     400
-    ],
-    "select": {
-     "hue": [
-      36,
-      60
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65
-    },
-    "text": "Das gelbe Segel ist rot."
+    "patch": true,
+    "text": "Ein Fisch springt aus dem Wasser.",
+    "op": "add"
    },
    {
     "box": [
@@ -7401,9 +6942,29 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     710,
+     758,
+     898,
+     905
+    ],
+    "select": {
+     "hue": [
+      345,
+      25
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Die Krabbe ist lila."
    }
   ],
-  "file": "tools/quelle/meer11.png"
+  "file": "tools/quelle/meer11.png",
+  "edit": "tools/quelle/meer11_edit.png"
  },
  {
   "id": "meer12",
@@ -7413,6 +6974,61 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     776,
+     633,
+     951,
+     826
+    ],
+    "patch": true,
+    "text": "Der Pelikan fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     984,
+     691,
+     1136,
+     819
+    ],
+    "patch": true,
+    "text": "Die Schubkarre fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     3,
+     711,
+     103,
+     823
+    ],
+    "patch": true,
+    "text": "Die Katze auf dem Fass fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1008,
+     13,
+     1225,
+     176
+    ],
+    "patch": true,
+    "text": "Eine Möwe am Himmel fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1161,
+     902,
+     1233,
+     955
+    ],
+    "patch": true,
+    "text": "Der Seestern fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      365,
@@ -7431,25 +7047,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     890,
-     70,
-     965,
-     275
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Leuchtturm ist blau gestreift."
    },
    {
     "box": [
@@ -7473,25 +7070,6 @@
    },
    {
     "box": [
-     515,
-     428,
-     660,
-     500
-    ],
-    "select": {
-     "hue": [
-      33,
-      57
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Das gelbe Ruderboot ist grün."
-   },
-   {
-    "box": [
      70,
      510,
      135,
@@ -7510,89 +7088,10 @@
      "sat": 0.7
     },
     "text": "Der Fischer links hat eine rote Jacke."
-   },
-   {
-    "box": [
-     525,
-     750,
-     612,
-     840
-    ],
-    "select": {
-     "hue": [
-      12,
-      40
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.06
-    },
-    "text": "Die Katze vorne ist grau."
-   },
-   {
-    "box": [
-     10,
-     600,
-     60,
-     642
-    ],
-    "select": {
-     "hue": [
-      36,
-      60
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Gummistiefel links sind blau."
-   },
-   {
-    "box": [
-     1022,
-     828,
-     1072,
-     876
-    ],
-    "select": {
-     "hue": [
-      345,
-      25
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Die Krabbe unten ist lila."
-   },
-   {
-    "box": [
-     30,
-     290,
-     175,
-     330
-    ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.1,
-     "minVal": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Das blaue Marktdach ist rot."
    }
   ],
-  "file": "tools/quelle/meer12.png"
+  "file": "tools/quelle/meer12.png",
+  "edit": "tools/quelle/meer12_edit.png"
  },
  {
   "id": "meer13",
@@ -7604,82 +7103,47 @@
   "diffs": [
    {
     "box": [
-     372,
-     684,
-     548,
-     852
+     640,
+     140,
+     1000,
+     400
     ],
-    "select": {
-     "hue": [
-      345,
-      24
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der Rettungsring ist blau."
+    "patch": true,
+    "text": "Der Wal fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     88,
-     610,
-     720,
-     800
+     174,
+     819,
+     355,
+     960
     ],
-    "select": {
-     "hue": [
-      34,
-      58
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Das Boot ist rot."
+    "patch": true,
+    "text": "Die Flaschenpost fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     1080,
-     615,
-     1195,
-     712
+     1100,
+     521,
+     1237,
+     637
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.8
-    },
-    "text": "Die Boje ist gelb."
+    "patch": true,
+    "text": "Die Möwe auf der Boje fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     795,
-     808,
-     875,
-     872
+     748,
+     696,
+     851,
+     810
     ],
-    "select": {
-     "hue": [
-      10,
-      40
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 290
-    },
-    "text": "Der Seestern ist lila."
+    "patch": true,
+    "text": "Eine Gummiente statt dem Ball.",
+    "op": "swap"
    },
    {
     "box": [
@@ -7722,7 +7186,8 @@
     "text": "Die Schildkröte ist orange."
    }
   ],
-  "file": "tools/quelle/meer13.png"
+  "file": "tools/quelle/meer13.png",
+  "edit": "tools/quelle/meer13_edit.png"
  },
  {
   "id": "meer14",
@@ -7732,6 +7197,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     639,
+     757,
+     873,
+     874
+    ],
+    "patch": true,
+    "text": "Die Kanone fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     375,
+     70,
+     557,
+     161
+    ],
+    "patch": true,
+    "text": "Der Hai fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     111,
+     258,
+     270,
+     466
+    ],
+    "patch": true,
+    "text": "Die Muränen fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     796,
+     836,
+     911,
+     928
+    ],
+    "patch": true,
+    "text": "Eine Krabbe statt der Flaschenpost.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1084,
+     70,
+     1195,
+     287
+    ],
+    "patch": true,
+    "text": "Die Quallen oben rechts fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1057,
+     762,
+     1140,
+     829
+    ],
+    "patch": true,
+    "text": "Ein roter Fisch ist dazugekommen.",
+    "op": "add"
+   },
    {
     "box": [
      365,
@@ -7778,63 +7309,6 @@
    },
    {
     "box": [
-     168,
-     88,
-     378,
-     258
-    ],
-    "select": {
-     "hue": [
-      44,
-      64
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 330
-    },
-    "text": "Die gelben Fische sind rosa."
-   },
-   {
-    "box": [
-     378,
-     212,
-     528,
-     292
-    ],
-    "select": {
-     "hue": [
-      210,
-      248
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Die blauen Fische sind grün."
-   },
-   {
-    "box": [
-     688,
-     255,
-     805,
-     355
-    ],
-    "select": {
-     "hue": [
-      345,
-      26
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Taucherin trägt einen blauen Anzug."
-   },
-   {
-    "box": [
      440,
      385,
      585,
@@ -7853,66 +7327,10 @@
      "sat": 0.55
     },
     "text": "Die Schildkröte ist grün."
-   },
-   {
-    "box": [
-     528,
-     775,
-     600,
-     818
-    ],
-    "select": {
-     "hue": [
-      5,
-      35
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 290
-    },
-    "text": "Der Seestern ist lila."
-   },
-   {
-    "box": [
-     92,
-     730,
-     205,
-     836
-    ],
-    "select": {
-     "hue": [
-      32,
-      58
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 300
-    },
-    "text": "Die gelben Röhrenkorallen sind lila."
-   },
-   {
-    "box": [
-     1200,
-     528,
-     1265,
-     578
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Krabbe rechts ist blau."
    }
   ],
-  "file": "tools/quelle/meer14.png"
+  "file": "tools/quelle/meer14.png",
+  "edit": "tools/quelle/meer14_edit.png"
  },
  {
   "id": "meer15",
@@ -7924,23 +7342,66 @@
   "diffs": [
    {
     "box": [
-     1055,
-     558,
-     1185,
-     690
+     782,
+     572,
+     1061,
+     735
+    ],
+    "patch": true,
+    "text": "Eine Schaufel statt dem Kescher.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     883,
+     222,
+     1080,
+     411
+    ],
+    "patch": true,
+    "text": "Die Möwe fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     38,
+     701,
+     154,
+     795
+    ],
+    "patch": true,
+    "text": "Das Schneckenhaus fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     719,
+     398,
+     837,
+     491
+    ],
+    "patch": true,
+    "text": "Der Einsiedlerkrebs fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     285,
+     412,
+     425,
+     498
     ],
     "select": {
      "hue": [
-      345,
-      22
+      240,
+      330
      ],
-     "minSat": 0.4
+     "minSat": 0.08
     },
     "change": {
-     "hue": 48,
-     "sat": 0.8
+     "hue": 120
     },
-    "text": "Der Eimer ist gelb."
+    "text": "Fips' Mütze ist grün."
    },
    {
     "box": [
@@ -7961,87 +7422,10 @@
      "sat": 0.7
     },
     "text": "Die Gummistiefel sind rot."
-   },
-   {
-    "box": [
-     100,
-     768,
-     235,
-     890
-    ],
-    "select": {
-     "hue": [
-      8,
-      38
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der orange Seestern ist blau."
-   },
-   {
-    "box": [
-     255,
-     830,
-     388,
-     930
-    ],
-    "select": {
-     "hue": [
-      255,
-      325
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 95,
-     "sat": 0.6
-    },
-    "text": "Der lila Seestern ist grün."
-   },
-   {
-    "box": [
-     935,
-     520,
-     1018,
-     570
-    ],
-    "select": {
-     "hue": [
-      38,
-      62
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der kleine Fisch ist rot."
-   },
-   {
-    "box": [
-     285,
-     412,
-     425,
-     498
-    ],
-    "select": {
-     "hue": [
-      240,
-      330
-     ],
-     "minSat": 0.08
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Fips' Mütze ist grün."
    }
   ],
-  "file": "tools/quelle/meer15.png"
+  "file": "tools/quelle/meer15.png",
+  "edit": "tools/quelle/meer15_edit.png"
  },
  {
   "id": "meer16",
@@ -8051,6 +7435,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     728,
+     678,
+     917,
+     924
+    ],
+    "patch": true,
+    "text": "Ein Fass statt der Schatztruhe.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     893,
+     588,
+     1150,
+     792
+    ],
+    "patch": true,
+    "text": "Ein Krake ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     355,
+     89,
+     610,
+     221
+    ],
+    "patch": true,
+    "text": "Der Hai fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     666,
+     46,
+     884,
+     162
+    ],
+    "patch": true,
+    "text": "Der Rochen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1125,
+     157,
+     1251,
+     239
+    ],
+    "patch": true,
+    "text": "Die Schildkröte fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     113,
+     604,
+     270,
+     722
+    ],
+    "patch": true,
+    "text": "Die Muräne fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      335,
@@ -8092,25 +7542,6 @@
    },
    {
     "box": [
-     1135,
-     710,
-     1218,
-     762
-    ],
-    "select": {
-     "hue": [
-      8,
-      35
-     ],
-     "minSat": 0.5
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Ein Clownfisch ist blau."
-   },
-   {
-    "box": [
      985,
      80,
      1110,
@@ -8127,104 +7558,10 @@
      "hue": 120
     },
     "text": "Der Taucher oben rechts hat einen grünen Anzug."
-   },
-   {
-    "box": [
-     1120,
-     296,
-     1200,
-     368
-    ],
-    "select": {
-     "hue": [
-      340,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 280
-    },
-    "text": "Der Taucher rechts hat einen lila Anzug."
-   },
-   {
-    "box": [
-     648,
-     862,
-     738,
-     930
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Krabbe unten ist blau."
-   },
-   {
-    "box": [
-     1098,
-     792,
-     1163,
-     878
-    ],
-    "select": {
-     "hue": [
-      36,
-      64
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der Kugelfisch ist blau."
-   },
-   {
-    "box": [
-     1192,
-     822,
-     1250,
-     932
-    ],
-    "select": {
-     "hue": [
-      28,
-      60
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 300
-    },
-    "text": "Die gelben Röhrenkorallen rechts sind lila."
-   },
-   {
-    "box": [
-     425,
-     872,
-     510,
-     935
-    ],
-    "select": {
-     "hue": [
-      3,
-      35
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 290
-    },
-    "text": "Der Seestern unten ist lila."
    }
   ],
-  "file": "tools/quelle/meer16.png"
+  "file": "tools/quelle/meer16.png",
+  "edit": "tools/quelle/meer16_edit.png"
  },
  {
   "id": "meer17",
@@ -8236,80 +7573,47 @@
   "diffs": [
    {
     "box": [
-     232,
-     255,
-     400,
-     355
+     687,
+     459,
+     1009,
+     622
     ],
-    "select": {
-     "hue": [
-      2,
-      42
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der orange Fisch ist blau."
+    "patch": true,
+    "text": "Ein Otter fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     1040,
-     455,
-     1225,
-     555
+     76,
+     331,
+     269,
+     515
     ],
-    "select": {
-     "hue": [
-      255,
-      358
-     ],
-     "minSat": 0.12
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.75
-    },
-    "text": "Der lila Fisch ist gelb."
+    "patch": true,
+    "text": "Eine Qualle statt dem Fisch.",
+    "op": "swap"
    },
    {
     "box": [
-     448,
-     830,
-     610,
-     945
+     995,
+     753,
+     1144,
+     922
     ],
-    "select": {
-     "hue": [
-      345,
-      25
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Der Seestern ist lila."
+    "patch": true,
+    "text": "Der Anker fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     800,
-     800,
-     952,
-     912
+     1141,
+     576,
+     1253,
+     679
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Krabbe ist blau."
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -8332,26 +7636,26 @@
    },
    {
     "box": [
-     736,
-     688,
-     864,
-     792
+     800,
+     800,
+     952,
+     912
     ],
     "select": {
      "hue": [
-      245,
-      322
+      345,
+      22
      ],
-     "minSat": 0.2
+     "minSat": 0.4
     },
     "change": {
-     "hue": 120,
-     "sat": 0.55
+     "hue": 215
     },
-    "text": "Der Seeigel ist grün."
+    "text": "Die Krabbe ist blau."
    }
   ],
-  "file": "tools/quelle/meer17.png"
+  "file": "tools/quelle/meer17.png",
+  "edit": "tools/quelle/meer17_edit.png"
  },
  {
   "id": "meer18",
@@ -8361,6 +7665,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     774,
+     653,
+     922,
+     842
+    ],
+    "patch": true,
+    "text": "Die Muschelkutsche fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     62,
+     541,
+     177,
+     631
+    ],
+    "patch": true,
+    "text": "Die Schnecke links fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     626,
+     840,
+     780,
+     960
+    ],
+    "patch": true,
+    "text": "Der Einsiedlerkrebs fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     240,
+     248,
+     354,
+     329
+    ],
+    "patch": true,
+    "text": "Eine kleine Schildkröte fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     358,
+     185,
+     450,
+     281
+    ],
+    "patch": true,
+    "text": "Ein oranger Fisch ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     147,
+     116,
+     224,
+     207
+    ],
+    "patch": true,
+    "text": "Die Qualle oben links fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      288,
@@ -8379,104 +7749,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     1022,
-     705,
-     1068,
-     826
-    ],
-    "select": {
-     "hue": [
-      275,
-      345
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.8
-    },
-    "text": "Das lila Seepferdchen ist gelb."
-   },
-   {
-    "box": [
-     960,
-     712,
-     1002,
-     858
-    ],
-    "select": {
-     "hue": [
-      28,
-      56
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Das gelbe Seepferdchen ist blau."
-   },
-   {
-    "box": [
-     905,
-     720,
-     955,
-     858
-    ],
-    "select": {
-     "hue": [
-      155,
-      205
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Das türkise Seepferdchen ist rot."
-   },
-   {
-    "box": [
-     215,
-     150,
-     370,
-     218
-    ],
-    "select": {
-     "hue": [
-      18,
-      140
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 215,
-     "sat": 0.55
-    },
-    "text": "Die Schildkröte oben links ist blau."
-   },
-   {
-    "box": [
-     995,
-     826,
-     1062,
-     900
-    ],
-    "select": {
-     "hue": [
-      30,
-      60
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 290
-    },
-    "text": "Der gelbe Seestern ist lila."
    },
    {
     "box": [
@@ -8500,29 +7772,10 @@
    },
    {
     "box": [
-     158,
-     640,
-     210,
-     690
-    ],
-    "select": {
-     "hue": [
-      8,
-      35
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der Seestern links ist blau."
-   },
-   {
-    "box": [
-     1110,
-     438,
-     1202,
-     482
+     215,
+     150,
+     370,
+     218
     ],
     "select": {
      "hue": [
@@ -8532,13 +7785,14 @@
      "minSat": 0.2
     },
     "change": {
-     "hue": 0,
+     "hue": 215,
      "sat": 0.55
     },
-    "text": "Der Panzer der Schildkröte rechts ist rot."
+    "text": "Die Schildkröte oben links ist blau."
    }
   ],
-  "file": "tools/quelle/meer18.png"
+  "file": "tools/quelle/meer18.png",
+  "edit": "tools/quelle/meer18_edit.png"
  },
  {
   "id": "meer19",
@@ -8550,100 +7804,47 @@
   "diffs": [
    {
     "box": [
-     1062,
-     718,
-     1195,
-     875
+     429,
+     629,
+     566,
+     860
     ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der Eimer ist rot."
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     895,
-     805,
-     1010,
-     920
+     1041,
+     313,
+     1273,
+     429
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 285
-    },
-    "text": "Die Krabbe ist lila."
+    "patch": true,
+    "text": "Das Ruderboot fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     95,
-     770,
-     235,
-     875
+     882,
+     205,
+     1080,
+     410
     ],
-    "select": {
-     "hue": [
-      8,
-      38
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der Seestern ist blau."
+    "patch": true,
+    "text": "Die Möwe fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     735,
-     598,
-     790,
-     630
+     1129,
+     428,
+     1253,
+     552
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Das Fähnchen auf der Sandburg ist blau."
-   },
-   {
-    "box": [
-     262,
-     830,
-     370,
-     922
-    ],
-    "select": {
-     "hue": [
-      250,
-      325
-     ],
-     "minSat": 0.15
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.6
-    },
-    "text": "Die lila Muschel ist orange."
+    "patch": true,
+    "text": "Eine Gummiente statt dem Ball.",
+    "op": "swap"
    },
    {
     "box": [
@@ -8663,9 +7864,29 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     895,
+     805,
+     1010,
+     920
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 285
+    },
+    "text": "Die Krabbe ist lila."
    }
   ],
-  "file": "tools/quelle/meer19.png"
+  "file": "tools/quelle/meer19.png",
+  "edit": "tools/quelle/meer19_edit.png"
  },
  {
   "id": "meer20",
@@ -8675,6 +7896,73 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     1069,
+     671,
+     1262,
+     799
+    ],
+    "patch": true,
+    "text": "Der rot-weisse Sonnenschirm fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     0,
+     661,
+     254,
+     821
+    ],
+    "patch": true,
+    "text": "Der Hund fehlt.",
+    "op": "remove",
+    "thr": 0.05
+   },
+   {
+    "box": [
+     336,
+     245,
+     486,
+     342
+    ],
+    "patch": true,
+    "text": "Ein rotes Boot statt dem Floss.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     834,
+     425,
+     1151,
+     632
+    ],
+    "patch": true,
+    "text": "Das Volleyballnetz fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     975,
+     25,
+     1040,
+     109
+    ],
+    "patch": true,
+    "text": "Ein Heissluftballon ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     147,
+     215,
+     230,
+     280
+    ],
+    "patch": true,
+    "text": "Das Segelboot fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      302,
@@ -8693,84 +7981,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     690,
-     108,
-     790,
-     212
-    ],
-    "select": {
-     "hue": [
-      5,
-      35
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der Kraken-Drachen ist grün."
-   },
-   {
-    "box": [
-     335,
-     70,
-     500,
-     165
-    ],
-    "select": {
-     "hue": [
-      70,
-      140
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Der grüne Drachen ist rot."
-   },
-   {
-    "box": [
-     80,
-     345,
-     170,
-     410
-    ],
-    "select": {
-     "hue": [
-      315,
-      358
-     ],
-     "minSat": 0.22
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.7
-    },
-    "text": "Der Flamingo ist gelb."
-   },
-   {
-    "box": [
-     215,
-     350,
-     322,
-     395
-    ],
-    "select": {
-     "hue": [
-      70,
-      150
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 280
-    },
-    "text": "Das Krokodil ist lila."
    },
    {
     "box": [
@@ -8793,64 +8003,26 @@
    },
    {
     "box": [
-     1160,
-     792,
-     1218,
-     850
+     215,
+     350,
+     322,
+     395
     ],
     "select": {
      "hue": [
-      185,
-      235
+      70,
+      150
      ],
      "minSat": 0.3
     },
     "change": {
-     "hue": 0,
-     "sat": 0.7
+     "hue": 280
     },
-    "text": "Die Kühlbox ist rot."
-   },
-   {
-    "box": [
-     855,
-     144,
-     915,
-     185
-    ],
-    "select": {
-     "hue": [
-      12,
-      58
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 300
-    },
-    "text": "Der Fisch-Drachen ist lila."
-   },
-   {
-    "box": [
-     1168,
-     224,
-     1202,
-     272
-    ],
-    "select": {
-     "hue": [
-      345,
-      20
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der Rettungsring am Turm ist grün."
+    "text": "Das Krokodil ist lila."
    }
   ],
-  "file": "tools/quelle/meer20.png"
+  "file": "tools/quelle/meer20.png",
+  "edit": "tools/quelle/meer20_edit.png"
  },
  {
   "id": "all11",
@@ -8862,24 +8034,66 @@
   "diffs": [
    {
     "box": [
-     720,
-     80,
-     1050,
-     425
+     933,
+     588,
+     1052,
+     702
+    ],
+    "patch": true,
+    "text": "Der Picknickkorb fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1028,
+     598,
+     1197,
+     857
+    ],
+    "patch": true,
+    "text": "Ein Roboter statt der Rakete.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1107,
+     206,
+     1210,
+     303
+    ],
+    "patch": true,
+    "text": "Ein Planet fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     582,
+     92,
+     730,
+     212
+    ],
+    "patch": true,
+    "text": "Die Sternschnuppe fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     240,
+     575,
+     355,
+     635
     ],
     "select": {
      "hue": [
-      28,
-      66
+      240,
+      330
      ],
-     "minSat": 0.15,
-     "minVal": 0.55
+     "minSat": 0.08
     },
     "change": {
-     "hue": 200,
-     "sat": 0.5
+     "hue": 120
     },
-    "text": "Der Mond ist blau."
+    "text": "Fips' Mütze ist grün."
    },
    {
     "box": [
@@ -8900,88 +8114,10 @@
      "sat": 0.6
     },
     "text": "Die Rutsche ist grün."
-   },
-   {
-    "box": [
-     688,
-     568,
-     755,
-     640
-    ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Der Eimer ist rot."
-   },
-   {
-    "box": [
-     1025,
-     385,
-     1130,
-     585
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3,
-     "blob": true
-    },
-    "change": {
-     "hue": 320
-    },
-    "text": "Das grüne Alien ist rosa."
-   },
-   {
-    "box": [
-     100,
-     100,
-     200,
-     200
-    ],
-    "select": {
-     "hue": [
-      340,
-      40
-     ],
-     "minSat": 0.3,
-     "minVal": 0.3
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der orange Planet ist blau."
-   },
-   {
-    "box": [
-     240,
-     575,
-     355,
-     635
-    ],
-    "select": {
-     "hue": [
-      240,
-      330
-     ],
-     "minSat": 0.08
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Fips' Mütze ist grün."
    }
   ],
-  "file": "tools/quelle/all11.png"
+  "file": "tools/quelle/all11.png",
+  "edit": "tools/quelle/all11_edit.png"
  },
  {
   "id": "all12",
@@ -8991,6 +8127,61 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     669,
+     501,
+     786,
+     702
+    ],
+    "patch": true,
+    "text": "Der kleine Roboter fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     846,
+     708,
+     1001,
+     828
+    ],
+    "patch": true,
+    "text": "Das Tier auf dem Kissen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     234,
+     860,
+     335,
+     960
+    ],
+    "patch": true,
+    "text": "Eine Gummiente ist dazugekommen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     274,
+     233,
+     379,
+     344
+    ],
+    "patch": true,
+    "text": "Das Raumschiff im Fenster fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     906,
+     255,
+     994,
+     317
+    ],
+    "patch": true,
+    "text": "Das UFO fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      342,
@@ -9031,26 +8222,6 @@
    },
    {
     "box": [
-     840,
-     470,
-     985,
-     680
-    ],
-    "select": {
-     "hue": [
-      310,
-      360
-     ],
-     "minSat": 0.15
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.5
-    },
-    "text": "Der rosa Krake ist grün."
-   },
-   {
-    "box": [
      1000,
      615,
      1105,
@@ -9067,108 +8238,10 @@
      "hue": 200
     },
     "text": "Der gelbe Roboter ist blau."
-   },
-   {
-    "box": [
-     515,
-     325,
-     615,
-     535
-    ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.7
-    },
-    "text": "Das blaue Alien ist orange."
-   },
-   {
-    "box": [
-     215,
-     375,
-     290,
-     480
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.75
-    },
-    "text": "Das grüne Alien links ist gelb."
-   },
-   {
-    "box": [
-     768,
-     712,
-     858,
-     755
-    ],
-    "select": {
-     "hue": [
-      245,
-      325
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Die Pantoffeln sind rot."
-   },
-   {
-    "box": [
-     952,
-     440,
-     985,
-     512
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der Feuerlöscher ist grün."
-   },
-   {
-    "box": [
-     432,
-     632,
-     502,
-     708
-    ],
-    "select": {
-     "hue": [
-      165,
-      220
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Der Rucksack ist rot."
    }
   ],
-  "file": "tools/quelle/all12.png"
+  "file": "tools/quelle/all12.png",
+  "edit": "tools/quelle/all12_edit.png"
  },
  {
   "id": "all13",
@@ -9180,106 +8253,47 @@
   "diffs": [
    {
     "box": [
-     125,
-     245,
-     305,
-     515
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Rakete ist blau-weiss."
-   },
-   {
-    "box": [
-     612,
-     490,
-     755,
-     600
-    ],
-    "select": {
-     "hue": [
-      0,
-      36
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Die Fahne ist grün."
-   },
-   {
-    "box": [
-     245,
-     800,
-     345,
+     885,
+     709,
+     1047,
      885
     ],
-    "select": {
-     "hue": [
-      30,
-      58
-     ],
-     "minSat": 0.4,
-     "blob": true,
-     "seed": [
-      290,
-      850
-     ]
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Die Schaufel ist blau."
+    "patch": true,
+    "text": "Ein Alien statt dem Teleskop.",
+    "op": "swap"
    },
    {
     "box": [
-     140,
-     735,
-     298,
-     865
+     1053,
+     566,
+     1208,
+     695
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 48,
-     "sat": 0.8
-    },
-    "text": "Der Koffer ist gelb."
+    "patch": true,
+    "text": "Die Kristalle fehlen.",
+    "op": "remove"
    },
    {
     "box": [
-     1078,
-     398,
-     1185,
-     498
+     807,
+     802,
+     924,
+     917
     ],
-    "select": {
-     "hue": [
-      36,
-      60
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.6
-    },
-    "text": "Die Satellitenschüssel ist rot."
+    "patch": true,
+    "text": "Der Ball fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     160,
+     580,
+     269,
+     737
+    ],
+    "patch": true,
+    "text": "Die Kamera fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -9299,9 +8313,29 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     125,
+     245,
+     305,
+     515
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 215
+    },
+    "text": "Die Rakete ist blau-weiss."
    }
   ],
-  "file": "tools/quelle/all13.png"
+  "file": "tools/quelle/all13.png",
+  "edit": "tools/quelle/all13_edit.png"
  },
  {
   "id": "all14",
@@ -9311,6 +8345,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     428,
+     613,
+     572,
+     772
+    ],
+    "patch": true,
+    "text": "Der Springbrunnen fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     533,
+     678,
+     667,
+     827
+    ],
+    "patch": true,
+    "text": "Die Parkbank fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     863,
+     339,
+     1015,
+     476
+    ],
+    "patch": true,
+    "text": "Die Ballons fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1021,
+     727,
+     1172,
+     831
+    ],
+    "patch": true,
+    "text": "Eine Schildkröte statt dem Dinosaurier.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     145,
+     102,
+     382,
+     191
+    ],
+    "patch": true,
+    "text": "Das UFO fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     670,
+     88,
+     765,
+     169
+    ],
+    "patch": true,
+    "text": "Eine Rakete ist dazugekommen.",
+    "op": "add"
+   },
    {
     "box": [
      285,
@@ -9329,25 +8429,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     835,
-     20,
-     995,
-     125
-    ],
-    "select": {
-     "hue": [
-      18,
-      46
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Der grosse Ringplanet ist blau."
    },
    {
     "box": [
@@ -9371,104 +8452,6 @@
    },
    {
     "box": [
-     785,
-     342,
-     880,
-     402
-    ],
-    "select": {
-     "hue": [
-      330,
-      45
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Ein Fisch im Aquarium ist blau."
-   },
-   {
-    "box": [
-     1025,
-     640,
-     1105,
-     738
-    ],
-    "select": {
-     "hue": [
-      12,
-      40
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Das orange Monster ist grün."
-   },
-   {
-    "box": [
-     110,
-     550,
-     185,
-     595
-    ],
-    "select": {
-     "hue": [
-      8,
-      40
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Ein Wegweiser-Pfeil ist blau."
-   },
-   {
-    "box": [
-     712,
-     792,
-     785,
-     858
-    ],
-    "select": {
-     "hue": [
-      240,
-      330
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.75
-    },
-    "text": "Der Kinderwagen ist gelb."
-   },
-   {
-    "box": [
-     728,
-     468,
-     892,
-     525
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Das Kiosk-Dach ist blau."
-   },
-   {
-    "box": [
      1088,
      215,
      1185,
@@ -9489,7 +8472,8 @@
     "text": "Der Drache in der Kuppel ist blau."
    }
   ],
-  "file": "tools/quelle/all14.png"
+  "file": "tools/quelle/all14.png",
+  "edit": "tools/quelle/all14_edit.png"
  },
  {
   "id": "all15",
@@ -9501,83 +8485,47 @@
   "diffs": [
    {
     "box": [
-     130,
-     75,
-     280,
-     235
+     880,
+     781,
+     1070,
+     928
     ],
-    "select": {
-     "hue": [
-      36,
-      64
-     ],
-     "minSat": 0.22,
-     "minVal": 0.5
-    },
-    "change": {
-     "hue": 200,
-     "sat": 0.5
-    },
-    "text": "Der Mond ist blau."
+    "patch": true,
+    "text": "Der Igel fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     158,
-     582,
-     212,
-     692
+     591,
+     56,
+     912,
+     243
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Die Thermosflasche ist blau."
+    "patch": true,
+    "text": "Die Sternschnuppe fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     862,
-     605,
-     1050,
-     668
+     995,
+     640,
+     1191,
+     762
     ],
-    "select": {
-     "hue": [
-      215,
-      360
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.45
-    },
-    "text": "Die Decke ist grün."
+    "patch": true,
+    "text": "Eine Katze statt dem Hasen.",
+    "op": "swap"
    },
    {
     "box": [
-     1072,
-     280,
-     1185,
-     415
+     196,
+     793,
+     292,
+     889
     ],
-    "select": {
-     "hue": [
-      15,
-      45
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 30,
-     "sat": 0.07
-    },
-    "text": "Die Eule ist grau."
+    "patch": true,
+    "text": "Das Glühwürmchen fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -9600,27 +8548,27 @@
    },
    {
     "box": [
-     535,
-     582,
-     705,
-     690
+     1072,
+     280,
+     1185,
+     415
     ],
     "select": {
      "hue": [
-      192,
-      250
+      15,
+      45
      ],
-     "minSat": 0.15,
-     "minVal": 0.15
+     "minSat": 0.3
     },
     "change": {
-     "hue": 0,
-     "sat": 0.6
+     "hue": 30,
+     "sat": 0.07
     },
-    "text": "Das Fernrohr ist rot."
+    "text": "Die Eule ist grau."
    }
   ],
-  "file": "tools/quelle/all15.png"
+  "file": "tools/quelle/all15.png",
+  "edit": "tools/quelle/all15_edit.png"
  },
  {
   "id": "all16",
@@ -9630,6 +8578,61 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     8,
+     810,
+     214,
+     960
+    ],
+    "patch": true,
+    "text": "Die Kristalle unten links fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     59,
+     292,
+     274,
+     446
+    ],
+    "patch": true,
+    "text": "Der Roboter oben links fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     716,
+     848,
+     870,
+     947
+    ],
+    "patch": true,
+    "text": "Die Spinne fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1133,
+     362,
+     1219,
+     434
+    ],
+    "patch": true,
+    "text": "Ein Roboter statt dem Kraken.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     867,
+     19,
+     944,
+     91
+    ],
+    "patch": true,
+    "text": "Der grüne Kristall oben fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      222,
@@ -9648,26 +8651,6 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
-   },
-   {
-    "box": [
-     1005,
-     140,
-     1155,
-     272
-    ],
-    "select": {
-     "hue": [
-      25,
-      58
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65
-    },
-    "text": "Der Bohrer rechts ist rot."
    },
    {
     "box": [
@@ -9691,103 +8674,6 @@
    },
    {
     "box": [
-     495,
-     605,
-     578,
-     705
-    ],
-    "select": {
-     "hue": [
-      325,
-      20
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Das rosa Alien ist blau."
-   },
-   {
-    "box": [
-     390,
-     630,
-     435,
-     675
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120
-    },
-    "text": "Der kleine Werkzeugkasten ist grün."
-   },
-   {
-    "box": [
-     430,
-     550,
-     500,
-     665
-    ],
-    "select": {
-     "hue": [
-      188,
-      240
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.7
-    },
-    "text": "Das blaue Alien ist orange."
-   },
-   {
-    "box": [
-     358,
-     518,
-     435,
-     610
-    ],
-    "select": {
-     "hue": [
-      255,
-      325
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.5
-    },
-    "text": "Die lila Kristallhöhle ist grün."
-   },
-   {
-    "box": [
-     1198,
-     775,
-     1258,
-     898
-    ],
-    "select": {
-     "hue": [
-      340,
-      22
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Der rote Kristall rechts ist blau."
-   },
-   {
-    "box": [
      670,
      630,
      795,
@@ -9806,7 +8692,8 @@
     "text": "Die orange Lore ist blau."
    }
   ],
-  "file": "tools/quelle/all16.png"
+  "file": "tools/quelle/all16.png",
+  "edit": "tools/quelle/all16_edit.png"
  },
  {
   "id": "all17",
@@ -9818,103 +8705,47 @@
   "diffs": [
    {
     "box": [
-     888,
-     655,
-     1098,
-     755
+     1050,
+     724,
+     1217,
+     937
     ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der Schlitten ist grün."
+    "patch": true,
+    "text": "Ein Tannenbaum statt der Laterne.",
+    "op": "swap"
    },
    {
     "box": [
-     855,
-     552,
-     922,
-     665
+     839,
+     817,
+     951,
+     923
     ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Thermosflasche ist rot."
+    "patch": true,
+    "text": "Der Ball fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     968,
-     760,
-     1058,
-     898
+     639,
+     62,
+     728,
+     150
     ],
-    "select": {
-     "hue": [
-      185,
-      240
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 48,
-     "sat": 0.8
-    },
-    "text": "Der Eimer ist gelb."
+    "patch": true,
+    "text": "Der kleine Mond fehlt.",
+    "op": "remove"
    },
    {
     "box": [
-     455,
-     425,
-     570,
-     610
+     1093,
+     66,
+     1169,
+     146
     ],
-    "select": {
-     "hue": [
-      65,
-      148
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 28,
-     "sat": 0.7
-    },
-    "text": "Das grüne Alien ist orange."
-   },
-   {
-    "box": [
-     1110,
-     495,
-     1242,
-     632
-    ],
-    "select": {
-     "hue": [
-      250,
-      325
-     ],
-     "minSat": 0.15
-    },
-    "change": {
-     "hue": 140,
-     "sat": 0.5
-    },
-    "text": "Der lila Kristall ist grün."
+    "patch": true,
+    "text": "Der rosa Stern fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -9934,9 +8765,30 @@
      "hue": 120
     },
     "text": "Fips' Mütze ist grün."
+   },
+   {
+    "box": [
+     888,
+     655,
+     1098,
+     755
+    ],
+    "select": {
+     "hue": [
+      345,
+      22
+     ],
+     "minSat": 0.4
+    },
+    "change": {
+     "hue": 120,
+     "sat": 0.6
+    },
+    "text": "Der Schlitten ist grün."
    }
   ],
-  "file": "tools/quelle/all17.png"
+  "file": "tools/quelle/all17.png",
+  "edit": "tools/quelle/all17_edit.png"
  },
  {
   "id": "all18",
@@ -9946,6 +8798,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     963,
+     773,
+     1117,
+     917
+    ],
+    "patch": true,
+    "text": "Der Roboterhund rechts fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1093,
+     778,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Die Kiste unten rechts fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     441,
+     744,
+     575,
+     886
+    ],
+    "patch": true,
+    "text": "Ein roter Roboter statt dem Roboterhund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     613,
+     847,
+     797,
+     958
+    ],
+    "patch": true,
+    "text": "Die Katze fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     105,
+     89,
+     295,
+     162
+    ],
+    "patch": true,
+    "text": "Die Raketen im Fenster fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     495,
+     615,
+     566,
+     679
+    ],
+    "patch": true,
+    "text": "Eine Gummiente auf dem Fliessband.",
+    "op": "add"
+   },
    {
     "box": [
      296,
@@ -9986,85 +8904,6 @@
    },
    {
     "box": [
-     205,
-     535,
-     260,
-     595
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die grüne Farbe im Topf ist rot."
-   },
-   {
-    "box": [
-     350,
-     510,
-     395,
-     555
-    ],
-    "select": {
-     "hue": [
-      295,
-      355
-     ],
-     "minSat": 0.25
-    },
-    "change": {
-     "hue": 200
-    },
-    "text": "Die rosa Farbe ist blau."
-   },
-   {
-    "box": [
-     118,
-     430,
-     155,
-     500
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 215
-    },
-    "text": "Der kleine rote Roboter ist blau."
-   },
-   {
-    "box": [
-     1200,
-     662,
-     1270,
-     742
-    ],
-    "select": {
-     "hue": [
-      345,
-      28
-     ],
-     "minSat": 0.4,
-     "blob": true
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der Werkzeugkasten rechts ist grün."
-   },
-   {
-    "box": [
      910,
      800,
      948,
@@ -10081,48 +8920,10 @@
      "hue": 215
     },
     "text": "Der Kanister ist blau."
-   },
-   {
-    "box": [
-     565,
-     518,
-     618,
-     585
-    ],
-    "select": {
-     "hue": [
-      22,
-      48
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der orange Roboter in der Mitte ist grün."
-   },
-   {
-    "box": [
-     652,
-     640,
-     708,
-     730
-    ],
-    "select": {
-     "hue": [
-      33,
-      58
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 280
-    },
-    "text": "Der gelbe Roboter unten ist lila."
    }
   ],
-  "file": "tools/quelle/all18.png"
+  "file": "tools/quelle/all18.png",
+  "edit": "tools/quelle/all18_edit.png"
  },
  {
   "id": "all19",
@@ -10134,24 +8935,36 @@
   "diffs": [
    {
     "box": [
-     440,
-     738,
-     640,
-     832
+     1016,
+     645,
+     1280,
+     953
     ],
-    "select": {
-     "hue": [
-      55,
-      222
-     ],
-     "minSat": 0.1,
-     "minVal": 0.35
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.65
-    },
-    "text": "Die Schubkarre ist rot."
+    "patch": true,
+    "text": "Ein Huhn statt dem Roboter, und die Anzuchtschale fehlt.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     806,
+     820,
+     909,
+     925
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     248,
+     312,
+     349,
+     400
+    ],
+    "patch": true,
+    "text": "Das Fahrzeug hinten fehlt.",
+    "op": "remove"
    },
    {
     "box": [
@@ -10171,66 +8984,6 @@
      "hue": 210
     },
     "text": "Die Giesskanne ist blau."
-   },
-   {
-    "box": [
-     968,
-     615,
-     1056,
-     712
-    ],
-    "select": {
-     "hue": [
-      345,
-      22
-     ],
-     "minSat": 0.4
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.6
-    },
-    "text": "Der Eimer ist grün."
-   },
-   {
-    "box": [
-     935,
-     768,
-     1088,
-     895
-    ],
-    "select": {
-     "hue": [
-      245,
-      325
-     ],
-     "minSat": 0.18
-    },
-    "change": {
-     "hue": 110,
-     "sat": 0.5
-    },
-    "text": "Der Kohl ist grün."
-   },
-   {
-    "box": [
-     1176,
-     585,
-     1265,
-     672
-    ],
-    "select": {
-     "hue": [
-      36,
-      62
-     ],
-     "minSat": 0.45
-    },
-    "change": {
-     "hue": 0,
-     "sat": 0.7
-    },
-    "text": "Die Gummistiefel sind rot."
    },
    {
     "box": [
@@ -10254,7 +9007,8 @@
     "text": "Der grosse Kürbis ist gelb."
    }
   ],
-  "file": "tools/quelle/all19.png"
+  "file": "tools/quelle/all19.png",
+  "edit": "tools/quelle/all19_edit.png"
  },
  {
   "id": "all20",
@@ -10264,6 +9018,72 @@
    "expert"
   ],
   "diffs": [
+   {
+    "box": [
+     1028,
+     275,
+     1280,
+     459
+    ],
+    "patch": true,
+    "text": "Ein Wal statt dem bunten Raumschiff.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     0,
+     839,
+     163,
+     960
+    ],
+    "patch": true,
+    "text": "Die Koffer fehlen.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     609,
+     844,
+     725,
+     960
+    ],
+    "patch": true,
+    "text": "Die Pflanze unten fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1083,
+     688,
+     1197,
+     804
+    ],
+    "patch": true,
+    "text": "Ein Roboter fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1098,
+     780,
+     1217,
+     907
+    ],
+    "patch": true,
+    "text": "Noch ein Roboter fehlt.",
+    "op": "remove"
+   },
+   {
+    "box": [
+     1023,
+     873,
+     1207,
+     960
+    ],
+    "patch": true,
+    "text": "Der Regenschirm fehlt.",
+    "op": "remove"
+   },
    {
     "box": [
      222,
@@ -10305,25 +9125,6 @@
    },
    {
     "box": [
-     190,
-     140,
-     340,
-     212
-    ],
-    "select": {
-     "hue": [
-      25,
-      62
-     ],
-     "minSat": 0.35
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Die Rakete oben links ist blau."
-   },
-   {
-    "box": [
      680,
      45,
      810,
@@ -10342,107 +9143,10 @@
      "valMul": 1.05
     },
     "text": "Die Uhr ist silbern."
-   },
-   {
-    "box": [
-     905,
-     592,
-     962,
-     708
-    ],
-    "select": {
-     "hue": [
-      275,
-      345
-     ],
-     "minSat": 0.2
-    },
-    "change": {
-     "hue": 120,
-     "sat": 0.55
-    },
-    "text": "Das lila Alien rechts ist grün."
-   },
-   {
-    "box": [
-     655,
-     495,
-     715,
-     615
-    ],
-    "select": {
-     "hue": [
-      12,
-      42
-     ],
-     "minSat": 0.45,
-     "blob": true
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Das orange Alien ist blau."
-   },
-   {
-    "box": [
-     360,
-     552,
-     480,
-     618
-    ],
-    "select": {
-     "hue": [
-      235,
-      330
-     ],
-     "minSat": 0.1
-    },
-    "change": {
-     "hue": 50,
-     "sat": 0.75
-    },
-    "text": "Der lila Koffer ist gelb."
-   },
-   {
-    "box": [
-     730,
-     778,
-     795,
-     850
-    ],
-    "select": {
-     "hue": [
-      3,
-      40
-     ],
-     "minSat": 0.38
-    },
-    "change": {
-     "hue": 210
-    },
-    "text": "Das kleine orange Tier ist blau."
-   },
-   {
-    "box": [
-     488,
-     568,
-     555,
-     712
-    ],
-    "select": {
-     "hue": [
-      65,
-      145
-     ],
-     "minSat": 0.3
-    },
-    "change": {
-     "hue": 310
-    },
-    "text": "Das grüne Alien mit dem Koffer ist rosa."
    }
   ],
-  "file": "tools/quelle/all20.png"
+  "file": "tools/quelle/all20.png",
+  "edit": "tools/quelle/all20_edit.png"
  },
  {
   "id": "dsch1",
