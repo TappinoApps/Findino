@@ -10896,5 +10896,725 @@
   ],
   "file": "tools/quelle/hof13.png",
   "edit": "tools/quelle/hof13_edit.png"
+ },
+ {
+  "id": "alp15",
+  "name": "Sennhütte am Morgen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     534,
+     395,
+     617,
+     505
+    ],
+    "patch": true,
+    "text": "Die Katze im Fenster fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     709,
+     644,
+     923,
+     835
+    ],
+    "patch": true,
+    "text": "Der Melkschemel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     904,
+     229,
+     970,
+     299
+    ],
+    "patch": true,
+    "text": "Ein Vogel auf dem Dach.",
+    "op": "add"
+   },
+   {
+    "box": [
+     564,
+     485,
+     681,
+     578
+    ],
+    "patch": true,
+    "text": "Sonnenblumen statt Geranien.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     212,
+     594,
+     343,
+     669
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     930,
+     357,
+     1083,
+     467
+    ],
+    "patch": true,
+    "text": "Die Fensterläden rechts sind blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp15.png",
+  "edit": "tools/quelle/alp15_edit.png"
+ },
+ {
+  "id": "alp16",
+  "name": "Wanderweg zum Gipfel",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     182,
+     400,
+     375,
+     570
+    ],
+    "patch": true,
+    "text": "Die Holzbank fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     395,
+     160,
+     540,
+     345
+    ],
+    "patch": true,
+    "text": "Die Kapelle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     530,
+     290,
+     615,
+     380
+    ],
+    "patch": true,
+    "text": "Ein Murmeltier auf dem Felsen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     373,
+     44,
+     524,
+     197
+    ],
+    "patch": true,
+    "text": "Ein Heissluftballon statt dem Adler.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     46,
+     408,
+     217,
+     637
+    ],
+    "patch": true,
+    "text": "Eine Laterne statt dem Wegweiser.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     920,
+     418,
+     1085,
+     526
+    ],
+    "patch": true,
+    "text": "Ein Schaf statt einer Kuh.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     234,
+     609,
+     339,
+     682
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp16.png",
+  "edit": "tools/quelle/alp16_edit.png"
+ },
+ {
+  "id": "alp17",
+  "name": "Schneemann bauen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     897,
+     199,
+     1120,
+     613
+    ],
+    "patch": true,
+    "text": "Das Vogelhäuschen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     415,
+     729,
+     676,
+     927
+    ],
+    "patch": true,
+    "text": "Die Schneebälle fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     455,
+     436,
+     580,
+     602
+    ],
+    "patch": true,
+    "text": "Ein Pinguin bei der Tanne.",
+    "op": "add"
+   },
+   {
+    "box": [
+     727,
+     269,
+     914,
+     728
+    ],
+    "patch": true,
+    "text": "Eine Schaufel statt dem Besen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     239,
+     492,
+     363,
+     577
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     654,
+     261,
+     820,
+     394
+    ],
+    "patch": true,
+    "text": "Der Hut ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp17.png",
+  "edit": "tools/quelle/alp17_edit.png"
+ },
+ {
+  "id": "alp18",
+  "name": "Das Bergdorf-Fest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     821,
+     243,
+     1141,
+     610
+    ],
+    "patch": true,
+    "text": "Das Karussell fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     505,
+     600,
+     835,
+     915
+    ],
+    "patch": true,
+    "text": "Der Brunnen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     487,
+     201,
+     558,
+     287
+    ],
+    "patch": true,
+    "text": "Ein Storch auf dem Kirchendach.",
+    "op": "add"
+   },
+   {
+    "box": [
+     800,
+     568,
+     1045,
+     845
+    ],
+    "patch": true,
+    "text": "Ein Hund statt der Kuh.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     227,
+     557,
+     522,
+     762
+    ],
+    "patch": true,
+    "text": "Eine Trommel statt dem Alphorn.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1045,
+     590,
+     1270,
+     730
+    ],
+    "patch": true,
+    "text": "Brezeln statt Lebkuchenherzen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     164,
+     710,
+     280,
+     788
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     239,
+     66,
+     359,
+     182
+    ],
+    "patch": true,
+    "text": "Die Ballone links sind gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     855,
+     156,
+     955,
+     247
+    ],
+    "patch": true,
+    "text": "Die Ballone rechts sind gelb.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp18.png",
+  "edit": "tools/quelle/alp18_edit.png"
+ },
+ {
+  "id": "alp19",
+  "name": "Beim Bergsee-Picknick",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     786,
+     215,
+     998,
+     527
+    ],
+    "patch": true,
+    "text": "Das Segelboot fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     670,
+     410,
+     830,
+     540
+    ],
+    "patch": true,
+    "text": "Die Ente fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     788,
+     493,
+     892,
+     597
+    ],
+    "patch": true,
+    "text": "Ein Frosch am Ufer.",
+    "op": "add"
+   },
+   {
+    "box": [
+     180,
+     647,
+     731,
+     918
+    ],
+    "patch": true,
+    "text": "Ein Kuchen statt dem Käse, die Decke ist blau.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     249,
+     427,
+     391,
+     515
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp19.png",
+  "edit": "tools/quelle/alp19_edit.png"
+ },
+ {
+  "id": "alp20",
+  "name": "In der Berghütte",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     352,
+     150,
+     495,
+     300
+    ],
+    "patch": true,
+    "text": "Die Kuckucksuhr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1,
+     597,
+     271,
+     778
+    ],
+    "patch": true,
+    "text": "Der Hund fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     777,
+     80,
+     942,
+     331
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     611,
+     344,
+     727,
+     418
+    ],
+    "patch": true,
+    "text": "Eine Katze auf dem Regal.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1090,
+     308,
+     1162,
+     384
+    ],
+    "patch": true,
+    "text": "Ein Schneemann vor dem Fenster.",
+    "op": "add"
+   },
+   {
+    "box": [
+     802,
+     457,
+     947,
+     597
+    ],
+    "patch": true,
+    "text": "Eine Suppe statt dem Fondue.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     345,
+     330,
+     495,
+     620
+    ],
+    "patch": true,
+    "text": "Eine Gitarre statt dem Schlitten.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     269,
+     588,
+     375,
+     659
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     25,
+     161,
+     209,
+     549
+    ],
+    "patch": true,
+    "text": "Der Ofen ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/alp20.png",
+  "edit": "tools/quelle/alp20_edit.png"
+ },
+ {
+  "id": "hof14",
+  "name": "Die Schafweide",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     977,
+     193,
+     1146,
+     358
+    ],
+    "patch": true,
+    "text": "Das Vogelnest fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     868,
+     585,
+     1083,
+     818
+    ],
+    "patch": true,
+    "text": "Das schwarze Lamm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     419,
+     700,
+     500,
+     783
+    ],
+    "patch": true,
+    "text": "Ein Schmetterling über den Blumen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     878,
+     365,
+     1071,
+     592
+    ],
+    "patch": true,
+    "text": "Eine Ziege statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     251,
+     549,
+     371,
+     624
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     0,
+     330,
+     720,
+     480
+    ],
+    "patch": true,
+    "text": "Der Zaun ist rot.",
+    "op": "color",
+    "thr": 0.04
+   }
+  ],
+  "file": "tools/quelle/hof14.png",
+  "edit": "tools/quelle/hof14_edit.png"
+ },
+ {
+  "id": "hof15",
+  "name": "Im Hühnerhof",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     801,
+     10,
+     1022,
+     278
+    ],
+    "patch": true,
+    "text": "Die Windmühle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     869,
+     731,
+     1053,
+     933
+    ],
+    "patch": true,
+    "text": "Das Kätzchen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     535,
+     336,
+     684,
+     507
+    ],
+    "patch": true,
+    "text": "Der Futtersack fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1149,
+     432,
+     1265,
+     529
+    ],
+    "patch": true,
+    "text": "Ein Igel statt der Giesskanne.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     639,
+     150,
+     776,
+     310
+    ],
+    "patch": true,
+    "text": "Eine Eule statt dem Hahn.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     212,
+     591,
+     334,
+     665
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     237,
+     121,
+     572,
+     413
+    ],
+    "patch": true,
+    "text": "Das Hühnerhaus ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/hof15.png",
+  "edit": "tools/quelle/hof15_edit.png"
  }
 ]
