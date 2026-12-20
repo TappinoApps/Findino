@@ -476,7 +476,7 @@ class GameActivity : Screen() {
     private fun next() {
         val p = pair
         if (mode == PAIR && p != null) {
-            val fit = Rules.pairs(this).filter { Rules.pairFits(it, age) }
+            val fit = Rules.pairs(this).filter { Rules.pairAge(it) === age }
             val k = fit.indexOfFirst { it.id == p.id }
             val nextPair = if (fit.isEmpty()) p else fit[(k + 1) % fit.size]
             start(PAIR, world.key, seed, -1, nextPair.id)
