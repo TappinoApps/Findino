@@ -29,8 +29,6 @@ class Age(
     val start: String,
 ) {
     val unlimitedHints get() = hints == Int.MAX_VALUE
-    /** Painted pictures for the younger ones are the easy ones, the others get the hard ones. */
-    val young get() = key == "mini" || key == "kids"
 }
 
 class Chapter(val pair: String, val world: String, val title: String, val intro: String, val outro: String)
@@ -62,17 +60,16 @@ fun String.cap() = replaceFirstChar { it.uppercaseChar() }
 
 object Rules {
     val AGES = listOf(
-        Age("mini", "Mini", "3 bis 5 Jahre", 3, 6, 1.55..1.85, listOf("remove", "color"), 38.0, 12, Int.MAX_VALUE, false, rgb("#ff8a3d"), 18, true,
-            "Schau genau! Auf einem Bild sind drei Sachen anders. Tipp sie an!"),
-        Age("kids", "Kinder", "6 bis 8 Jahre", 5, 10, 1.05..1.4, listOf("remove", "color", "flip", "size", "detail"), 26.0, 20, Int.MAX_VALUE, false, rgb("#2fae62"), 14, true,
+        Age("kids", "Leicht", "Gut sichtbare Unterschiede", 5, 10, 1.05..1.4, listOf("remove", "color", "flip", "size", "detail"), 26.0, 20, Int.MAX_VALUE, false, rgb("#2fae62"), 14, true,
             "Findest du die fünf Unterschiede?"),
-        Age("profi", "Profis", "9 bis 12 Jahre", 7, 16, 0.8..1.12, listOf("remove", "color", "colorSubtle", "flip", "size", "detail", "rotate"), 20.0, 0, 3, false, rgb("#2f7de1"), 11, false,
-            "Sieben Unterschiede haben sich versteckt. Viel Glück!"),
-        Age("pro", "Eltern", "Experten mit Zeit", 10, 20, 0.66..0.98, listOf("colorSubtle", "detail", "size", "rotate", "remove", "flip"), 18.0, 0, 2, true, rgb("#8b5cf6"), 9, false,
+        Age("pro", "Knifflig", "Mehr und kleinere Unterschiede, mit Stoppuhr", 10, 20, 0.66..0.98, listOf("colorSubtle", "detail", "size", "rotate", "remove", "flip"), 18.0, 0, 2, true, rgb("#8b5cf6"), 9, false,
             "Zehn knifflige Unterschiede. Die Zeit läuft!"),
     )
 
     fun age(key: String): Age = AGES.firstOrNull { it.key == key } ?: AGES[0]
+
+    /** Every painted picture brings its own level: the easy ones play «Leicht», the hard ones «Knifflig». */
+    fun pairAge(p: PairLevel): Age = if (p.easy) AGES[0] else AGES[1]
 
     val STORY = listOf(
         Chapter("k1", "farm", "Die Zauberkamera",
@@ -109,10 +106,8 @@ object Rules {
 
     /** The fixed sentences Fips says. Each has an id; a recording in assets/audio is played for it when there is one. */
     val PHRASES: Map<String, String> = buildMap {
-        put("start_mini", AGES[0].start)
-        put("start_kids", AGES[1].start)
-        put("start_profi", AGES[2].start)
-        put("start_pro", AGES[3].start)
+        put("start_kids", AGES[0].start)
+        put("start_pro", AGES[1].start)
         put("start_any", "Findest du alle Unterschiede?")
         put("hello", "Hallo, ich bin Fips, der Detektiv-Fuchs. Findest du alle Unterschiede?")
         PRAISE.forEachIndexed { i, p -> put("p$i", p) }
@@ -128,11 +123,7 @@ object Rules {
         put("miss_pen", "Daneben! Drei Sekunden Strafe.")
         put("hint_auto", "Psst! Schau mal hier hin.")
         put("hint", "Hier versteckt sich ein Unterschied.")
-        put("first_0", "Rot fängt an.")
-        put("turn_0", "Jetzt ist Rot dran.")
-        put("turn_1", "Jetzt ist Blau dran.")
         put("win", "Super gemacht! Du hast alle Unterschiede gefunden.")
-        put("win_duo", "Super! Ihr habt zusammen alle Unterschiede gefunden.")
         put("done", "Geschafft!")
         put("pause", "Fips ist müde und macht jetzt Pause. Morgen gibt es neue Suchbilder!")
         put("learn_fr", "Auf Französisch heisst das:")
@@ -187,8 +178,6 @@ object Rules {
         pairs = list
         return list
     }
-
-    fun pairFits(p: PairLevel, age: Age) = if (age.young) p.easy else p.hard
 
     fun buildPair(p: PairLevel) = Level(emptyList(), emptyList(), emptyList(), p.diffs, p)
 

@@ -3,15 +3,10 @@ package ch.findino.app
 import android.content.Intent
 import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.Paint
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
-import android.text.Editable
-import android.text.InputFilter
-import android.text.TextWatcher
 import android.view.Gravity
 import android.view.View
-import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
@@ -22,13 +17,10 @@ import kotlin.random.Random
 /** The free play with generated worlds is hidden for now: the painted pictures and the story replace it. */
 private const val SHOW_FREE_WORLDS = false
 
-/** The menu: who plays (age level, alone or together), painted pictures, the generated worlds (hidden) and the story. */
+/** The menu: painted pictures (each marked «Leicht» or «Knifflig»), the generated worlds (hidden) and the story. */
 class MainActivity : Screen() {
     private lateinit var column: LinearLayout
     private lateinit var albumButton: TextView
-    private lateinit var ages: LinearLayout
-    private lateinit var names: LinearLayout
-    private lateinit var segment: LinearLayout
     private lateinit var pairSection: LinearLayout
     private lateinit var pairGrid: Grid
     private lateinit var storyText: TextView
@@ -43,9 +35,6 @@ class MainActivity : Screen() {
         }
         buildTop()
         buildHero()
-        column.addView(h2("Wer spielt?"))
-        buildAges()
-        buildWho()
         buildPairs()
         if (SHOW_FREE_WORLDS) {
             column.addView(h2("Welt wählen und los"))
@@ -78,8 +67,6 @@ class MainActivity : Screen() {
 
     private fun refresh() {
         albumButton.text = "Sticker-Album (${Store.stickers.size})"
-        markAges()
-        markSegment()
         renderPairs()
         renderStory()
     }
@@ -120,166 +107,6 @@ class MainActivity : Screen() {
         column.addView(hero, lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
     }
 
-    // ---------- Age levels ----------
-
-    private val ageCards = ArrayList<Pair<Age, ComicBox>>()
-
-    private fun buildAges() {
-        ages = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            clipChildren = false
-            clipToPadding = false
-            setPadding(dp(4), dp(8), 0, 0)
-        }
-        column.clipChildren = false
-        val gap = dp(if (narrow) 7 else 14)
-        Rules.AGES.forEachIndexed { i, a ->
-            val box = comic(Look.card, if (narrow) 16f else 22f, 4f)
-            val card = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                background = ripple(box, 22f)
-                setPadding(0, 0, dp(4), dp(if (narrow) 10 else 16))
-                clipToOutline = false
-                contentDescription = "${a.name}, ${a.sub}"
-                setOnClickListener {
-                    Store.age = a.key
-                    Store.save()
-                    markAges()
-                    renderPairs()
-                }
-            }
-            card.addView(AgeBand(this, a), lp(MATCH, dp(if (narrow) 26 else 54)))
-            card.addView(heading(a.name, if (narrow) 19f else 24f).apply { setPadding(dp(if (narrow) 8 else 14), dp(6), dp(4), 0) })
-            card.addView(text(a.sub, if (narrow) 12f else 15f).apply {
-                alpha = 0.8f
-                setPadding(dp(if (narrow) 8 else 14), dp(2), dp(4), 0)
-            })
-            if (!narrow) card.addView(text("${a.n} Unterschiede${if (a.timer) ", mit Stoppuhr" else ""}", 15f).apply {
-                alpha = 0.8f
-                setPadding(dp(14), dp(2), dp(4), 0)
-            })
-            ageCards.add(a to box)
-            ages.addView(card, lp(0, WRAP, 1f).apply { if (i > 0) leftMargin = gap })
-        }
-        column.addView(ages, lp(MATCH, WRAP).apply { topMargin = dp(4) })
-    }
-
-    private fun markAges() {
-        for (i in 0 until ages.childCount) {
-            val (a, box) = ageCards[i]
-            val on = a.key == Store.age
-            // The chosen card gets a border in its own color (inside the card, so nothing is cut off),
-            // is lifted a little, and the others step back.
-            box.outlineColor = null
-            box.borderColor = if (on) a.color else Look.line
-            val v = ages.getChildAt(i)
-            v.translationY = if (on) -dpf(4f) else 0f
-            v.alpha = if (on) 1f else 0.8f
-            v.background.invalidateSelf()
-            v.invalidate()
-        }
-    }
-
-    /** The colored band of an age card, with as many dots as there are differences to find. */
-    private class AgeBand(context: android.content.Context, private val age: Age) : View(context) {
-        private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
-
-        override fun onDraw(canvas: Canvas) {
-            val d = context.resources.displayMetrics.density
-            val inset = 3 * d
-            paint.style = Paint.Style.FILL
-            paint.color = age.color
-            val r = 16 * d
-            canvas.save()
-            canvas.clipRect(inset, inset, width.toFloat(), height.toFloat())
-            canvas.drawRoundRect(inset, inset, width.toFloat(), height + r, r, r, paint)
-            canvas.restore()
-            val narrow = context.resources.configuration.screenWidthDp < 600
-            val dot = (if (narrow) minOf(7f, (width - 12 * d) / age.n - 2 * d) else age.dot.toFloat()) * d
-            val gap = (if (narrow) 2 else 5) * d
-            var x = (if (narrow) 6 else 14) * d + dot / 2
-            val cy = inset + (height - inset) / 2f
-            for (i in 0 until age.n) {
-                if (x + dot / 2 > width) break
-                paint.style = Paint.Style.STROKE
-                paint.strokeWidth = (if (narrow) 1.5f else 3f) * d
-                paint.color = Color.WHITE
-                canvas.drawCircle(x, cy, dot / 2 - paint.strokeWidth / 2, paint)
-                x += dot + gap
-            }
-        }
-    }
-
-    // ---------- Alone or together ----------
-
-    private val segButtons = ArrayList<TextView>()
-
-    private fun buildWho() {
-        val who = Flow(this, dp(12), center = false)
-        segment = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            background = comic(Look.card, 999f, 4f)
-            setPadding(dp(6), dp(6), dp(10), dp(10))
-        }
-        listOf(false to "Allein", true to "Zu zweit").forEach { (duo, label) ->
-            val b = text(label, 17f, Look.BOLD).apply {
-                gravity = Gravity.CENTER
-                minHeight = dp(40)
-                setPadding(dp(18), dp(4), dp(18), dp(6))
-                setOnClickListener {
-                    Store.duo = duo
-                    Store.save()
-                    markSegment()
-                }
-            }
-            segButtons.add(b)
-            segment.addView(b)
-        }
-        who.addView(segment)
-        names = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        PLAYERS.forEachIndexed { i, p ->
-            val input = EditText(this).apply {
-                setText(Store.names[i])
-                hint = p.name
-                textSize = 17f
-                typeface = Look.BOLD
-                setTextColor(Look.ink)
-                setHintTextColor(withAlpha(Look.ink, 0.5f))
-                filters = arrayOf(InputFilter.LengthFilter(12))
-                isSingleLine = true
-                contentDescription = "Name von Spieler ${i + 1}"
-                background = GradientDrawable().apply {
-                    setColor(Look.card)
-                    cornerRadius = dpf(999f)
-                    setStroke(dp(3), p.color)
-                }
-                setPadding(dp(16), dp(6), dp(16), dp(8))
-                addTextChangedListener(object : TextWatcher {
-                    override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
-                    override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
-                    override fun afterTextChanged(s: Editable?) {
-                        Store.names[i] = s.toString()
-                        Store.save()
-                    }
-                })
-            }
-            names.addView(input, lp(dp(150), WRAP).apply { if (i > 0) leftMargin = dp(10) })
-        }
-        who.addView(names)
-        column.addView(who, lp(MATCH, WRAP).apply { topMargin = dp(14) })
-    }
-
-    private fun markSegment() {
-        segButtons.forEachIndexed { i, b ->
-            val on = (i == 1) == Store.duo
-            b.setTextColor(if (on) Look.bg else Look.ink)
-            b.background = if (on) GradientDrawable().apply {
-                setColor(Look.ink); cornerRadius = dpf(999f)
-            } else null
-        }
-        names.visibility = if (Store.duo) View.VISIBLE else View.GONE
-    }
-
     // ---------- Painted pictures ----------
 
     private fun buildPairs() {
@@ -301,9 +128,7 @@ class MainActivity : Screen() {
     private var shownState = ""
 
     private fun renderPairs() {
-        val age = Store.ageLevel
-        val all = Rules.pairs(this)
-        val list = all.filter { Rules.pairFits(it, age) }
+        val list = Rules.pairs(this)
         pairSection.visibility = if (list.isEmpty()) View.GONE else View.VISIBLE
         val state = list.joinToString { "${it.id}:${Store.stars[it.id] ?: 0}:${it.id in Store.seen}" }
         if (list == shownPairs && state == shownState) return
@@ -317,8 +142,8 @@ class MainActivity : Screen() {
                 setPadding(dp(4), dp(10), 0, dp(4))
             })
             val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, 0, dp(8), dp(6)) }
-            // Unsolved first, new ones at the very front, so the next picture is always in view.
-            val ordered = group.sortedWith(compareBy({ (Store.stars[it.id] ?: 0) > 0 }, { it.id in Store.seen }))
+            // Unsolved first, new ones at the very front, easy before tricky, so the next picture is always in view.
+            val ordered = group.sortedWith(compareBy({ (Store.stars[it.id] ?: 0) > 0 }, { it.id in Store.seen }, { !it.easy }))
             for (p in ordered) {
                 val img = ImageView(this).apply {
                     scaleType = ImageView.ScaleType.CENTER_CROP
@@ -339,10 +164,17 @@ class MainActivity : Screen() {
                     p.id !in Store.seen -> "Neu!"
                     else -> "${p.diffs.size} Unterschiede"
                 }
-                c.addView(text(info, if (narrow) 13f else 15f, Look.HEAVY, if (st > 0) rgb("#e8a200") else if (p.id !in Store.seen) Look.MARK else Look.ink).apply {
-                    alpha = if (st > 0 || p.id !in Store.seen) 1f else 0.7f
-                    setPadding(dp(4), 0, 0, 0)
+                val lvl = Rules.pairAge(p)
+                val line = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+                line.addView(text(lvl.name, if (narrow) 12f else 14f, Look.HEAVY, Color.WHITE).apply {
+                    background = GradientDrawable().apply { setColor(lvl.color); cornerRadius = dpf(999f) }
+                    setPadding(dp(10), dp(2), dp(10), dp(4))
                 })
+                line.addView(text(info, if (narrow) 13f else 15f, Look.HEAVY, if (st > 0) rgb("#e8a200") else if (p.id !in Store.seen) Look.MARK else Look.ink).apply {
+                    alpha = if (st > 0 || p.id !in Store.seen) 1f else 0.7f
+                    setPadding(dp(8), 0, 0, 0)
+                })
+                c.addView(line, lp(MATCH, WRAP).apply { leftMargin = dp(4) })
                 row.addView(c, lp(cardW, WRAP).apply { rightMargin = dp(if (narrow) 8 else 14) })
             }
             pairSection.addView(android.widget.HorizontalScrollView(this).apply {

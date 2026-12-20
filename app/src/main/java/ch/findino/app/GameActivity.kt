@@ -7,7 +7,6 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
-import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -31,21 +30,17 @@ class GameActivity : Screen() {
 
     private lateinit var level: Level
     private val found = ArrayList<Int>()
-    private val who = ArrayList<Int>()
     private var hints = 0
     private var wrong = 0
     private var t0 = 0L
     private var lastAction = 0L
     private var done = false
-    private var turn = 0
-    private var coop = false
     private var lastMissSay = 0L
 
     private lateinit var label: LinearLayout
     private lateinit var titleText: TextView
     private lateinit var subText: TextView
     private lateinit var dots: DotsView
-    private lateinit var turnText: TextView
     private lateinit var timerText: TextView
     private lateinit var hintButton: IconButton
     private lateinit var muteButton: IconButton
@@ -64,7 +59,8 @@ class GameActivity : Screen() {
         }
     }
 
-    private val age get() = Store.ageLevel
+    /** Easy painted pictures, the story and the generated worlds play «Leicht», the hard pictures «Knifflig». */
+    private val age get() = pair?.let { Rules.pairAge(it) } ?: Rules.AGES[0]
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -161,11 +157,6 @@ class GameActivity : Screen() {
         bar.addView(label, lp(WRAP, WRAP))
         dots = DotsView(this)
         bar.addView(dots, lp(0, dp(30), 1f).apply { leftMargin = dp(6); rightMargin = dp(6) })
-        turnText = text("", 16f, Look.HEAVY, Color.WHITE).apply {
-            setPadding(dp(14), dp(6), dp(14), dp(8))
-            maxLines = 1
-        }
-        bar.addView(turnText, lp(WRAP, WRAP).apply { rightMargin = dp(8) })
         timerText = text("0:00", 20f, Look.HEAVY).apply { fontFeatureSettings = "tnum" }
         bar.addView(timerText, lp(WRAP, WRAP).apply { rightMargin = dp(8) })
         hintButton = IconButton(this, "Tipp anzeigen", Icons.hint).apply { setOnClickListener { hint(false) } }
@@ -216,7 +207,6 @@ class GameActivity : Screen() {
         }
         Voice.hush()
         closeBox()
-        val a = age
         this.mode = mode
         this.world = Worlds[worldKey]
         this.seed = seed
@@ -229,21 +219,18 @@ class GameActivity : Screen() {
         }
         if (mode == STORY) world = Worlds[Rules.STORY[chapter].world]
         val p = pair
+        val a = age
         level = if (p != null) Rules.buildPair(p) else Rules.build(world, a, if (mode == STORY) 500 + chapter * 17 else seed)
 
         zoom.reset()
         if (p != null && mode == PAIR && Store.seen.add(p.id)) Store.save()
         found.clear()
         resume?.filter { it in level.diffs.indices }?.let { found.addAll(it) }
-        who.clear()
-        repeat(found.size) { who.add(0) }
         hints = 0
         wrong = 0
         t0 = SystemClock.elapsedRealtime()
         lastAction = t0
         done = false
-        turn = 0
-        coop = Store.duo
 
         if (p != null) {
             leftScene.showImage(null, level.height.toFloat())
@@ -271,12 +258,11 @@ class GameActivity : Screen() {
             else -> world.name
         }
         subText.text = "${a.name}, ${a.sub}"
-        timerText.visibility = if (a.timer && !coop) View.VISIBLE else View.GONE
+        timerText.visibility = if (a.timer) View.VISIBLE else View.GONE
         timerText.text = "0:00"
         newButton.visibility = if (mode == FREE) View.VISIBLE else View.GONE
         drawMarks(false)
         updateHint()
-        updateTurn()
 
         val n = level.diffs.size
         val intro = when {
@@ -284,19 +270,16 @@ class GameActivity : Screen() {
             n == 1 -> "Ein Unterschied hat sich versteckt. Findest du ihn?"
             else -> "${(WORDS.getOrNull(n) ?: n.toString()).cap()} Unterschiede haben sich versteckt. Findest du sie?"
         }
-        val first = "${Store.playerName(0)} fängt an."
-        bubble.text = if (coop) "$intro $first" else intro
-        Voice.speak(listOf(phrase(if (mode == FREE) "start_${a.key}" else "start_any", intro)) + if (coop) listOf(phrase("first_0", first)) else emptyList())
+        bubble.text = intro
+        Voice.speak(listOf(phrase(if (mode == FREE) "start_${a.key}" else "start_any", intro)))
     }
 
     private fun drawMarks(fresh: Boolean) {
         val last = found.lastOrNull()
-        val list = found.mapIndexed { k, i ->
-            Triple(level.diffs[i], if (coop) PLAYERS[who.getOrElse(k) { 0 }].color else Look.MARK, fresh && i == last)
-        }
+        val list = found.map { i -> Triple(level.diffs[i], Look.MARK, fresh && i == last) }
         leftScene.setMarks(list)
         rightScene.setMarks(list)
-        dots.set(level.diffs.size, found.size, if (coop) who.map { PLAYERS[it].color } else null)
+        dots.set(level.diffs.size, found.size, null)
     }
 
     private fun updateHint() {
@@ -306,21 +289,9 @@ class GameActivity : Screen() {
         hintButton.enabledLook(left > 0)
     }
 
-    private fun updateTurn() {
-        turnText.visibility = if (coop) View.VISIBLE else View.GONE
-        if (coop) {
-            turnText.text = "${Store.playerName(turn)} ist dran"
-            turnText.background = GradientDrawable().apply {
-                setColor(PLAYERS[turn].color)
-                cornerRadius = dpf(999f)
-                setStroke(dp(3), Look.line)
-            }
-        }
-    }
-
     // ---------- Playing ----------
 
-    private val talkNow get() = age.talk || mode == STORY || coop
+    private val talkNow get() = age.talk || mode == STORY
 
     private fun tap(view: SceneView, x: Float, y: Float) {
         if (done || boxOpen) return
@@ -338,19 +309,13 @@ class GameActivity : Screen() {
     }
 
     private fun found(i: Int) {
-        val finder = turn
         found.add(i)
-        who.add(finder)
         drawMarks(true)
         Sfx.ok()
         leftScene.clearHint()
         rightScene.clearHint()
         val d = level.diffs[i]
         val left = level.diffs.size - found.size
-        if (coop) {
-            turn = 1 - turn
-            updateTurn()
-        }
         val pk = Random.nextInt(Rules.PRAISE.size)
         val what = Rules.describe(d)
         var txt = "${Rules.PRAISE[pk]} $what"
@@ -371,18 +336,16 @@ class GameActivity : Screen() {
             return
         }
         val rest = if (left == 1) "Nur noch einer!" else "Noch ${WORDS.getOrNull(left) ?: left.toString()}."
-        val turnTxt = if (coop) " Jetzt ist ${Store.playerName(turn)} dran." else ""
-        bubble.text = "$txt $rest$turnTxt"
+        bubble.text = "$txt $rest"
         if (talkNow) {
-            Voice.speak(head + extra + phrase(if (left == 1) "left_1" else "left_$left", rest) +
-                (if (coop) listOf(phrase("turn_$turn", turnTxt.trim())) else emptyList()))
+            Voice.speak(head + extra + phrase(if (left == 1) "left_1" else "left_$left", rest))
         }
     }
 
     private fun miss(view: SceneView, x: Float, y: Float) {
         wrong++
         Sfx.no()
-        val penalty = age.timer && !coop
+        val penalty = age.timer
         view.puff(x, y, if (penalty) "+3" else "?")
         if (penalty) t0 -= 3000
         val now = SystemClock.elapsedRealtime()
@@ -390,7 +353,7 @@ class GameActivity : Screen() {
             lastMissSay = now
             val id = if (penalty) "miss_pen" else "miss${Random.nextInt(3)}"
             bubble.text = Rules.PHRASES[id]
-            if (age.key == "mini") Voice.speak(listOf(phrase(id)))
+            if (age.talk) Voice.speak(listOf(phrase(id)))
         }
     }
 
@@ -418,7 +381,7 @@ class GameActivity : Screen() {
         if (done) return
         val a = age
         val now = SystemClock.elapsedRealtime()
-        if (a.timer && !coop) timerText.text = clock(now - t0)
+        if (a.timer) timerText.text = clock(now - t0)
         if (Store.hintDelay > 0 && !boxOpen && now - lastAction > Store.hintDelay * 1000L) hint(true)
     }
 
@@ -438,7 +401,7 @@ class GameActivity : Screen() {
         done = true
         val a = age
         val ms = SystemClock.elapsedRealtime() - t0
-        val stars = if (a.unlimitedHints || coop) 3 else max(1, 3 - (if (hints > 0) 1 else 0) - (if (wrong > 4) 1 else 0))
+        val stars = if (a.unlimitedHints) 3 else max(1, 3 - (if (hints > 0) 1 else 0) - (if (wrong > 4) 1 else 0))
         val final = mode == STORY && chapter == Rules.STORY.size - 1
         val p = pair
         val sticker = when {
@@ -456,16 +419,11 @@ class GameActivity : Screen() {
         if (p != null && mode == PAIR && stars > (Store.stars[p.id] ?: 0)) Store.stars[p.id] = stars
         Store.addSticker(sticker)
         var record = ""
-        if (a.timer && !coop && (mode == FREE || mode == PAIR)) {
+        if (a.timer && (mode == FREE || mode == PAIR)) {
             val key = if (p != null) "pair_${p.id}" else world.key
             val before = Store.best[key]
             if (before == null || ms < before) Store.best[key] = ms
             record = "Zeit: ${clock(ms)} · Bestzeit: ${clock(Store.best.getValue(key))}${if (before != null && ms < before) " · Neuer Rekord!" else ""}"
-        }
-        var duo = ""
-        if (coop) {
-            val c = (0..1).map { pl -> who.count { it == pl } }
-            duo = "${Store.playerName(0)}: ${c[0]} · ${Store.playerName(1)}: ${c[1]}"
         }
         if (mode == STORY && chapter + 1 > Store.story) Store.story = chapter + 1
         Store.countPlayed()
@@ -481,7 +439,6 @@ class GameActivity : Screen() {
                 foxAndWusel()
                 title(if (last) "Ende gut, alles gut!" else "Geschafft!")
                 para(c.outro, 19f)
-                if (duo.isNotEmpty()) para("Zusammen geschafft! $duo", bold = true)
                 art(stickerView(sticker), 110)
                 val toMap = pill("Zur Karte") { finish() }
                 if (last) buttons(toMap)
@@ -494,18 +451,17 @@ class GameActivity : Screen() {
             }
             return
         }
-        val id = if (coop) "win_duo" else "win"
+        val id = "win"
         bubble.text = Rules.PHRASES[id]
         speakAfterFanfare(listOf(phrase(id)))
         box {
-            title(if (coop) "Zusammen geschafft!" else "Alle gefunden!")
+            title("Alle gefunden!")
             val row = LinearLayout(context).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER
                 for (i in 0 until 3) addView(starView(i < stars), lp(dp(52), dp(52)).apply { leftMargin = dp(2); rightMargin = dp(2) })
             }
             addView(row, lp(MATCH, WRAP))
-            if (duo.isNotEmpty()) para(duo, bold = true)
             if (record.isNotEmpty()) para(record, bold = true)
             para("Neuer Sticker für dein Album:")
             art(stickerView(sticker), 150)

@@ -21,7 +21,6 @@
  "en_sun": "en_sun.mp3",
  "en_tree": "en_tree.mp3",
  "en_ufo": "en_ufo.mp3",
- "first_0": "first_0.mp3",
  "fox_en": "fox_en.mp3",
  "fox_fr": "fox_fr.mp3",
  "fr_alien": "fr_alien.mp3",
@@ -82,9 +81,7 @@
  "pause": "pause.mp3",
  "start_any": "start_any.mp3",
  "start_kids": "start_kids.mp3",
- "start_mini": "start_mini.mp3",
  "start_pro": "start_pro.mp3",
- "start_profi": "start_profi.mp3",
  "story_i0": "story_i0.mp3",
  "story_i1": "story_i1.mp3",
  "story_i2": "story_i2.mp3",
@@ -103,8 +100,5 @@
  "story_o6": "story_o6.mp3",
  "story_o7": "story_o7.mp3",
  "story_o8": "story_o8.mp3",
- "turn_0": "turn_0.mp3",
- "turn_1": "turn_1.mp3",
- "win": "win.mp3",
- "win_duo": "win_duo.mp3"
+ "win": "win.mp3"
 }

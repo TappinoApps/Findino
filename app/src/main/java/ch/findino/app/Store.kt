@@ -26,10 +26,7 @@ object Store {
     /** Stars (1 to 3) of every solved painted picture, and the pictures already opened once (for the «Neu» mark). */
     val stars = HashMap<String, Int>()
     val seen = HashSet<String>()
-    var age = "mini"
     var story = 0
-    var duo = false
-    val names = arrayOf("", "")
 
     // Settings of the parents' area
     var voice = true
@@ -58,10 +55,7 @@ object Store {
             j.optJSONArray("seen")?.let { a -> for (i in 0 until a.length()) seen.add(a.getString(i)) }
             best.clear()
             j.optJSONObject("best")?.let { b -> b.keys().forEach { best[it] = b.getLong(it) } }
-            age = j.optString("age", "mini").takeIf { k -> Rules.AGES.any { it.key == k } } ?: "mini"
             story = j.optInt("story", 0)
-            duo = j.optString("mode") == "duo"
-            j.optJSONArray("names")?.let { a -> for (i in 0..1) names[i] = a.optString(i, "") }
             j.optJSONObject("set")?.let { s ->
                 voice = s.optBoolean("voice", true)
                 hintDelay = s.optInt("hintDelay", 0).coerceAtLeast(0)
@@ -86,10 +80,7 @@ object Store {
             .put("best", JSONObject().apply { best.forEach { (k, v) -> put(k, v) } })
             .put("stars", JSONObject().apply { stars.forEach { (k, v) -> put(k, v) } })
             .put("seen", JSONArray().apply { seen.forEach { put(it) } })
-            .put("age", age)
             .put("story", story)
-            .put("mode", if (duo) "duo" else "solo")
-            .put("names", JSONArray().put(names[0]).put(names[1]))
             .put("set", JSONObject().put("voice", voice).put("hintDelay", hintDelay).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
             .put("day", JSONObject().put("d", dayDate).put("n", dayCount).put("u", dayUnlocked))
         appContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, j.toString()).apply()
@@ -119,16 +110,9 @@ object Store {
     /** True when the daily limit set by the parents is reached and they have not unlocked more. */
     val limitReached: Boolean get() = day().let { limit > 0 && dayCount >= limit && !dayUnlocked }
 
-    val ageLevel: Age get() = Rules.age(age)
-
-    fun playerName(i: Int) = names[i].trim().ifEmpty { PLAYERS[i].name }
-
     fun addSticker(s: Sticker) {
         stickers.add(s)
         if (stickers.size > 120) stickers.removeAt(0)
     }
 }
 
-class Player(val color: Int, val name: String)
-
-val PLAYERS = listOf(Player(rgb("#ff3b6b"), "Rot"), Player(rgb("#2f7de1"), "Blau"))
