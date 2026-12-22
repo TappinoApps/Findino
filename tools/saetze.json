@@ -1,6 +1,6 @@
 {
- "start_kids": "Findest du die fünf Unterschiede?",
- "start_pro": "Zehn knifflige Unterschiede. Die Zeit läuft!",
+ "start_kids": "Findest du alle Unterschiede?",
+ "start_pro": "Viele knifflige Unterschiede. Die Zeit läuft!",
  "start_any": "Findest du alle Unterschiede?",
  "hello": "Hallo, ich bin Fips, der Detektiv-Fuchs. Findest du alle Unterschiede?",
  "p0": "Super!",
@@ -11,6 +11,8 @@
  "p5": "Bravo!",
  "p6": "Klasse!",
  "op_remove": "Da fehlt etwas!",
+ "op_add": "Da ist etwas dazugekommen!",
+ "op_swap": "Da wurde etwas ausgetauscht!",
  "op_color": "Die Farbe ist anders!",
  "op_flip": "Das ist gespiegelt!",
  "op_size": "Die Grösse ist anders!",

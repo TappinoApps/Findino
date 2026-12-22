@@ -100,5 +100,7 @@
  "story_o6": "story_o6.mp3",
  "story_o7": "story_o7.mp3",
  "story_o8": "story_o8.mp3",
- "win": "win.mp3"
+ "win": "win.mp3",
+ "op_add": "op_add.mp3",
+ "op_swap": "op_swap.mp3"
 }

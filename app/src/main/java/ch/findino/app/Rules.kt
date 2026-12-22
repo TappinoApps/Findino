@@ -61,9 +61,9 @@ fun String.cap() = replaceFirstChar { it.uppercaseChar() }
 object Rules {
     val AGES = listOf(
         Age("kids", "Leicht", "Gut sichtbare Unterschiede", 5, 10, 1.05..1.4, listOf("remove", "color", "flip", "size", "detail"), 26.0, 20, Int.MAX_VALUE, false, rgb("#2fae62"), 14, true,
-            "Findest du die fünf Unterschiede?"),
+            "Findest du alle Unterschiede?"),
         Age("pro", "Knifflig", "Mehr und kleinere Unterschiede, mit Stoppuhr", 10, 20, 0.66..0.98, listOf("colorSubtle", "detail", "size", "rotate", "remove", "flip"), 18.0, 0, 2, true, rgb("#8b5cf6"), 9, false,
-            "Zehn knifflige Unterschiede. Die Zeit läuft!"),
+            "Viele knifflige Unterschiede. Die Zeit läuft!"),
     )
 
     fun age(key: String): Age = AGES.firstOrNull { it.key == key } ?: AGES[0]
@@ -112,6 +112,8 @@ object Rules {
         put("hello", "Hallo, ich bin Fips, der Detektiv-Fuchs. Findest du alle Unterschiede?")
         PRAISE.forEachIndexed { i, p -> put("p$i", p) }
         put("op_remove", "Da fehlt etwas!")
+        put("op_add", "Da ist etwas dazugekommen!")
+        put("op_swap", "Da wurde etwas ausgetauscht!")
         put("op_color", "Die Farbe ist anders!")
         put("op_flip", "Das ist gespiegelt!")
         put("op_size", "Die Grösse ist anders!")

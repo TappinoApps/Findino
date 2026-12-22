@@ -392,12 +392,44 @@ abstract class Screen : Activity() {
             val n = Store.playedToday
             addView(text("Heute gespielt: $n ${if (n == 1) "Suchbild" else "Suchbilder"}", 17f, Look.BOLD), lp(MATCH, WRAP).apply { topMargin = dp(10) })
 
+            section("Version")
+            val ver = note("Installiert: test-${Updater.current(context)}")
+            val upRow = Flow(context, dp(10), center = false)
+            upRow.addView(pill("Nach Update suchen") {
+                ver.text = "Installiert: test-${Updater.current(context)}. Suche läuft …"
+                Updater.check(context, { r ->
+                    if (r == null) ver.text = "Installiert: test-${Updater.current(context)}. Das ist die neueste Version."
+                    else updateBox(r)
+                }, { ver.text = "Keine Verbindung zu GitHub. Bitte später nochmals versuchen." })
+            })
+            addView(upRow, lp(MATCH, WRAP).apply { topMargin = dp(10) })
+
             section("Daten")
             val data = Flow(context, dp(10), center = false)
             data.addView(confirmButton("Sticker-Album leeren") { Store.stickers.clear() })
             data.addView(confirmButton("Geschichte neu beginnen") { Store.story = 0 })
             addView(data, lp(MATCH, WRAP).apply { topMargin = dp(10) })
             buttons(pill("Fertig", go = true) { closeBox() })
+        }
+    }
+
+    /** A newer version is on GitHub: offers to download and install it. */
+    fun updateBox(r: Updater.Release) {
+        box {
+            title("Neue Version")
+            para("Findino ${r.tag} ist da. Du hast test-${Updater.current(context)}.")
+            buttons(
+                pill("Später") { closeBox() },
+                pill("Herunterladen", go = true) {
+                    Updater.download(context, r)
+                    closeBox()
+                    box {
+                        title("Wird geladen")
+                        para("Die neue Version wird heruntergeladen. Danach öffnet Android die Installation. Beim ersten Mal fragt Android, ob Findino Apps installieren darf: bitte erlauben.")
+                        buttons(pill("OK", go = true) { closeBox() })
+                    }
+                },
+            )
         }
     }
 
