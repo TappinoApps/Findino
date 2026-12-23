@@ -7573,5 +7573,887 @@
     "op": "color"
    }
   ]
+ },
+ {
+  "id": "stern1",
+  "name": "Ein Stern fällt",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/stern1_a.jpg",
+  "b": "levels/stern1_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1104.5,
+    "y": 467.0,
+    "r": 140.8,
+    "text": "Die Laterne fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1047.5,
+    "y": 772.0,
+    "r": 140.8,
+    "text": "Ein Igel statt dem Schubkarren.",
+    "op": "swap"
+   },
+   {
+    "x": 343.5,
+    "y": 442.0,
+    "r": 90.2,
+    "text": "Eine Katze statt der Eule.",
+    "op": "swap"
+   },
+   {
+    "x": 264.5,
+    "y": 623.5,
+    "r": 76.4,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 765.5,
+    "y": 494.0,
+    "r": 112.2,
+    "text": "Das Scheunentor ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "stern2",
+  "name": "Die Sternenwiese",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/stern2_a.jpg",
+  "b": "levels/stern2_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 490.5,
+    "y": 525.5,
+    "r": 140.8,
+    "text": "Die Schaukel fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 776.5,
+    "y": 171.0,
+    "r": 128.7,
+    "text": "Ein Satellit statt dem Kometen.",
+    "op": "swap"
+   },
+   {
+    "x": 1013.0,
+    "y": 754.5,
+    "r": 132.6,
+    "text": "Ein Ufo statt dem Teleskop.",
+    "op": "swap"
+   },
+   {
+    "x": 169.5,
+    "y": 124.0,
+    "r": 65.4,
+    "text": "Der Mond trägt eine Krone.",
+    "op": "swap"
+   },
+   {
+    "x": 460.5,
+    "y": 232.0,
+    "r": 140.8,
+    "text": "Ein Fisch-Raumschiff statt der Rakete.",
+    "op": "swap"
+   },
+   {
+    "x": 274.0,
+    "y": 630.0,
+    "r": 50.6,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 103.0,
+    "y": 805.5,
+    "r": 113.8,
+    "text": "Die Blumen sind blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "stern3",
+  "name": "Ein Fest unter Sternen",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/stern3_a.jpg",
+  "b": "levels/stern3_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1092.5,
+    "y": 802.0,
+    "r": 129.8,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 753.5,
+    "y": 672.0,
+    "r": 83.1,
+    "text": "Der Kuchen fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 360.0,
+    "y": 136.5,
+    "r": 102.3,
+    "text": "Eine Sternschnuppe mehr.",
+    "op": "add"
+   },
+   {
+    "x": 919.0,
+    "y": 768.0,
+    "r": 90.2,
+    "text": "Ein Hund statt der Katze.",
+    "op": "swap"
+   },
+   {
+    "x": 245.5,
+    "y": 637.5,
+    "r": 79.8,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 601.5,
+    "y": 561.0,
+    "r": 56.6,
+    "text": "Das Halstuch ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk5",
+  "name": "Die Wolkenbäckerei",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk5_a.jpg",
+  "b": "levels/wolk5_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1120.5,
+    "y": 454.0,
+    "r": 116.0,
+    "text": "Die Waage fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1162.0,
+    "y": 662.0,
+    "r": 95.7,
+    "text": "Ein Muffin statt dem Nudelholz.",
+    "op": "swap"
+   },
+   {
+    "x": 409.5,
+    "y": 475.5,
+    "r": 77.6,
+    "text": "Ein Erdbeerkuchen statt der Torte.",
+    "op": "swap"
+   },
+   {
+    "x": 267.5,
+    "y": 643.5,
+    "r": 78.6,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 769.0,
+    "y": 409.5,
+    "r": 140.8,
+    "text": "Der Ofen ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk6",
+  "name": "Der Wolkenmarkt",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk6_a.jpg",
+  "b": "levels/wolk6_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 596.5,
+    "y": 608.5,
+    "r": 140.8,
+    "text": "Der Brunnen fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1079.5,
+    "y": 192.0,
+    "r": 77.0,
+    "text": "Ein Drachen fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 499.5,
+    "y": 145.5,
+    "r": 102.8,
+    "text": "Der Ballon fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 747.0,
+    "y": 291.0,
+    "r": 101.2,
+    "text": "Ein Riesenrad statt dem Karussell.",
+    "op": "swap"
+   },
+   {
+    "x": 157.1,
+    "y": 530.0,
+    "r": 122.2,
+    "text": "Äpfel statt Bonbons.",
+    "op": "swap"
+   },
+   {
+    "x": 242.5,
+    "y": 686.0,
+    "r": 62.2,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1042.5,
+    "y": 622.5,
+    "r": 112.8,
+    "text": "Ein Dach ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk7",
+  "name": "Wolkenschafe",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk7_a.jpg",
+  "b": "levels/wolk7_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1118.0,
+    "y": 645.5,
+    "r": 100.6,
+    "text": "Die Glocke fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 946.5,
+    "y": 334.0,
+    "r": 100.6,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 400.5,
+    "y": 539.0,
+    "r": 54.4,
+    "text": "Ein Lamm mehr.",
+    "op": "add"
+   },
+   {
+    "x": 1131.0,
+    "y": 322.0,
+    "r": 110.0,
+    "text": "Eine Tulpe statt der Sonnenblume.",
+    "op": "swap"
+   },
+   {
+    "x": 262.0,
+    "y": 573.4,
+    "r": 62.7,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 499.5,
+    "y": 343.5,
+    "r": 105.0,
+    "text": "Der Stab ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk8",
+  "name": "Die Regenfabrik",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk8_a.jpg",
+  "b": "levels/wolk8_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 1007.5,
+    "y": 555.0,
+    "r": 140.8,
+    "text": "Die Leiter fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 91.4,
+    "y": 341.5,
+    "r": 117.2,
+    "text": "Eine Giesskanne fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 237.5,
+    "y": 321.0,
+    "r": 93.5,
+    "text": "Der Hebel fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 928.0,
+    "y": 718.0,
+    "r": 56.1,
+    "text": "Eine Ente auf dem Band.",
+    "op": "add"
+   },
+   {
+    "x": 398.0,
+    "y": 287.0,
+    "r": 44.8,
+    "text": "Eine Mütze statt dem Helm.",
+    "op": "swap"
+   },
+   {
+    "x": 221.5,
+    "y": 683.5,
+    "r": 62.2,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk9",
+  "name": "Schlafenszeit",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk9_a.jpg",
+  "b": "levels/wolk9_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 1004.5,
+    "y": 538.5,
+    "r": 129.2,
+    "text": "Der Teddy fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1111.0,
+    "y": 696.0,
+    "r": 96.8,
+    "text": "Das Buch fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1064.5,
+    "y": 286.5,
+    "r": 65.4,
+    "text": "Eine Eule mehr.",
+    "op": "add"
+   },
+   {
+    "x": 1173.0,
+    "y": 594.0,
+    "r": 105.6,
+    "text": "Eine Kerze statt der Lampe.",
+    "op": "swap"
+   },
+   {
+    "x": 263.5,
+    "y": 632.5,
+    "r": 84.2,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 724.5,
+    "y": 629.0,
+    "r": 140.8,
+    "text": "Die Decke ist rosa.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "wolk10",
+  "name": "Wolken-Olympiade",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/wolk10_a.jpg",
+  "b": "levels/wolk10_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 771.0,
+    "y": 855.0,
+    "r": 127.6,
+    "text": "Die Bälle fehlen.",
+    "op": "remove"
+   },
+   {
+    "x": 541.5,
+    "y": 529.0,
+    "r": 58.3,
+    "text": "Ein Pokal fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 590.0,
+    "y": 169.0,
+    "r": 44.8,
+    "text": "Die Fahne ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 930.5,
+    "y": 362.5,
+    "r": 86.4,
+    "text": "Ein Vogel statt der Stoppuhr.",
+    "op": "swap"
+   },
+   {
+    "x": 298.0,
+    "y": 312.5,
+    "r": 140.8,
+    "text": "Eine Rutsche statt dem Trampolin.",
+    "op": "swap"
+   },
+   {
+    "x": 884.0,
+    "y": 798.5,
+    "r": 140.8,
+    "text": "Blumen statt dem Seil.",
+    "op": "swap"
+   },
+   {
+    "x": 227.0,
+    "y": 684.5,
+    "r": 71.5,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 458.0,
+    "y": 570.0,
+    "r": 130.9,
+    "text": "Das Podest ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch21",
+  "name": "Am Wasserfall",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch21_a.jpg",
+  "b": "levels/dsch21_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 331.0,
+    "y": 364.5,
+    "r": 140.8,
+    "text": "Der Tukan fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 806.5,
+    "y": 434.0,
+    "r": 97.9,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 885.0,
+    "y": 538.5,
+    "r": 73.7,
+    "text": "Eine Schildkröte mehr.",
+    "op": "add"
+   },
+   {
+    "x": 1051.5,
+    "y": 337.0,
+    "r": 140.8,
+    "text": "Ein Faultier statt dem Affen.",
+    "op": "swap"
+   },
+   {
+    "x": 275.0,
+    "y": 613.0,
+    "r": 79.2,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1037.5,
+    "y": 647.5,
+    "r": 109.4,
+    "text": "Die Blume ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "dsch22",
+  "name": "Das Baumhausdorf",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/dsch22_a.jpg",
+  "b": "levels/dsch22_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 907.0,
+    "y": 234.5,
+    "r": 89.6,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 494.5,
+    "y": 434.0,
+    "r": 108.9,
+    "text": "Der Korb fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 556.5,
+    "y": 252.5,
+    "r": 91.9,
+    "text": "Eine Schlange mehr.",
+    "op": "add"
+   },
+   {
+    "x": 214.5,
+    "y": 560.5,
+    "r": 44.8,
+    "text": "Ein Papagei mehr.",
+    "op": "add"
+   },
+   {
+    "x": 757.5,
+    "y": 316.5,
+    "r": 85.2,
+    "text": "Ein Tiger statt dem Leoparden.",
+    "op": "swap"
+   },
+   {
+    "x": 833.5,
+    "y": 459.0,
+    "r": 97.4,
+    "text": "Fahnen statt Wäsche.",
+    "op": "swap"
+   },
+   {
+    "x": 229.5,
+    "y": 723.5,
+    "r": 53.4,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 757.5,
+    "y": 420.0,
+    "r": 73.2,
+    "text": "Ein Dach ist rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp21",
+  "name": "Auf der Alp",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp21_a.jpg",
+  "b": "levels/alp21_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 973.0,
+    "y": 607.5,
+    "r": 74.2,
+    "text": "Der Schemel fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1174.5,
+    "y": 550.0,
+    "r": 99.0,
+    "text": "Der Wanderstock fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 302.0,
+    "y": 468.0,
+    "r": 64.9,
+    "text": "Eine Ziege mehr.",
+    "op": "add"
+   },
+   {
+    "x": 162.5,
+    "y": 456.5,
+    "r": 79.8,
+    "text": "Ein Hase statt dem Murmeltier.",
+    "op": "swap"
+   },
+   {
+    "x": 271.5,
+    "y": 689.0,
+    "r": 65.5,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1208.5,
+    "y": 396.0,
+    "r": 65.4,
+    "text": "Die Läden sind rot.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "alp22",
+  "name": "Die Bergbahn",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/alp22_a.jpg",
+  "b": "levels/alp22_b.jpg",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "x": 728.5,
+    "y": 668.5,
+    "r": 121.6,
+    "text": "Der Schneemann fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1119.0,
+    "y": 378.0,
+    "r": 108.9,
+    "text": "Die Fahne fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 165.5,
+    "y": 606.0,
+    "r": 74.2,
+    "text": "Ein Schlitten fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 804.0,
+    "y": 122.9,
+    "r": 44.8,
+    "text": "Ein Vogel auf der Gondel.",
+    "op": "add"
+   },
+   {
+    "x": 161.0,
+    "y": 304.0,
+    "r": 44.8,
+    "text": "Ein Reh mehr.",
+    "op": "add"
+   },
+   {
+    "x": 471.0,
+    "y": 465.5,
+    "r": 49.0,
+    "text": "Ein Fuchs statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "x": 386.5,
+    "y": 617.5,
+    "r": 44.8,
+    "text": "Ein Snowboard statt Ski.",
+    "op": "swap"
+   },
+   {
+    "x": 241.5,
+    "y": 688.5,
+    "r": 64.4,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 518.0,
+    "y": 314.0,
+    "r": 77.0,
+    "text": "Eine Gondel ist gelb.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "meer25",
+  "name": "Im Ruderboot",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/meer25_a.jpg",
+  "b": "levels/meer25_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 502.5,
+    "y": 584.5,
+    "r": 140.8,
+    "text": "Der Rettungsring fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 827.0,
+    "y": 394.5,
+    "r": 104.5,
+    "text": "Die Möwe fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 1158.5,
+    "y": 659.0,
+    "r": 92.4,
+    "text": "Ein Fisch springt.",
+    "op": "add"
+   },
+   {
+    "x": 677.5,
+    "y": 450.0,
+    "r": 69.9,
+    "text": "Eine Kiste statt dem Eimer.",
+    "op": "swap"
+   },
+   {
+    "x": 250.5,
+    "y": 640.0,
+    "r": 54.4,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 1209.0,
+    "y": 491.5,
+    "r": 44.8,
+    "text": "Der Seestern ist blau.",
+    "op": "color"
+   }
+  ]
+ },
+ {
+  "id": "all25",
+  "name": "Auf dem Mond",
+  "w": 1280,
+  "h": 960,
+  "a": "levels/all25_a.jpg",
+  "b": "levels/all25_b.jpg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "x": 821.0,
+    "y": 480.5,
+    "r": 137.0,
+    "text": "Die Flagge fehlt.",
+    "op": "remove"
+   },
+   {
+    "x": 783.0,
+    "y": 749.0,
+    "r": 140.8,
+    "text": "Ein Alien statt dem Stein.",
+    "op": "swap"
+   },
+   {
+    "x": 1009.5,
+    "y": 638.0,
+    "r": 140.8,
+    "text": "Ein Fahrrad statt dem Mondauto.",
+    "op": "swap"
+   },
+   {
+    "x": 293.0,
+    "y": 502.5,
+    "r": 69.3,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "x": 607.0,
+    "y": 381.5,
+    "r": 139.2,
+    "text": "Die Rakete ist grün.",
+    "op": "color"
+   }
+  ]
  }
 ]
