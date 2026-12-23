@@ -31,7 +31,10 @@ class Age(
     val unlimitedHints get() = hints == Int.MAX_VALUE
 }
 
-class Chapter(val pair: String, val world: String, val title: String, val intro: String, val outro: String)
+class Chapter(val pair: String, val world: String, val title: String, val intro: String, val outro: String, val part: Int = 1)
+
+/** A part of the story: its title and the band colours and names of the places it visits. */
+class StoryPart(val title: String, val teaser: String)
 
 /** One difference: where it is, how big the circle that counts as a hit, and what changed. */
 class Diff(val x: Double, val y: Double, val r: Double, val op: String, val t: String?, val text: String? = null)
@@ -71,6 +74,25 @@ object Rules {
     /** Every painted picture brings its own level: the easy ones play «Leicht», the hard ones «Knifflig». */
     fun pairAge(p: PairLevel): Age = if (p.easy) AGES[0] else AGES[1]
 
+    val PARTS = listOf(
+        StoryPart("Fips und die Zauberkamera", "Wer verzaubert nur Fips' Fotos?"),
+        StoryPart("Fips im Wolkenland", "Wer bringt das Wolkenland durcheinander?"),
+    )
+
+    /** The place names and colours of the story map. */
+    val PLACES = mapOf(
+        "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
+        "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
+    )
+
+    /** Index of the first and last chapter of [part]. */
+    fun partRange(part: Int): IntRange = STORY.indexOfFirst { it.part == part }..STORY.indexOfLast { it.part == part }
+
+    /** The chapter's number within its part, from 1. */
+    fun chapterNo(i: Int) = i - partRange(STORY[i].part).first + 1
+
+    fun lastOfPart(i: Int) = STORY.getOrNull(i + 1)?.part != STORY[i].part
+
     val STORY = listOf(
         Chapter("k1", "farm", "Die Zauberkamera",
             "Fips hat eine Zauberkamera. Sie macht immer zwei Fotos auf einmal. Doch auf dem zweiten Foto ist etwas anders! Wer war das bloss?",
@@ -99,6 +121,34 @@ object Rules {
         Chapter("k6", "space", "Hinter dem Mond",
             "Da ist Wusel, hinter dem Mond! Findest du die letzten Unterschiede?",
             "Wusel schaut ganz traurig. Wusel wollte gar nicht frech sein. Wusel war nur allein und wollte mitspielen. Jetzt sind Fips und Wusel Freunde. Und du bekommst einen ganz besonderen Sticker!"),
+        // Teil 2: Fips im Wolkenland
+        Chapter("wolk1", "clouds", "Die Einladung",
+            "Wusel hat Fips eingeladen: Komm mich im Wolkenland besuchen! Fips fliegt mit einem Ballon hinauf. Doch im Wolkenland ist alles durcheinander!",
+            "Eine kleine Regenwolke schluchzt: Brummel, der Sturmwicht, war hier! Er hat die Wolkenbilder verzaubert und ist zum Regenbogen gesaust.", 2),
+        Chapter("wolk2", "clouds", "Am Regenbogen",
+            "Der Regenbogen leuchtet in allen Farben. Aber Brummel hat auch hier gezaubert.",
+            "Am Regenbogen liegt eine graue Wolkenfeder. Brummel ist hinunter in den Dschungel geflogen. Fips und Wusel rutschen den Regenbogen hinab!", 2),
+        Chapter("dsch11", "jungle", "Bei den Papageien",
+            "Fips und Wusel landen mitten im Dschungel. Die Papageien kreischen: Hier hat jemand gezaubert!",
+            "Ein Papagei flattert aufgeregt: Eine graue Wolke ist zum Fluss geflogen. Dort regnet es schon!", 2),
+        Chapter("dsch17", "jungle", "Im Regen",
+            "Platsch, platsch! Brummel lässt es im Dschungel regnen. Fips hält ein grosses Blatt als Schirm. Was ist hier anders?",
+            "Der Regen hört auf. Ein kleiner Elefant trompetet: Die Wolke ist den Fluss hinaufgeflogen!", 2),
+        Chapter("dsch15", "jungle", "Die Flusspferde",
+            "Die Flusspferde baden im Fluss. Brummel hat ihnen einen Streich gespielt.",
+            "Das Flusspferd-Baby gähnt: Die graue Wolke wollte zu den hohen Bergen. Dort ist es kalt!", 2),
+        Chapter("alp17", "alps", "Schnee im Sommer",
+            "In den Bergen schneit es mitten im Sommer! Das war bestimmt Brummel. Fips baut schnell einen Schneemann.",
+            "Ein Hase mit rotem Schal zeigt zum Bergsee. Dort sitzt eine graue Wolke ganz allein auf einem Stein.", 2),
+        Chapter("alp19", "alps", "Am Bergsee",
+            "Am Bergsee ist es still. Brummel sitzt auf einem Stein und schaut traurig ins Wasser. Als er Fips sieht, zaubert er schnell noch einmal.",
+            "Brummel brummt: Lasst mich in Ruhe! Dann saust er hinauf, zurück ins Wolkenland. Schnell hinterher!", 2),
+        Chapter("wolk3", "clouds", "Das Wolkenschloss",
+            "Brummel hat sich im Wolkenschloss versteckt. Hier ist alles weich und flauschig, aber auch hier hat er gezaubert.",
+            "Hinter einem Wolkenkissen sitzt Brummel und weint. Er schnieft: Alle feiern heute das Wolkenfest, nur mich hat niemand eingeladen.", 2),
+        Chapter("wolk4", "clouds", "Das Wolkenfest",
+            "Wusel nimmt Brummel an der Hand: Natürlich darfst du mitfeiern! Doch vor lauter Aufregung zaubert Brummel ein letztes Mal. Findest du die Unterschiede?",
+            "Brummel strahlt. Er zaubert keine Streiche mehr, sondern lustige Wolkenfiguren für alle. Fips, Wusel und Brummel feiern zusammen bis zum Abend. Und du bekommst einen ganz besonderen Sticker!", 2),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")
@@ -261,6 +311,19 @@ object Rules {
     }
 
     /** What changed, in a sentence for Fips. */
+    /**
+     * The id of the recording of a difference's text: "d_" and the FNV-1a hash of the text (tools/fund_saetze.py
+     * computes the same), so a changed text simply has no recording until it is recorded again.
+     */
+    fun diffClip(text: String): String {
+        var h = 0x811c9dc5.toInt()
+        for (b in text.toByteArray(Charsets.UTF_8)) {
+            h = h xor (b.toInt() and 0xff)
+            h *= 0x01000193
+        }
+        return "d_" + String.format("%08x", h)
+    }
+
     fun describe(d: Diff): String {
         if (d.text != null) return d.text
         val ty = Figures[d.t ?: return ""]

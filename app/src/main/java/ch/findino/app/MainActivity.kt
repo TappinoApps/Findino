@@ -125,6 +125,7 @@ class MainActivity : Screen() {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
         id.startsWith("all") -> "Weltraum"
+        id.startsWith("wolk") -> "Wolkenland"
         else -> "Bauernhof & Alpen"
     }
 
@@ -231,7 +232,7 @@ class MainActivity : Screen() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(if (narrow) 10 else 18), 0, 0, 0)
         }
-        right.addView(heading("Fips und die Zauberkamera", if (narrow) 22f else 34f).apply { setTextColor(Color.WHITE) })
+        right.addView(heading("Fips' Geschichten", if (narrow) 22f else 34f).apply { setTextColor(Color.WHITE) })
         storyText = text("", if (narrow) 14f else 17f, Look.BODY, Color.WHITE)
         right.addView(storyText, lp(MATCH, WRAP).apply { topMargin = dp(4); bottomMargin = dp(10) })
         val bar = FrameLayout(this).apply {
@@ -252,8 +253,8 @@ class MainActivity : Screen() {
         val done = minOf(Store.story, total)
         storyText.text = when {
             done >= total -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
-            done > 0 -> "Weiter mit Kapitel ${done + 1}: ${Rules.STORY[done].title}"
-            else -> "Eine Geschichte in neun Suchbildern. Wer verzaubert nur Fips' Fotos?"
+            done > 0 -> "Weiter mit Teil ${Rules.STORY[done].part}, Kapitel ${Rules.chapterNo(done)}: ${Rules.STORY[done].title}"
+            else -> "Zwei Geschichten in Suchbildern. ${Rules.PARTS[0].teaser}"
         }
         val bar = storyProgress.parent as View
         bar.contentDescription = "$done von $total Kapiteln"

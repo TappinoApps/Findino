@@ -253,7 +253,7 @@ class GameActivity : Screen() {
         stage.requestLayout()
 
         titleText.text = when {
-            mode == STORY -> "Kapitel ${chapter + 1}: ${Rules.STORY[chapter].title}"
+            mode == STORY -> "Kapitel ${Rules.chapterNo(chapter)}: ${Rules.STORY[chapter].title}"
             p != null -> p.name
             else -> world.name
         }
@@ -319,7 +319,9 @@ class GameActivity : Screen() {
         val pk = Random.nextInt(Rules.PRAISE.size)
         val what = Rules.describe(d)
         var txt = "${Rules.PRAISE[pk]} $what"
-        val head = listOf(phrase("p$pk"), phrase("op_${Rules.opKey(d.op)}", what))
+        // Fips reads out what changed when that sentence is recorded, otherwise says what kind of change it is.
+        val clip = Rules.diffClip(what)
+        val head = listOf(phrase("p$pk"), if (d.text != null && Voice.has(clip)) phrase(clip, what) else phrase("op_${Rules.opKey(d.op)}", what))
         val extra = ArrayList<Line>()
         val learn = Store.learn
         val t = d.t
@@ -402,7 +404,7 @@ class GameActivity : Screen() {
         val a = age
         val ms = SystemClock.elapsedRealtime() - t0
         val stars = if (a.unlimitedHints) 3 else max(1, 3 - (if (hints > 0) 1 else 0) - (if (wrong > 4) 1 else 0))
-        val final = mode == STORY && chapter == Rules.STORY.size - 1
+        val final = mode == STORY && Rules.lastOfPart(chapter)
         val p = pair
         val sticker = when {
             final -> Sticker("wusel", 205.0, 60.0, 96.0, 0)
@@ -432,7 +434,8 @@ class GameActivity : Screen() {
 
         if (mode == STORY) {
             val c = Rules.STORY[chapter]
-            val last = chapter == Rules.STORY.size - 1
+            val last = Rules.lastOfPart(chapter)
+            val more = chapter < Rules.STORY.size - 1
             speakAfterFanfare(listOf(phrase("done"), phrase("story_o$chapter")))
             bubble.text = "Geschafft!"
             box {
@@ -441,8 +444,8 @@ class GameActivity : Screen() {
                 para(c.outro, 19f)
                 art(stickerView(sticker), 110)
                 val toMap = pill("Zur Karte") { finish() }
-                if (last) buttons(toMap)
-                else buttons(toMap, pill("Weiter", go = true) {
+                if (!more) buttons(toMap)
+                else buttons(toMap, pill(if (last) "Teil ${c.part + 1}" else "Weiter", go = true) {
                     startActivity(Intent(this@GameActivity, StoryActivity::class.java)
                         .putExtra(StoryActivity.INTRO, chapter + 1)
                         .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP))

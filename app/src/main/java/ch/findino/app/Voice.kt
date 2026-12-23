@@ -170,6 +170,9 @@ object Voice {
 
     /** Recordings cover all fixed sentences, so Fips sounds the same on every device. */
     val hasRecordings get() = clips.isNotEmpty()
+
+    /** Whether a recording exists for the sentence [id]. */
+    fun has(id: String) = clips.containsKey(id)
 }
 
 /** The little tunes of the game, synthesized like the original's Web Audio tones. */

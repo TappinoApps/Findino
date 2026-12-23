@@ -10,7 +10,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 
-/** "Fips und die Zauberkamera": nine chapters on three worlds, played one after the other. */
+/** Fips' stories: part 1 «Fips und die Zauberkamera» and part 2 «Fips im Wolkenland», chapters played one after the other. */
 class StoryActivity : Screen() {
     private lateinit var chapters: LinearLayout
 
@@ -24,7 +24,7 @@ class StoryActivity : Screen() {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
             addView(IconButton.back(context) { finish() })
-            addView(ComicTitle(context, "Fips und die Zauberkamera", if (narrow) 28f else 44f), lp(0, WRAP, 1f).apply { leftMargin = dp(12) })
+            addView(ComicTitle(context, "Fips' Geschichten", if (narrow) 28f else 44f), lp(0, WRAP, 1f).apply { leftMargin = dp(12) })
         }
         column.addView(bar, lp(MATCH, WRAP))
         chapters = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
@@ -64,26 +64,38 @@ class StoryActivity : Screen() {
     private fun render() {
         chapters.removeAllViews()
         val done = minOf(Store.story, Rules.STORY.size)
-        for (w in Worlds.ALL) {
-            val band = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                background = ShadowWrap(GradientDrawable().apply {
-                    setColor(w.color); cornerRadius = dpf(24f); setStroke(dp(3), Look.line)
-                }, Look.line, dpf(4f))
-                setPadding(dp(18), dp(14), dp(22), dp(22))
+        Rules.PARTS.forEachIndexed { pi, part ->
+            val range = Rules.partRange(pi + 1)
+            if (range.first < 0) return@forEachIndexed
+            chapters.addView(heading("Teil ${pi + 1}: ${part.title}", 26f), lp(MATCH, WRAP).apply { topMargin = dp(if (pi == 0) 6 else 26) })
+            if (range.first > done) {
+                chapters.addView(text("Spiel zuerst Teil $pi zu Ende, dann geht es hier weiter.", 16f), lp(MATCH, WRAP).apply { topMargin = dp(4) })
             }
-            band.addView(heading(w.name, 24f).apply { setTextColor(Color.WHITE) }, lp(MATCH, WRAP).apply { bottomMargin = dp(10) })
-            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-            Rules.STORY.forEachIndexed { i, c ->
-                if (c.world != w.key) return@forEachIndexed
-                row.addView(station(i, c, w, done), lp(0, WRAP, 1f).apply { if (row.childCount > 0) leftMargin = dp(12) })
+            // One coloured band for each place the part visits, in the order of the chapters.
+            var i = range.first
+            while (i <= range.last) {
+                val key = Rules.STORY[i].world
+                val (name, color) = Rules.PLACES[key] ?: (key to Look.SUN)
+                val band = LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL
+                    background = ShadowWrap(GradientDrawable().apply {
+                        setColor(color); cornerRadius = dpf(24f); setStroke(dp(3), Look.line)
+                    }, Look.line, dpf(4f))
+                    setPadding(dp(18), dp(14), dp(22), dp(22))
+                }
+                band.addView(heading(name, 24f).apply { setTextColor(Color.WHITE) }, lp(MATCH, WRAP).apply { bottomMargin = dp(10) })
+                val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                while (i <= range.last && Rules.STORY[i].world == key) {
+                    row.addView(station(i, Rules.STORY[i], color, done), lp(0, WRAP, 1f).apply { if (row.childCount > 0) leftMargin = dp(12) })
+                    i++
+                }
+                band.addView(row, lp(MATCH, WRAP))
+                chapters.addView(band, lp(MATCH, WRAP).apply { topMargin = dp(14) })
             }
-            band.addView(row, lp(MATCH, WRAP))
-            chapters.addView(band, lp(MATCH, WRAP).apply { topMargin = dp(14) })
         }
     }
 
-    private fun station(i: Int, c: Chapter, w: World, done: Int): LinearLayout {
+    private fun station(i: Int, c: Chapter, color: Int, done: Int): LinearLayout {
         val box = ComicBox(resources.displayMetrics.density, withAlpha(Color.WHITE, 0.95f), 20f, shadow = 4f)
         if (i == done) box.outlineColor = Color.WHITE
         return LinearLayout(this).apply {
@@ -93,7 +105,7 @@ class StoryActivity : Screen() {
             minimumHeight = dp(100)
             setPadding(dp(8), dp(10), dp(12), dp(14))
             val num = TextView(context).apply {
-                text = if (i < done) "★" else "${i + 1}"
+                text = if (i < done) "★" else "${Rules.chapterNo(i)}"
                 textSize = 22f
                 typeface = Look.HEAVY
                 gravity = Gravity.CENTER
@@ -101,7 +113,7 @@ class StoryActivity : Screen() {
                 setTextColor(if (i < done) rgb("#2a1a0a") else Color.WHITE)
                 background = GradientDrawable().apply {
                     shape = GradientDrawable.OVAL
-                    setColor(if (i < done) rgb("#ffcc33") else w.color)
+                    setColor(if (i < done) rgb("#ffcc33") else color)
                 }
             }
             addView(num, lp(dp(42), dp(42)))
@@ -115,7 +127,7 @@ class StoryActivity : Screen() {
         val c = Rules.STORY[i]
         box {
             foxAndWusel()
-            title("Kapitel ${i + 1}: ${c.title}")
+            title("Kapitel ${Rules.chapterNo(i)}: ${c.title}")
             para(c.intro, 19f)
             buttons(
                 pill("Zur Karte") { closeBox() },
