@@ -420,6 +420,7 @@ class GameActivity : Screen() {
         }
         if (p != null && mode == PAIR && stars > (Store.stars[p.id] ?: 0)) Store.stars[p.id] = stars
         Store.addSticker(sticker)
+        if (p != null) Store.solved.add(p.id)
         var record = ""
         if (a.timer && (mode == FREE || mode == PAIR)) {
             val key = if (p != null) "pair_${p.id}" else world.key
@@ -467,7 +468,11 @@ class GameActivity : Screen() {
             addView(row, lp(MATCH, WRAP))
             if (record.isNotEmpty()) para(record, bold = true)
             para("Neuer Sticker für dein Album:")
-            art(stickerView(sticker), 150)
+            if (p != null) {
+                val ps = PictureSticker(context)
+                art(ps, 150)
+                loadStickers(listOf(ps to p.a))
+            } else art(stickerView(sticker), 150)
             buttons(
                 pill("Menü") { finish() },
                 pill("Album") { albumBox() },

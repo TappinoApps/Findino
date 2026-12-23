@@ -10,7 +10,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 
-/** Fips' stories: part 1 «Fips und die Zauberkamera» and part 2 «Fips im Wolkenland», chapters played one after the other. */
+/** Fips' stories (Rules.PARTS), chapters played one after the other; a part opens when the one before is finished. */
 class StoryActivity : Screen() {
     private lateinit var chapters: LinearLayout
 

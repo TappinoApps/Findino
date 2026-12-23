@@ -70,7 +70,7 @@ class MainActivity : Screen() {
     }
 
     private fun refresh() {
-        albumButton.text = "Sticker-Album (${Store.stickers.size})"
+        albumButton.text = "Sticker-Album (${Rules.pairs(this).count { Store.isSolved(it.id) }})"
         renderPairs()
         renderStory()
     }
@@ -120,15 +120,6 @@ class MainActivity : Screen() {
         column.addView(pairSection, lp(MATCH, WRAP))
     }
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel). */
-    private fun pairWorld(id: String) = when {
-        id.startsWith("meer") -> "Meer"
-        id.startsWith("dsch") -> "Dschungel"
-        id.startsWith("all") -> "Weltraum"
-        id.startsWith("wolk") -> "Wolkenland"
-        else -> "Bauernhof & Alpen"
-    }
-
     private var shownPairs: List<PairLevel>? = null
     private var shownState = ""
 
@@ -141,7 +132,7 @@ class MainActivity : Screen() {
         shownState = state
         while (pairSection.childCount > 1) pairSection.removeViewAt(1)
         val cardW = dp(if (narrow) 170 else 230)
-        for ((worldName, group) in list.groupBy { pairWorld(it.id) }) {
+        for ((worldName, group) in list.groupBy { Rules.pairWorld(it.id) }) {
             val solved = group.count { (Store.stars[it.id] ?: 0) > 0 }
             pairSection.addView(text("$worldName  ·  $solved von ${group.size} gelöst", if (narrow) 15f else 17f, Look.HEAVY).apply {
                 setPadding(dp(4), dp(10), 0, dp(4))
@@ -254,7 +245,7 @@ class MainActivity : Screen() {
         storyText.text = when {
             done >= total -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
             done > 0 -> "Weiter mit Teil ${Rules.STORY[done].part}, Kapitel ${Rules.chapterNo(done)}: ${Rules.STORY[done].title}"
-            else -> "Zwei Geschichten in Suchbildern. ${Rules.PARTS[0].teaser}"
+            else -> "${Rules.PARTS.size} Geschichten in Suchbildern. ${Rules.PARTS[0].teaser}"
         }
         val bar = storyProgress.parent as View
         bar.contentDescription = "$done von $total Kapiteln"

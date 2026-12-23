@@ -208,15 +208,51 @@ abstract class Screen : Activity() {
 
     // ---------- Shared boxes ----------
 
+    /** The album: a golden sticker for each finished story, and one sticker for each solved painted picture, by world. */
     fun albumBox() {
         box {
-            val n = Store.stickers.size
+            val pairs = Rules.pairs(context)
+            val byId = pairs.associateBy { it.id }
+            val n = pairs.count { Store.isSolved(it.id) }
             title("Sticker-Album")
-            para(if (n > 0) "Du hast $n Sticker gesammelt." else "Noch leer. Löse ein Suchbild, dann klebt Fips hier deinen ersten Sticker ein.")
-            val slots = max(12, ceil((n + 1) / 12.0).toInt() * 12)
-            val grid = Grid(context, 64, 0, dp(8)).apply { columnsFor = { w -> max(1, (w + dp(8)) / (dp(64) + dp(8))) } }
-            for (i in 0 until slots) grid.addView(stickerView(Store.stickers.getOrNull(i)))
-            addView(grid, lp(MATCH, WRAP).apply { topMargin = dp(12) })
+            para(if (n > 0) "Du hast $n von ${pairs.size} Bildern gelöst." else "Noch leer. Löse ein Suchbild, dann klebt Fips hier deinen ersten Sticker ein.")
+            val jobs = ArrayList<Pair<PictureSticker, String>>()
+            fun section(name: String) {
+                addView(heading(name, 20f), lp(MATCH, WRAP).apply { topMargin = dp(14) })
+            }
+            fun grid() = Grid(context, 64, 0, dp(8)).apply { columnsFor = { w -> max(1, (w + dp(8)) / (dp(64) + dp(8))) } }
+
+            section("Geschichten")
+            val stories = grid()
+            Rules.PARTS.forEachIndexed { pi, part ->
+                val range = Rules.partRange(pi + 1)
+                val done = range.first >= 0 && Store.story > range.last
+                val lastPair = byId[Rules.STORY[range.last].pair]
+                val cell = LinearLayout(context).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER_HORIZONTAL }
+                if (lastPair == null) {
+                    cell.addView(if (done) stickerView(Sticker("wusel", 205.0, 60.0, 96.0, 0)) else PictureSticker(context, gold = true), lp(MATCH, dp(64)))
+                } else {
+                    val ps = PictureSticker(context, gold = true)
+                    if (done) jobs.add(ps to lastPair.a)
+                    cell.addView(ps, lp(MATCH, WRAP))
+                }
+                cell.addView(text("Teil ${pi + 1}", 12f, Look.HEAVY).apply { gravity = Gravity.CENTER; contentDescription = part.title }, lp(MATCH, WRAP))
+                stories.addView(cell)
+            }
+            addView(stories, lp(MATCH, WRAP).apply { topMargin = dp(6) })
+
+            for ((world, group) in pairs.groupBy { Rules.pairWorld(it.id) }) {
+                section("$world  ·  ${group.count { Store.isSolved(it.id) }} von ${group.size}")
+                val g = grid()
+                for (p in group.sortedBy { !Store.isSolved(it.id) }) {
+                    val ps = PictureSticker(context)
+                    ps.contentDescription = if (Store.isSolved(p.id)) p.name else "Noch nicht gelöst"
+                    if (Store.isSolved(p.id)) jobs.add(ps to p.a)
+                    g.addView(ps)
+                }
+                addView(g, lp(MATCH, WRAP).apply { topMargin = dp(6) })
+            }
+            context.loadStickers(jobs)
             buttons(pill("Schliessen", go = true) { closeBox() })
         }
     }

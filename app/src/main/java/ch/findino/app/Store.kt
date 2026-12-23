@@ -26,7 +26,11 @@ object Store {
     /** Stars (1 to 3) of every solved painted picture, and the pictures already opened once (for the «Neu» mark). */
     val stars = HashMap<String, Int>()
     val seen = HashSet<String>()
+    /** Painted pictures solved in any mode, for the album. */
+    val solved = HashSet<String>()
     var story = 0
+
+    fun isSolved(id: String) = id in solved || (stars[id] ?: 0) > 0
 
     // Settings of the parents' area
     var voice = true
@@ -53,6 +57,8 @@ object Store {
             j.optJSONObject("stars")?.let { b -> b.keys().forEach { stars[it] = b.getInt(it) } }
             seen.clear()
             j.optJSONArray("seen")?.let { a -> for (i in 0 until a.length()) seen.add(a.getString(i)) }
+            solved.clear()
+            j.optJSONArray("solved")?.let { a -> for (i in 0 until a.length()) solved.add(a.getString(i)) }
             best.clear()
             j.optJSONObject("best")?.let { b -> b.keys().forEach { best[it] = b.getLong(it) } }
             story = j.optInt("story", 0)
@@ -80,6 +86,7 @@ object Store {
             .put("best", JSONObject().apply { best.forEach { (k, v) -> put(k, v) } })
             .put("stars", JSONObject().apply { stars.forEach { (k, v) -> put(k, v) } })
             .put("seen", JSONArray().apply { seen.forEach { put(it) } })
+            .put("solved", JSONArray().apply { solved.forEach { put(it) } })
             .put("story", story)
             .put("set", JSONObject().put("voice", voice).put("hintDelay", hintDelay).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
             .put("day", JSONObject().put("d", dayDate).put("n", dayCount).put("u", dayUnlocked))

@@ -77,6 +77,7 @@ object Rules {
     val PARTS = listOf(
         StoryPart("Fips und die Zauberkamera", "Wer verzaubert nur Fips' Fotos?"),
         StoryPart("Fips im Wolkenland", "Wer bringt das Wolkenland durcheinander?"),
+        StoryPart("Fips und der kleine Stern", "Wer hilft dem kleinen Stern nach Hause?"),
     )
 
     /** The place names and colours of the story map. */
@@ -84,6 +85,16 @@ object Rules {
         "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
     )
+
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel). */
+    fun pairWorld(id: String) = when {
+        id.startsWith("meer") -> "Meer"
+        id.startsWith("dsch") -> "Dschungel"
+        id.startsWith("all") -> "Weltraum"
+        id.startsWith("wolk") -> "Wolkenland"
+        id.startsWith("stern") -> "Sternenhimmel"
+        else -> "Bauernhof & Alpen"
+    }
 
     /** Index of the first and last chapter of [part]. */
     fun partRange(part: Int): IntRange = STORY.indexOfFirst { it.part == part }..STORY.indexOfLast { it.part == part }
@@ -149,6 +160,33 @@ object Rules {
         Chapter("wolk4", "clouds", "Das Wolkenfest",
             "Wusel nimmt Brummel an der Hand: Natürlich darfst du mitfeiern! Doch vor lauter Aufregung zaubert Brummel ein letztes Mal. Findest du die Unterschiede?",
             "Brummel strahlt. Er zaubert keine Streiche mehr, sondern lustige Wolkenfiguren für alle. Fips, Wusel und Brummel feiern zusammen bis zum Abend. Und du bekommst einen ganz besonderen Sticker!", 2),
+        Chapter("stern1", "farm", "Ein Stern fällt",
+            "Mitten in der Nacht saust etwas Helles vom Himmel und plumpst in den Heuhaufen. Es ist Funkel, ein kleiner Stern. Er weint: Ich habe meinen Glanz verloren und finde nicht mehr nach Hause! Findest du die Unterschiede?",
+            "Fips hat eine Idee: Funkels Glanz ist bestimmt ins Meer gefallen. Wusel nimmt Funkel huckepack, und los geht es zum Leuchtturm.", 3),
+        Chapter("meer11", "sea", "Am Leuchtturm",
+            "Am Leuchtturm glitzert etwas im Wasser. Ist das Funkels Glanz? Doch auf dem Bild ist einiges anders. Findest du die Unterschiede?",
+            "Tatsächlich, ein Stück Sternenglanz! Funkel leuchtet schon ein kleines bisschen. Der Leuchtturmwärter zeigt zum Strand: Dort glitzert noch mehr.", 3),
+        Chapter("meer19", "sea", "Strand bei Nacht",
+            "Am Strand ist es dunkel, nur die Wellen rauschen. Fips sucht mit seiner Lupe nach dem nächsten Glitzern.",
+            "Unter einer Muschel liegt das zweite Stück Glanz. Funkel leuchtet schon heller. Da springt ein Delfin aus dem Wasser: Ich weiss, wo das letzte Stück ist!", 3),
+        Chapter("meer13", "sea", "Bei den Delfinen",
+            "Die Delfine spielen mit dem letzten Stück Glanz wie mit einem Ball. Fips muss ganz genau hinschauen.",
+            "Die Delfine geben Funkel sein letztes Stück zurück. Jetzt leuchtet er wieder hell! Doch wie kommt er zurück in den Himmel? Mit einer Rakete!", 3),
+        Chapter("all6", "space", "Raketenstart",
+            "Drei, zwei, eins! Fips, Wusel und Funkel steigen in die Rakete. Bevor es losgeht, schau genau hin.",
+            "Die Rakete saust hinauf, höher als alle Wolken. Brummel winkt von unten und ruft: Gute Reise!", 3),
+        Chapter("all15", "space", "In der Sternwarte",
+            "Unterwegs halten sie an einer Sternwarte. Dort kennt man alle Sterne. Wo wohnt Funkel nur?",
+            "Die Sternenforscherin schaut durch ihr Fernrohr: Da ist eine leere Stelle am Himmel, gleich hinter dem Saturn!", 3),
+        Chapter("all21", "space", "Auf dem Saturnring",
+            "Auf dem Saturnring kann man rutschen wie auf einer Eisbahn. Fips rutscht an lauter bunten Steinen vorbei.",
+            "Am Ende des Rings funkelt eine grosse Wiese aus Sternenstaub. Funkel jubelt: Da ist mein Zuhause!", 3),
+        Chapter("stern2", "space", "Die Sternenwiese",
+            "Auf der Sternenwiese spielen viele kleine Sterne. Funkels Familie sucht ihn schon überall. Findest du die Unterschiede?",
+            "Funkel fliegt seiner Mama in die Arme, und alle Sterne leuchten vor Freude. Zum Dank feiern sie mit Fips und Wusel ein Sternenfest.", 3),
+        Chapter("stern3", "farm", "Ein Fest unter Sternen",
+            "Zurück auf dem Bauernhof feiern alle unter dem Sternenhimmel. Funkel blinkt von oben herab. Schau ein letztes Mal genau hin!",
+            "Jede Nacht blinkt Funkel jetzt zu Fips herunter. Wenn du in den Himmel schaust, siehst du ihn vielleicht auch. Dafür bekommst du einen ganz besonderen Sticker!", 3),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")
