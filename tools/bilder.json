@@ -11616,5 +11616,829 @@
   ],
   "file": "tools/quelle/hof15.png",
   "edit": "tools/quelle/hof15_edit.png"
+ },
+ {
+  "id": "wolk1",
+  "name": "Die Einladung",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1003,
+     587,
+     1197,
+     880
+    ],
+    "patch": true,
+    "text": "Der Briefkasten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     706,
+     456,
+     1000,
+     751
+    ],
+    "patch": true,
+    "text": "Der Regenschirm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1063,
+     331,
+     1146,
+     407
+    ],
+    "patch": true,
+    "text": "Ein Vogel auf dem Wolkenhaus.",
+    "op": "add"
+   },
+   {
+    "box": [
+     118,
+     71,
+     442,
+     457
+    ],
+    "patch": true,
+    "text": "Ein Zeppelin statt dem Ballon.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     337,
+     535,
+     469,
+     618
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1027,
+     479,
+     1091,
+     572
+    ],
+    "patch": true,
+    "text": "Die Tür ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk1.png",
+  "edit": "tools/quelle/wolk1_edit.png"
+ },
+ {
+  "id": "wolk2",
+  "name": "Am Regenbogen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     2,
+     43,
+     302,
+     413
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     262,
+     345,
+     575,
+     610
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     888,
+     808,
+     1052,
+     937
+    ],
+    "patch": true,
+    "text": "Ein Wolkenschaf mehr.",
+    "op": "add"
+   },
+   {
+    "box": [
+     988,
+     648,
+     1247,
+     912
+    ],
+    "patch": true,
+    "text": "Ein Korb mit Äpfeln statt dem Topf.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     212,
+     563,
+     320,
+     641
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     558,
+     388,
+     1057,
+     787
+    ],
+    "patch": true,
+    "text": "Die Rutsche ist rosa.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk2.png",
+  "edit": "tools/quelle/wolk2_edit.png"
+ },
+ {
+  "id": "wolk3",
+  "name": "Das Wolkenschloss",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     415,
+     434,
+     590,
+     666
+    ],
+    "patch": true,
+    "text": "Die Harfe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1091,
+     330,
+     1209,
+     484
+    ],
+    "patch": true,
+    "text": "Eine Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     428,
+     297,
+     510,
+     402
+    ],
+    "patch": true,
+    "text": "Eine Eule auf dem Turm.",
+    "op": "add"
+   },
+   {
+    "box": [
+     852,
+     626,
+     1010,
+     736
+    ],
+    "patch": true,
+    "text": "Ein Blumenkranz statt der Krone.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     283,
+     555,
+     424,
+     642
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     358,
+     28,
+     1052,
+     302
+    ],
+    "patch": true,
+    "text": "Die Fahnen sind blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk3.png",
+  "edit": "tools/quelle/wolk3_edit.png"
+ },
+ {
+  "id": "wolk4",
+  "name": "Das Wolkenfest",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     800,
+     530,
+     965,
+     755
+    ],
+    "patch": true,
+    "text": "Der Kuchen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     968,
+     580,
+     1080,
+     730
+    ],
+    "patch": true,
+    "text": "Die Limonade fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     388,
+     46,
+     475,
+     133
+    ],
+    "patch": true,
+    "text": "Ein Stern am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1088,
+     388,
+     1272,
+     622
+    ],
+    "patch": true,
+    "text": "Laternen statt Ballone.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     211,
+     435,
+     385,
+     546
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     0,
+     0,
+     402,
+     227
+    ],
+    "patch": true,
+    "text": "Die Wimpel sind gelb.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk4.png",
+  "edit": "tools/quelle/wolk4_edit.png"
+ },
+ {
+  "id": "hof16",
+  "name": "Die kleinen Schweinchen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1040,
+     550,
+     1240,
+     710
+    ],
+    "patch": true,
+    "text": "Die Giesskanne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     800,
+     180,
+     1010,
+     415
+    ],
+    "patch": true,
+    "text": "Der Hahn fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     362,
+     723,
+     503,
+     883
+    ],
+    "patch": true,
+    "text": "Ein Frosch im Schlamm.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1030,
+     250,
+     1230,
+     600
+    ],
+    "patch": true,
+    "text": "Eine Tulpe statt der Sonnenblume.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     178,
+     372,
+     342,
+     467
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     795,
+     495,
+     1125,
+     645
+    ],
+    "patch": true,
+    "text": "Der Trog ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/hof16.png",
+  "edit": "tools/quelle/hof16_edit.png"
+ },
+ {
+  "id": "hof17",
+  "name": "Auf dem Weizenfeld",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     768,
+     524,
+     1047,
+     817
+    ],
+    "patch": true,
+    "text": "Die Vogelscheuche fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     636,
+     68,
+     844,
+     240
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     662,
+     655,
+     815,
+     822
+    ],
+    "patch": true,
+    "text": "Der Picknickkorb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     105,
+     390,
+     175,
+     470
+    ],
+    "patch": true,
+    "text": "Ein Hase bei den Strohballen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     209,
+     125,
+     271,
+     200
+    ],
+    "patch": true,
+    "text": "Ein Storch auf dem Dach.",
+    "op": "add"
+   },
+   {
+    "box": [
+     367,
+     279,
+     508,
+     391
+    ],
+    "patch": true,
+    "text": "Ein Esel statt dem Pferd.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     598,
+     760,
+     712,
+     850
+    ],
+    "patch": true,
+    "text": "Eine Taube statt der Krähe.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     297,
+     567,
+     408,
+     653
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     700,
+     263,
+     1133,
+     536
+    ],
+    "patch": true,
+    "text": "Der Mähdrescher ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/hof17.png",
+  "edit": "tools/quelle/hof17_edit.png"
+ },
+ {
+  "id": "hof18",
+  "name": "Beim Pferdestall",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     740,
+     137,
+     869,
+     273
+    ],
+    "patch": true,
+    "text": "Das Hufeisen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1081,
+     328,
+     1280,
+     526
+    ],
+    "patch": true,
+    "text": "Die Schwalbe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     850,
+     630,
+     1015,
+     760
+    ],
+    "patch": true,
+    "text": "Eine Katze auf dem Heuballen.",
+    "op": "add"
+   },
+   {
+    "box": [
+     1053,
+     684,
+     1252,
+     805
+    ],
+    "patch": true,
+    "text": "Äpfel statt Karotten.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     244,
+     420,
+     430,
+     527
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     540,
+     280,
+     900,
+     655
+    ],
+    "patch": true,
+    "text": "Die Stalltür ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/hof18.png",
+  "edit": "tools/quelle/hof18_edit.png"
+ },
+ {
+  "id": "hof19",
+  "name": "Der Bauernhof-Teich",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     720,
+     470,
+     870,
+     670
+    ],
+    "patch": true,
+    "text": "Der Reiher fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     37,
+     470,
+     315,
+     672
+    ],
+    "patch": true,
+    "text": "Das Ruderboot fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     970,
+     507,
+     1263,
+     697
+    ],
+    "patch": true,
+    "text": "Der Biber fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     730,
+     854,
+     825,
+     923
+    ],
+    "patch": true,
+    "text": "Eine Schildkröte auf dem Seerosenblatt.",
+    "op": "add"
+   },
+   {
+    "box": [
+     612,
+     36,
+     880,
+     187
+    ],
+    "patch": true,
+    "text": "Ein Regenbogen am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     353,
+     321,
+     525,
+     565
+    ],
+    "patch": true,
+    "text": "Ein Kescher statt der Angel.",
+    "op": "swap",
+    "open": false
+   },
+   {
+    "box": [
+     932,
+     296,
+     1110,
+     433
+    ],
+    "patch": true,
+    "text": "Ein Pferd statt einer Kuh.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     190,
+     635,
+     298,
+     708
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     538,
+     238,
+     882,
+     392
+    ],
+    "patch": true,
+    "text": "Die Brücke ist rot.",
+    "op": "color",
+    "thr": 0.06
+   }
+  ],
+  "file": "tools/quelle/hof19.png",
+  "edit": "tools/quelle/hof19_edit.png"
+ },
+ {
+  "id": "hof20",
+  "name": "Winter auf dem Hof",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     820,
+     560,
+     1045,
+     905
+    ],
+    "patch": true,
+    "text": "Das Vogelhaus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     222,
+     262,
+     300,
+     350
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1004,
+     475,
+     1258,
+     678
+    ],
+    "patch": true,
+    "text": "Der Schlitten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     440,
+     355,
+     520,
+     420
+    ],
+    "patch": true,
+    "text": "Ein Igel mit Schal.",
+    "op": "add"
+   },
+   {
+    "box": [
+     56,
+     549,
+     138,
+     654
+    ],
+    "patch": true,
+    "text": "Eine Eule im Tannenbaum.",
+    "op": "add"
+   },
+   {
+    "box": [
+     787,
+     407,
+     862,
+     506
+    ],
+    "patch": true,
+    "text": "Eine Mütze statt dem Schal.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     285,
+     325,
+     600,
+     590
+    ],
+    "patch": true,
+    "text": "Ein Pferdeschlitten statt dem Traktor.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     284,
+     620,
+     404,
+     692
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     0,
+     75,
+     470,
+     420
+    ],
+    "patch": true,
+    "text": "Die Scheune ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/hof20.png",
+  "edit": "tools/quelle/hof20_edit.png"
  }
 ]
