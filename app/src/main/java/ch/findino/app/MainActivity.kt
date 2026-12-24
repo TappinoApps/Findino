@@ -58,7 +58,7 @@ class MainActivity : Screen() {
     override fun onResume() {
         super.onResume()
         refresh()
-        if (!Updater.checkedThisRun) {
+        if (!Updater.checkedThisRun && Updater.enabled(this)) {
             Updater.checkedThisRun = true
             Updater.check(this, { r -> if (r != null && !isFinishing && !boxOpen) updateBox(r) })
         }

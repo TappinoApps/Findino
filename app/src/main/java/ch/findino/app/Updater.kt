@@ -5,6 +5,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Environment
 import android.os.Handler
@@ -24,6 +25,11 @@ object Updater {
 
     /** Checked once per app start, so the box does not come back on every return to the menu. */
     var checkedThisRun = false
+
+    /** Only test versions update themselves; the Play Store version does not ask for the right to install apps (see src/release). */
+    fun enabled(context: Context): Boolean =
+        context.packageManager.getPackageInfo(context.packageName, PackageManager.GET_PERMISSIONS)
+            .requestedPermissions?.contains(android.Manifest.permission.REQUEST_INSTALL_PACKAGES) == true
 
     fun current(context: Context): Long =
         context.packageManager.getPackageInfo(context.packageName, 0).longVersionCode

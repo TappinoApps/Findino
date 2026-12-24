@@ -428,17 +428,19 @@ abstract class Screen : Activity() {
             val n = Store.playedToday
             addView(text("Heute gespielt: $n ${if (n == 1) "Suchbild" else "Suchbilder"}", 17f, Look.BOLD), lp(MATCH, WRAP).apply { topMargin = dp(10) })
 
-            section("Version")
-            val ver = note("Installiert: test-${Updater.current(context)}")
-            val upRow = Flow(context, dp(10), center = false)
-            upRow.addView(pill("Nach Update suchen") {
-                ver.text = "Installiert: test-${Updater.current(context)}. Suche läuft …"
-                Updater.check(context, { r ->
-                    if (r == null) ver.text = "Installiert: test-${Updater.current(context)}. Das ist die neueste Version."
-                    else updateBox(r)
-                }, { ver.text = "Keine Verbindung zu GitHub. Bitte später nochmals versuchen." })
-            })
-            addView(upRow, lp(MATCH, WRAP).apply { topMargin = dp(10) })
+            if (Updater.enabled(context)) {
+                section("Version")
+                val ver = note("Installiert: test-${Updater.current(context)}")
+                val upRow = Flow(context, dp(10), center = false)
+                upRow.addView(pill("Nach Update suchen") {
+                    ver.text = "Installiert: test-${Updater.current(context)}. Suche läuft …"
+                    Updater.check(context, { r ->
+                        if (r == null) ver.text = "Installiert: test-${Updater.current(context)}. Das ist die neueste Version."
+                        else updateBox(r)
+                    }, { ver.text = "Keine Verbindung zu GitHub. Bitte später nochmals versuchen." })
+                })
+                addView(upRow, lp(MATCH, WRAP).apply { topMargin = dp(10) })
+            }
 
             section("Daten")
             val data = Flow(context, dp(10), center = false)
