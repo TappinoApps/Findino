@@ -59,6 +59,27 @@ def in_hue(h, lo, hi):
     return (h >= lo) & (h <= hi) if lo <= hi else (h >= lo) | (h <= hi)
 
 
+def treffer(ys, xs, W, H, d, op):
+    """Trefferfläche aus den geänderten Pixeln: Kreis (robust gegen Ausreisser). Ist die Stelle dafür zu gross,
+    kommen "spots" dazu, ein Raster der wirklich geänderten Stellen, und x/y liegt sicher auf der Änderung."""
+    qx0, qx1 = np.percentile(xs, [3, 97]); qy0, qy1 = np.percentile(ys, [3, 97])
+    cx, cy = (qx0 + qx1) / 2, (qy0 + qy1) / 2
+    r = max(qx1 - qx0, qy1 - qy0) / 2 * 1.1
+    out = {'x': round(cx, 1), 'y': round(cy, 1), 'r': round(min(max(r, W * 0.035), W * 0.11), 1), 'text': d['text'], 'op': op}
+    if r > W * 0.11:
+        c = 40
+        cells = np.zeros((H // c + 1, W // c + 1), int)
+        np.add.at(cells, (ys // c, xs // c), 1)
+        spots = [[int(i * c + c // 2), int(j * c + c // 2)] for j, i in zip(*np.nonzero(cells > c * c * 0.25))]
+        if spots:
+            out['spots'] = spots
+            m = np.zeros((H, W), bool); m[ys, xs] = True
+            if not m[int(cy), int(cx)]:
+                bx, by = min(spots, key=lambda q: (cells[q[1] // c, q[0] // c] < c * c * 0.9, (q[0] - cx) ** 2 + (q[1] - cy) ** 2))
+                out['x'], out['y'] = float(bx), float(by)
+    return out
+
+
 levels = []
 for lv in cfg:
     img = Image.open(lv['file']).convert('RGB')
@@ -87,9 +108,7 @@ for lv in cfg:
             soft = cv2.GaussianBlur(cv2.dilate(diff, np.ones((13, 13), np.uint8)).astype(np.float64), (0, 0), 3)[..., None]
             b[y0:y1, x0:x1] = edit[y0:y1, x0:x1] * soft + b[y0:y1, x0:x1] * (1 - soft)
             ys, xs = np.nonzero(diff); n = len(xs)
-            qx0, qx1 = np.percentile(xs, [3, 97]) + x0; qy0, qy1 = np.percentile(ys, [3, 97]) + y0
-            cx, cy = (qx0 + qx1) / 2, (qy0 + qy1) / 2; r = max(qx1 - qx0, qy1 - qy0) / 2 * 1.1
-            diffs.append({'x': round(cx, 1), 'y': round(cy, 1), 'r': round(min(max(r, W * 0.035), W * 0.11), 1), 'text': d['text'], 'op': d.get('op', 'swap')})
+            diffs.append(treffer(ys + y0, xs + x0, W, H, d, d.get('op', 'swap')))
             print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel aus Bearbeitung)'); continue
         reg = b[y0:y1, x0:x1]
         h, s, v = rgb_to_hsv(reg)
@@ -148,9 +167,7 @@ for lv in cfg:
               reg = b[y0:y1, x0:x1]
             m = mm
             ys, xs = np.nonzero(m); n = len(xs)
-            qx0, qx1 = np.percentile(xs, [3, 97]) + x0; qy0, qy1 = np.percentile(ys, [3, 97]) + y0
-            cx, cy = (qx0 + qx1) / 2, (qy0 + qy1) / 2; r = max(qx1 - qx0, qy1 - qy0) / 2 * 1.1
-            diffs.append({'x': round(cx, 1), 'y': round(cy, 1), 'r': round(min(max(r, W * 0.035), W * 0.11), 1), 'text': d['text'], 'op': 'remove'})
+            diffs.append(treffer(ys + y0, xs + x0, W, H, d, 'remove'))
             print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel entfernt)'); continue
         nh = np.full_like(h, ch['hue']) if 'hue' in ch else h + ch.get('shift', 0)
         ns = np.clip(s * ch.get('satMul', 1) if 'sat' not in ch else np.full_like(s, ch['sat']), 0, 1)
@@ -162,13 +179,8 @@ for lv in cfg:
         n = len(xs)
         if False:
             print(f'⚠ {lv["id"]}: Unterschied «{d["text"]}» betrifft nur {n} Pixel'); continue
-        # Trefferfläche: Kreis um die geänderten Pixel (robust gegen Ausreisser)
-        qx0, qx1 = np.percentile(xs, [3, 97]) + x0
-        qy0, qy1 = np.percentile(ys, [3, 97]) + y0
-        cx, cy = (qx0 + qx1) / 2, (qy0 + qy1) / 2
-        r = max(qx1 - qx0, qy1 - qy0) / 2 * 1.1
-        diffs.append({'x': round(cx, 1), 'y': round(cy, 1), 'r': round(min(max(r, W * 0.035), W * 0.11), 1), 'text': d['text'], 'op': d.get('op', 'color')})
-        print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel, Mitte {cx:.0f}/{cy:.0f}, Radius {r:.0f})')
+        diffs.append(treffer(ys + y0, xs + x0, W, H, d, d.get('op', 'color')))
+        print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel)')
     Image.fromarray((a * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_a.jpg', quality=86, optimize=True)
     Image.fromarray((np.clip(b, 0, 1) * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_b.jpg', quality=86, optimize=True)
     levels.append({'id': lv['id'], 'name': lv['name'], 'w': W, 'h': H, 'a': f'levels/{lv["id"]}_a.jpg', 'b': f'levels/{lv["id"]}_b.jpg', 'ages': lv.get('ages', []), 'diffs': diffs})

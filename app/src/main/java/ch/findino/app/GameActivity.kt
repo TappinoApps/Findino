@@ -15,7 +15,6 @@ import android.view.Gravity
 import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
-import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.random.Random
@@ -299,8 +298,8 @@ class GameActivity : Screen() {
         var bd = Double.MAX_VALUE
         level.diffs.forEachIndexed { i, d ->
             if (i in found) return@forEachIndexed
-            val q = hypot(d.x - x, d.y - y)
-            if (q < d.r && q < bd) {
+            val q = d.fit(x.toDouble(), y.toDouble()) ?: return@forEachIndexed
+            if (q < bd) {
                 bd = q; best = i
             }
         }

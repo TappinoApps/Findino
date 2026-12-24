@@ -37,7 +37,23 @@ class Chapter(val pair: String, val world: String, val title: String, val intro:
 class StoryPart(val title: String, val teaser: String)
 
 /** One difference: where it is, how big the circle that counts as a hit, and what changed. */
-class Diff(val x: Double, val y: Double, val r: Double, val op: String, val t: String?, val text: String? = null)
+class Diff(
+    val x: Double, val y: Double, val r: Double, val op: String, val t: String?, val text: String? = null,
+    /** For changes too big or too scattered for one circle: points spread over the changed places. */
+    val spots: List<Pair<Double, Double>> = emptyList(),
+) {
+    /** How well a tap at [px], [py] fits, from 0 (spot on) upwards; null is a miss. The edge of a change is a little forgiving. A small difference in front of a big one wins. */
+    fun fit(px: Double, py: Double): Double? {
+        if (spots.isEmpty()) return (hypot(x - px, y - py) / r).takeIf { it < 1.25 }
+        val near = spots.minOf { hypot(it.first - px, it.second - py) }
+        return (0.6 + 0.4 * near / SPOT).takeIf { near < SPOT }
+    }
+
+    private companion object {
+        /** Reach of one spot, in scene units (the pictures are 400 wide). */
+        const val SPOT = 14.0
+    }
+}
 
 /** A painted pair of pictures from assets/levels. */
 class PairLevel(val id: String, val name: String, val w: Int, val h: Int, val a: String, val b: String, val ages: List<String>, val diffs: List<Diff>) {
@@ -78,21 +94,24 @@ object Rules {
         StoryPart("Fips und die Zauberkamera", "Wer verzaubert nur Fips' Fotos?"),
         StoryPart("Fips im Wolkenland", "Wer bringt das Wolkenland durcheinander?"),
         StoryPart("Fips und der kleine Stern", "Wer hilft dem kleinen Stern nach Hause?"),
+        StoryPart("Fips und die goldene Glocke", "Wer hat die Winterglocke mitgenommen?"),
     )
 
     /** The place names and colours of the story map. */
     val PLACES = mapOf(
         "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
+        "winter" to ("Winterwelt" to rgb("#3f86b8")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
         id.startsWith("all") -> "Weltraum"
         id.startsWith("wolk") -> "Wolkenland"
         id.startsWith("stern") -> "Sternenhimmel"
+        id.startsWith("winter") -> "Winterwelt"
         else -> "Bauernhof & Alpen"
     }
 
@@ -187,6 +206,34 @@ object Rules {
         Chapter("stern3", "farm", "Ein Fest unter Sternen",
             "Zurück auf dem Bauernhof feiern alle unter dem Sternenhimmel. Funkel blinkt von oben herab. Schau ein letztes Mal genau hin!",
             "Jede Nacht blinkt Funkel jetzt zu Fips herunter. Wenn du in den Himmel schaust, siehst du ihn vielleicht auch. Dafür bekommst du einen ganz besonderen Sticker!", 3),
+        // Teil 4: Fips und die goldene Glocke
+        Chapter("winter1", "winter", "Der erste Schnee",
+            "Über Nacht hat es geschneit! Heute Abend ist das grosse Winterfest. Doch die goldene Winterglocke ist verschwunden. Und wo Zauberschnee liegt, sieht plötzlich etwas anders aus. Findest du die Unterschiede?",
+            "Im Schnee entdeckt Fips winzige Fussspuren. Sie führen zur Schneeburg. Komm, Wusel, wir gehen auf Spurensuche!", 4),
+        Chapter("winter2", "winter", "Die Schneeballschlacht",
+            "Bei der Schneeburg fliegen die Schneebälle. Auch hier liegt Zauberschnee. Schau genau hin!",
+            "Der Hase in der Burg ruft: Ich habe etwas bimmeln gehört! Es kam vom zugefrorenen See.", 4),
+        Chapter("winter3", "winter", "Auf dem Eis",
+            "Auf dem See laufen alle Schlittschuh. Fips rutscht aus und landet auf dem Popo. Was hat der Zauberschnee hier verändert?",
+            "Unter der Bank liegt ein goldener Faden. Der ist von der Glocke! Die kleinen Spuren führen weiter, den Berg hinauf.", 4),
+        Chapter("winter9", "winter", "Auf der Skipiste",
+            "Hui, auf der Skipiste geht es schnell bergab! Fips hält seine Mütze fest. Findest du die Unterschiede?",
+            "Der Bär sagt: Hier ist ein kleiner Schlitten vorbeigefahren, und darauf hat etwas geglänzt. Er fuhr zum Iglu!", 4),
+        Chapter("winter8", "winter", "Beim Iglu",
+            "Am Himmel tanzen bunte Lichter. Der Pinguin winkt vor seinem Iglu. Was ist hier anders?",
+            "Der Pinguin flüstert: Heute Nacht habe ich ein feines Piepsen gehört. Es kam aus dem dunklen Wald.", 4),
+        Chapter("winter7", "winter", "Im Winterwald",
+            "Im Winterwald ist es ganz still. Nur der Schnee knirscht unter Fips' Füssen. Schau dich gut um!",
+            "Bimmel, bimmel! Unter einer Wurzel liegt die goldene Glocke. Und darin schläft eine kleine Mäusefamilie! Der Wind hat ihr Haus umgeweht, und in der Glocke war es schön warm.", 4),
+        Chapter("winter11", "winter", "Die Wichtelwerkstatt",
+            "Die Mäuse brauchen ein neues Haus! Die Wichtel helfen sofort. Sie sägen, hämmern und malen. Findest du die Unterschiede in der Werkstatt?",
+            "Fertig! Das neue Mäusehaus hat ein rotes Dach, einen kleinen Ofen und fünf weiche Bettchen. Die Mäuse hüpfen vor Freude.", 4),
+        Chapter("winter4", "winter", "Auf dem Weihnachtsmarkt",
+            "Auf dem Weihnachtsmarkt duftet es nach Lebkuchen. Hier soll das Mäusehaus stehen. Aber zuerst: Was hat der Zauberschnee verändert?",
+            "Die Mäuse ziehen ein und geben Fips die Glocke zurück. Entschuldigung, piepsen sie, wir hätten fragen sollen. Jetzt aber schnell zum Winterfest!", 4),
+        Chapter("winter12", "winter", "Das Winterfest",
+            "Am Lagerfeuer warten schon alle. Fips hängt die goldene Glocke auf. Findest du die letzten Unterschiede?",
+            "Bim, bam, bum! Die Glocke klingt durch die Nacht, und der Zauberschnee glitzert noch einmal auf. Alle singen, und die Mäuse singen am lautesten. Und du bekommst einen ganz besonderen Sticker!", 4),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")
@@ -258,7 +305,8 @@ object Rules {
                     if (ages == null) emptyList() else List(ages.length()) { ages.getString(it) },
                     List(ds.length()) {
                         val d = ds.getJSONObject(it)
-                        Diff(d.getDouble("x") * k, d.getDouble("y") * k, d.getDouble("r") * k, d.optString("op"), null, d.optString("text").ifEmpty { null })
+                        Diff(d.getDouble("x") * k, d.getDouble("y") * k, d.getDouble("r") * k, d.optString("op"), null, d.optString("text").ifEmpty { null },
+                            d.optJSONArray("spots")?.let { s -> List(s.length()) { n -> s.getJSONArray(n).let { q -> q.getDouble(0) * k to q.getDouble(1) * k } } } ?: emptyList())
                     },
                 )
             }

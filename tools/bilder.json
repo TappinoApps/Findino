@@ -13824,6 +13824,17 @@
    },
    {
     "box": [
+     1128,
+     343,
+     1192,
+     442
+    ],
+    "patch": true,
+    "text": "Ein Luftballon mehr.",
+    "op": "add"
+   },
+   {
+    "box": [
      1085,
      187,
      1245,
@@ -13847,10 +13858,10 @@
    },
    {
     "box": [
-     418,
-     408,
-     552,
-     512
+     413,
+     383,
+     652,
+     592
     ],
     "patch": true,
     "text": "Sterne statt Bälle.",
@@ -13960,6 +13971,29 @@
   "diffs": [
    {
     "box": [
+     918,
+     128,
+     1047,
+     207
+    ],
+    "patch": true,
+    "text": "Eine Fledermaus am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     930,
+     150,
+     1110,
+     370
+    ],
+    "patch": true,
+    "text": "Die Windmühle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
      891,
      129,
      1236,
@@ -13968,6 +14002,18 @@
     "patch": true,
     "text": "Ein Baumhaus statt dem Zelt.",
     "op": "swap"
+   },
+   {
+    "box": [
+     510,
+     685,
+     650,
+     800
+    ],
+    "patch": true,
+    "text": "Die Taschenlampe fehlt.",
+    "op": "remove",
+    "open": false
    },
    {
     "box": [
@@ -14142,6 +14188,17 @@
    },
    {
     "box": [
+     1040,
+     523,
+     1112,
+     607
+    ],
+    "patch": true,
+    "text": "Ein Muffin mehr.",
+    "op": "add"
+   },
+   {
+    "box": [
      916,
      312,
      1230,
@@ -14228,8 +14285,8 @@
      348
     ],
     "patch": true,
-    "text": "Ein Wolkenwal mehr.",
-    "op": "add"
+    "text": "Ein Wolkenwal statt dem Schiff.",
+    "op": "swap"
    },
    {
     "box": [
@@ -14518,5 +14575,934 @@
   ],
   "file": "tools/quelle/wolk15.png",
   "edit": "tools/quelle/wolk15_edit.png"
+ },
+ {
+  "id": "winter1",
+  "name": "Der erste Schnee",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1000,
+     140,
+     1203,
+     386
+    ],
+    "patch": true,
+    "text": "Das Vogelhäuschen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     710,
+     495,
+     1120,
+     785
+    ],
+    "patch": true,
+    "text": "Der Schlitten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     988,
+     678,
+     1192,
+     912
+    ],
+    "patch": true,
+    "text": "Ein Hase statt der Katze.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     664,
+     468,
+     780,
+     571
+    ],
+    "patch": true,
+    "text": "Der Schal ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     232,
+     559,
+     375,
+     648
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter1.png",
+  "edit": "tools/quelle/winter1_edit.png"
+ },
+ {
+  "id": "winter2",
+  "name": "Schneeballschlacht",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     794,
+     683,
+     1029,
+     893
+    ],
+    "patch": true,
+    "text": "Der Eimer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1032,
+     74,
+     1220,
+     242
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     255,
+     136,
+     368,
+     218
+    ],
+    "patch": true,
+    "text": "Die Fahne ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     924,
+     388,
+     1208,
+     817
+    ],
+    "patch": true,
+    "text": "Ein Pinguin statt dem Bär.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     172,
+     534,
+     331,
+     635
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter2.png",
+  "edit": "tools/quelle/winter2_edit.png"
+ },
+ {
+  "id": "winter3",
+  "name": "Auf dem Eis",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     242,
+     278,
+     336,
+     420
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     770,
+     716,
+     916,
+     884
+    ],
+    "patch": true,
+    "text": "Der Rucksack fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     285,
+     193,
+     573,
+     351
+    ],
+    "patch": true,
+    "text": "Die Hütte fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     766,
+     487,
+     886,
+     626
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     724,
+     632,
+     845,
+     735
+    ],
+    "patch": true,
+    "text": "Eine Robbe statt dem Fisch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     987,
+     269,
+     1280,
+     425
+    ],
+    "patch": true,
+    "text": "Das Dach ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     214,
+     619,
+     306,
+     681
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter3.png",
+  "edit": "tools/quelle/winter3_edit.png"
+ },
+ {
+  "id": "winter4",
+  "name": "Weihnachtsmarkt",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     852,
+     713,
+     1131,
+     957
+    ],
+    "patch": true,
+    "text": "Der Korb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     10,
+     95,
+     150,
+     790
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     614,
+     80,
+     718,
+     186
+    ],
+    "patch": true,
+    "text": "Ein Engel statt dem Stern.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     48,
+     671,
+     269,
+     886
+    ],
+    "patch": true,
+    "text": "Ein Schaf statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     0,
+     253,
+     237,
+     452
+    ],
+    "patch": true,
+    "text": "Das Dach ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     266,
+     38,
+     362,
+     141
+    ],
+    "patch": true,
+    "text": "Ein Mond am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     350,
+     628,
+     440,
+     693
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter4.png",
+  "edit": "tools/quelle/winter4_edit.png"
+ },
+ {
+  "id": "winter5",
+  "name": "Die Weihnachtsbäckerei",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     435,
+     435,
+     689,
+     583
+    ],
+    "patch": true,
+    "text": "Das Nudelholz fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     574,
+     50,
+     808,
+     301
+    ],
+    "patch": true,
+    "text": "Der Kranz fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     925,
+     561,
+     1137,
+     709
+    ],
+    "patch": true,
+    "text": "Ein Hund statt der Katze.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     760,
+     409,
+     911,
+     524
+    ],
+    "patch": true,
+    "text": "Die Schüssel ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     213,
+     585,
+     349,
+     667
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter5.png",
+  "edit": "tools/quelle/winter5_edit.png"
+ },
+ {
+  "id": "winter6",
+  "name": "Beim Christbaum",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     632,
+     592,
+     1017,
+     957
+    ],
+    "patch": true,
+    "text": "Das Schaukelpferd fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     944,
+     404,
+     1122,
+     610
+    ],
+    "patch": true,
+    "text": "Eine Puppe statt dem Teddy.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1032,
+     737,
+     1243,
+     915
+    ],
+    "patch": true,
+    "text": "Das Geschenk ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     139,
+     212,
+     292,
+     450
+    ],
+    "patch": true,
+    "text": "Eine Socke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     179,
+     532,
+     330,
+     624
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter6.png",
+  "edit": "tools/quelle/winter6_edit.png"
+ },
+ {
+  "id": "winter7",
+  "name": "Rentiere im Wald",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     811,
+     497,
+     1090,
+     875
+    ],
+    "patch": true,
+    "text": "Der Wegweiser fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     705,
+     620,
+     875,
+     740
+    ],
+    "patch": true,
+    "text": "Die Pilze fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1032,
+     99,
+     1170,
+     290
+    ],
+    "patch": true,
+    "text": "Ein Rabe statt der Eule.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     689,
+     704,
+     872,
+     880
+    ],
+    "patch": true,
+    "text": "Ein Igel statt dem Eichhörnchen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     241,
+     405,
+     318,
+     492
+    ],
+    "patch": true,
+    "text": "Das Halsband ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     494,
+     439,
+     844,
+     609
+    ],
+    "patch": true,
+    "text": "Der Schlitten ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     278,
+     589,
+     402,
+     665
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter7.png",
+  "edit": "tools/quelle/winter7_edit.png"
+ },
+ {
+  "id": "winter8",
+  "name": "Der Iglu",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     762,
+     718,
+     993,
+     937
+    ],
+    "patch": true,
+    "text": "Der Eimer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     628,
+     148,
+     744,
+     234
+    ],
+    "patch": true,
+    "text": "Die Fahne ist gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     993,
+     348,
+     1277,
+     627
+    ],
+    "patch": true,
+    "text": "Eine Robbe statt dem Eisbär.",
+    "op": "swap",
+    "thr": 0.04
+   },
+   {
+    "box": [
+     231,
+     579,
+     377,
+     662
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter8.png",
+  "edit": "tools/quelle/winter8_edit.png"
+ },
+ {
+  "id": "winter9",
+  "name": "Skipiste",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     641,
+     684,
+     877,
+     960
+    ],
+    "patch": true,
+    "text": "Das Schild fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     887,
+     260,
+     1070,
+     391
+    ],
+    "patch": true,
+    "text": "Die Schneeraupe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     721,
+     114,
+     852,
+     230
+    ],
+    "patch": true,
+    "text": "Die Gondel ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     949,
+     637,
+     1180,
+     825
+    ],
+    "patch": true,
+    "text": "Ein Schlitten statt dem Snowboard.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     483,
+     688,
+     588,
+     776
+    ],
+    "patch": true,
+    "text": "Eine Krone statt dem Hut.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     309,
+     19,
+     447,
+     119
+    ],
+    "patch": true,
+    "text": "Ein Adler am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     161,
+     635,
+     267,
+     703
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter9.png",
+  "edit": "tools/quelle/winter9_edit.png"
+ },
+ {
+  "id": "winter10",
+  "name": "Futter für die Vögel",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     274,
+     159,
+     497,
+     556
+    ],
+    "patch": true,
+    "text": "Die Schaufel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     790,
+     730,
+     1045,
+     912
+    ],
+    "patch": true,
+    "text": "Der Apfel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     52,
+     365,
+     275,
+     587
+    ],
+    "patch": true,
+    "text": "Eine Maus statt dem Eichhörnchen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     904,
+     528,
+     1216,
+     765
+    ],
+    "patch": true,
+    "text": "Die Giesskanne ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     300,
+     548,
+     445,
+     642
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter10.png",
+  "edit": "tools/quelle/winter10_edit.png"
+ },
+ {
+  "id": "winter11",
+  "name": "Die Wichtelwerkstatt",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     907,
+     160,
+     1085,
+     628
+    ],
+    "patch": true,
+    "text": "Die Leiter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     630,
+     705,
+     790,
+     875
+    ],
+    "patch": true,
+    "text": "Der Farbtopf fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     181,
+     347,
+     329,
+     472
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     713,
+     763,
+     902,
+     932
+    ],
+    "patch": true,
+    "text": "Die Lokomotive ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     732,
+     92,
+     865,
+     355
+    ],
+    "patch": true,
+    "text": "Ein Bild statt der Uhr.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     994,
+     520,
+     1276,
+     766
+    ],
+    "patch": true,
+    "text": "Der Sack ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     163,
+     599,
+     291,
+     678
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter11.png",
+  "edit": "tools/quelle/winter11_edit.png"
+ },
+ {
+  "id": "winter12",
+  "name": "Das Winterfest",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1010,
+     540,
+     1180,
+     875
+    ],
+    "patch": true,
+    "text": "Die Gitarre fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     45,
+     288,
+     203,
+     685
+    ],
+    "patch": true,
+    "text": "Der Besen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     862,
+     493,
+     1047,
+     702
+    ],
+    "patch": true,
+    "text": "Eine Maus statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     998,
+     43,
+     1120,
+     155
+    ],
+    "patch": true,
+    "text": "Der Stern ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     225,
+     578,
+     345,
+     656
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/winter12.png",
+  "edit": "tools/quelle/winter12_edit.png"
  }
 ]
