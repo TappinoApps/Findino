@@ -96,6 +96,7 @@ object Rules {
         StoryPart("Fips und der kleine Stern", "Wer hilft dem kleinen Stern nach Hause?"),
         StoryPart("Fips und die goldene Glocke", "Wer hat die Winterglocke mitgenommen?"),
         StoryPart("Fips und die verlorenen Briefe", "Wo sind die Einladungen zum Stadtfest?"),
+        StoryPart("Fips und der kleine Drache", "Wer findet das verlorene Drachenfeuer?"),
     )
 
     /** The place names and colours of the story map. */
@@ -103,9 +104,10 @@ object Rules {
         "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
+        "castle" to ("Märchenland" to rgb("#a03a8f")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -114,6 +116,7 @@ object Rules {
         id.startsWith("stern") -> "Sternenhimmel"
         id.startsWith("winter") -> "Winterwelt"
         id.startsWith("stadt") -> "Stadt"
+        id.startsWith("burg") -> "Märchenland"
         else -> "Bauernhof & Alpen"
     }
 
@@ -264,6 +267,34 @@ object Rules {
         Chapter("stadt12", "city", "Das Stadtfest",
             "Alle sind zum Stadtfest gekommen. Die Bärenband spielt, und das Riesenrad dreht sich. Findest du die letzten Unterschiede?",
             "Paula fliegt eine Runde über den Platz und ruft: Danke, Fips! Danke, Wusel! Dann tanzen alle bis spät in die Nacht. Und du bekommst einen ganz besonderen Sticker!", 5),
+        // Teil 6: Fips und der kleine Drache
+        Chapter("burg1", "castle", "Die Märchenburg",
+            "Fips und Wusel besuchen das Märchenland. Vor der Burg steht eine grosse Truhe. Da macht es plötzlich: Hatschi! Und schon ist etwas anders. Findest du die Unterschiede?",
+            "Hatschi, macht es wieder! Das kommt aus der Höhle am Waldrand. Fips und Wusel schleichen hin.", 6),
+        Chapter("burg2", "castle", "In der Höhle",
+            "In der Höhle sitzt Fauch, ein kleiner grüner Drache. Er hat Schnupfen, und bei jedem Niesen zaubert er aus Versehen. Was hat er hier verändert?",
+            "Fauch schnieft: Ich habe mein Feuer verloren! Ohne Feuer kann ich am Drachenfest die Kerzen nicht anzünden. Fips sagt: Wir helfen dir!", 6),
+        Chapter("burg4", "castle", "Im Zauberwald",
+            "Im Zauberwald wohnt ein Einhorn. Vielleicht weiss es, wer helfen kann. Hatschi! Findest du die Unterschiede?",
+            "Das Einhorn flüstert: Geht zum Zauberer Dachs. Er kennt für alles ein Rezept.", 6),
+        Chapter("burg5", "castle", "Beim Zauberer",
+            "Im Kessel blubbert es grün. Der Zauberer Dachs blättert in seinem Buch. Hatschi! Was ist jetzt anders?",
+            "Der Dachs liest vor: Für Drachenfeuer braucht es eine heisse Suppe, eine goldene Kugel und ein lautes Lachen.", 6),
+        Chapter("burg7", "castle", "In der Burgküche",
+            "In der Burgküche kocht die Gans gerade Suppe. Es duftet herrlich! Findest du die Unterschiede?",
+            "Fauch schlürft einen ganzen Topf heisse Suppe leer. Aus seiner Nase kommt schon ein kleines Rauchwölkchen.", 6),
+        Chapter("burg8", "castle", "Am Froschteich",
+            "Am Teich sitzt der Froschkönig mit seiner Krone. Er hat eine goldene Kugel. Was ist hier anders?",
+            "Der Froschkönig leiht Fauch die goldene Kugel. Sie ist ganz warm und wärmt ihm den Bauch.", 6),
+        Chapter("burg9", "castle", "Beim Riesen",
+            "Jetzt fehlt nur noch ein lautes Lachen. Und wer lacht am lautesten? Der Riese! Findest du die Unterschiede?",
+            "Wusel kitzelt den Riesen am Ohr. Hahaha! Er lacht so laut, dass die Äpfel vom Baum fallen. Da muss auch Fauch lachen.", 6),
+        Chapter("burg11", "castle", "Auf dem hohen Turm",
+            "Fauch fliegt auf den höchsten Turm und holt tief Luft. Schafft er es? Hatschi! Findest du die Unterschiede?",
+            "Fauch macht den Mund auf, und da kommt eine kleine, goldene Flamme! Alle klatschen und jubeln.", 6),
+        Chapter("burg12", "castle", "Das Drachenfest",
+            "Heute ist das grosse Drachenfest. Fauch zündet alle Kerzen auf der Torte an. Findest du die letzten Unterschiede?",
+            "Fauch strahlt: Ohne euch hätte ich es nie geschafft! Alle essen Torte, und niemand muss mehr niesen. Und du bekommst einen ganz besonderen Sticker!", 6),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

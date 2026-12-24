@@ -16458,5 +16458,963 @@
   ],
   "file": "tools/quelle/stadt12.png",
   "edit": "tools/quelle/stadt12_edit.png"
+ },
+ {
+  "id": "burg1",
+  "name": "Vor der Burg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     658,
+     625,
+     995,
+     910
+    ],
+    "patch": true,
+    "text": "Die Truhe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     106,
+     217,
+     329,
+     424
+    ],
+    "patch": true,
+    "text": "Die Schwalbe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     956,
+     633,
+     1222,
+     902
+    ],
+    "patch": true,
+    "text": "Eine Schildkröte statt dem Frosch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     439,
+     67,
+     576,
+     152
+    ],
+    "patch": true,
+    "text": "Die Fahne ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     168,
+     493,
+     323,
+     591
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg1.png",
+  "edit": "tools/quelle/burg1_edit.png"
+ },
+ {
+  "id": "burg2",
+  "name": "Der kleine Drache",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     326,
+     356,
+     597,
+     652
+    ],
+    "patch": true,
+    "text": "Das Fass fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     971,
+     469,
+     1135,
+     621
+    ],
+    "patch": true,
+    "text": "Die Krone fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     280,
+     54,
+     527,
+     300
+    ],
+    "patch": true,
+    "text": "Eine Eule statt der Fledermaus.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1027,
+     688,
+     1235,
+     826
+    ],
+    "patch": true,
+    "text": "Der Pilz ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     216,
+     558,
+     345,
+     643
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg2.png",
+  "edit": "tools/quelle/burg2_edit.png"
+ },
+ {
+  "id": "burg3",
+  "name": "Im Rittersaal",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     660,
+     58,
+     805,
+     195
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     495,
+     0,
+     793,
+     297
+    ],
+    "patch": true,
+    "text": "Der Kronleuchter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1021,
+     300,
+     1178,
+     496
+    ],
+    "patch": true,
+    "text": "Die Vase fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     0,
+     308,
+     230,
+     758
+    ],
+    "patch": true,
+    "text": "Der Ritterhelm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     113,
+     130,
+     240,
+     314
+    ],
+    "patch": true,
+    "text": "Ein Stern statt dem Löwen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     849,
+     775,
+     1129,
+     929
+    ],
+    "patch": true,
+    "text": "Eine Katze statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1067,
+     406,
+     1248,
+     646
+    ],
+    "patch": true,
+    "text": "Der Thron ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     253,
+     600,
+     356,
+     672
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg3.png",
+  "edit": "tools/quelle/burg3_edit.png"
+ },
+ {
+  "id": "burg4",
+  "name": "Im Zauberwald",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     890,
+     630,
+     1200,
+     952
+    ],
+    "patch": true,
+    "text": "Der Korb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     962,
+     67,
+     1151,
+     345
+    ],
+    "patch": true,
+    "text": "Die Eule fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     706,
+     630,
+     910,
+     942
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     171,
+     260,
+     477,
+     443
+    ],
+    "patch": true,
+    "text": "Das Dach ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     226,
+     572,
+     369,
+     663
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg4.png",
+  "edit": "tools/quelle/burg4_edit.png"
+ },
+ {
+  "id": "burg5",
+  "name": "Beim Zauberer",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     890,
+     407,
+     1083,
+     628
+    ],
+    "patch": true,
+    "text": "Die Kristallkugel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     9,
+     261,
+     165,
+     769
+    ],
+    "patch": true,
+    "text": "Der Besen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     767,
+     634,
+     1112,
+     960
+    ],
+    "patch": true,
+    "text": "Der Bücherstapel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     84,
+     72,
+     289,
+     283
+    ],
+    "patch": true,
+    "text": "Ein Papagei statt dem Raben.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1069,
+     89,
+     1240,
+     269
+    ],
+    "patch": true,
+    "text": "Eine Sonne statt dem Mond.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     623,
+     201,
+     889,
+     398
+    ],
+    "patch": true,
+    "text": "Der Zauberhut ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     262,
+     562,
+     394,
+     647
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg5.png",
+  "edit": "tools/quelle/burg5_edit.png"
+ },
+ {
+  "id": "burg6",
+  "name": "Das Ritterturnier",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     975,
+     695,
+     1247,
+     938
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     783,
+     653,
+     968,
+     870
+    ],
+    "patch": true,
+    "text": "Der Pokal fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1091,
+     414,
+     1280,
+     680
+    ],
+    "patch": true,
+    "text": "Die Zielscheibe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1093,
+     81,
+     1164,
+     150
+    ],
+    "patch": true,
+    "text": "Ein Stern statt dem Herz.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     635,
+     59,
+     841,
+     266
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     39,
+     115,
+     422,
+     542
+    ],
+    "patch": true,
+    "text": "Das Zelt ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     228,
+     575,
+     359,
+     654
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg6.png",
+  "edit": "tools/quelle/burg6_edit.png"
+ },
+ {
+  "id": "burg7",
+  "name": "In der Burgküche",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     778,
+     625,
+     1054,
+     930
+    ],
+    "patch": true,
+    "text": "Der Mehlsack fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     530,
+     424,
+     722,
+     586
+    ],
+    "patch": true,
+    "text": "Ein Kohlkopf statt dem Kürbis.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     970,
+     351,
+     1091,
+     483
+    ],
+    "patch": true,
+    "text": "Der Krug ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1010,
+     688,
+     1232,
+     942
+    ],
+    "patch": true,
+    "text": "Ein Igel statt der Maus.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     210,
+     540,
+     355,
+     634
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg7.png",
+  "edit": "tools/quelle/burg7_edit.png"
+ },
+ {
+  "id": "burg8",
+  "name": "Der Froschteich",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     782,
+     754,
+     978,
+     947
+    ],
+    "patch": true,
+    "text": "Die goldene Kugel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     788,
+     30,
+     1035,
+     278
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     682,
+     301,
+     950,
+     500
+    ],
+    "patch": true,
+    "text": "Enten statt Schwäne.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     938,
+     428,
+     1057,
+     602
+    ],
+    "patch": true,
+    "text": "Der Eimer ist rot.",
+    "op": "color",
+    "thr": 0.03
+   },
+   {
+    "box": [
+     192,
+     555,
+     354,
+     651
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg8.png",
+  "edit": "tools/quelle/burg8_edit.png"
+ },
+ {
+  "id": "burg9",
+  "name": "Beim Riesen",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     738,
+     661,
+     930,
+     847
+    ],
+    "patch": true,
+    "text": "Eine Ziege statt dem Schaf.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     747,
+     677,
+     1258,
+     953
+    ],
+    "patch": true,
+    "text": "Der Löffel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1090,
+     167,
+     1275,
+     468
+    ],
+    "patch": true,
+    "text": "Die Windmühle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     690,
+     187,
+     802,
+     302
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     55,
+     307,
+     400,
+     590
+    ],
+    "patch": true,
+    "text": "Der Stiefel ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     222,
+     606,
+     346,
+     687
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg9.png",
+  "edit": "tools/quelle/burg9_edit.png"
+ },
+ {
+  "id": "burg10",
+  "name": "Im Burggarten",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     903,
+     671,
+     1211,
+     921
+    ],
+    "patch": true,
+    "text": "Die Giesskanne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     752,
+     764,
+     962,
+     940
+    ],
+    "patch": true,
+    "text": "Die Schnecke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1028,
+     107,
+     1245,
+     399
+    ],
+    "patch": true,
+    "text": "Ein Hahn statt dem Pfau.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     227,
+     425,
+     419,
+     615
+    ],
+    "patch": true,
+    "text": "Das Kleid ist gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     175,
+     574,
+     325,
+     671
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg10.png",
+  "edit": "tools/quelle/burg10_edit.png"
+ },
+ {
+  "id": "burg11",
+  "name": "Auf dem hohen Turm",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     63,
+     406,
+     359,
+     844
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     897,
+     763,
+     1156,
+     960
+    ],
+    "patch": true,
+    "text": "Das Seil fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     718,
+     671,
+     939,
+     960
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     868,
+     139,
+     989,
+     265
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt der Maus.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     966,
+     289,
+     1157,
+     608
+    ],
+    "patch": true,
+    "text": "Die Glocke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     336,
+     52,
+     486,
+     141
+    ],
+    "patch": true,
+    "text": "Die Fahne ist gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     330,
+     589,
+     452,
+     667
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg11.png",
+  "edit": "tools/quelle/burg11_edit.png"
+ },
+ {
+  "id": "burg12",
+  "name": "Das Drachenfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1015,
+     711,
+     1268,
+     960
+    ],
+    "patch": true,
+    "text": "Das Geschenk fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     708,
+     715,
+     916,
+     943
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Huhn.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1052,
+     43,
+     1209,
+     267
+    ],
+    "patch": true,
+    "text": "Die Häsin fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     78,
+     511,
+     198,
+     619
+    ],
+    "patch": true,
+    "text": "Eine Trommel statt der Laute.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     825,
+     565,
+     1247,
+     755
+    ],
+    "patch": true,
+    "text": "Die Tischdecke ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     269,
+     583,
+     406,
+     661
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/burg12.png",
+  "edit": "tools/quelle/burg12_edit.png"
  }
 ]
