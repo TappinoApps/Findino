@@ -98,6 +98,7 @@ object Rules {
         StoryPart("Fips und die verlorenen Briefe", "Wo sind die Einladungen zum Stadtfest?"),
         StoryPart("Fips und der kleine Drache", "Wer findet das verlorene Drachenfeuer?"),
         StoryPart("Fips und das Dino-Ei", "Wem gehört das Ei im Nest?"),
+        StoryPart("Fips und die zerrissene Schatzkarte", "Wer hat die Karte zerrissen?"),
     )
 
     /** The place names and colours of the story map. */
@@ -106,9 +107,10 @@ object Rules {
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
         "castle" to ("Märchenland" to rgb("#a03a8f")), "dino" to ("Dinoland" to rgb("#5c7a1f")),
+        "pirates" to ("Pirateninsel" to rgb("#0f7c80")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -119,6 +121,7 @@ object Rules {
         id.startsWith("stadt") -> "Stadt"
         id.startsWith("burg") -> "Märchenland"
         id.startsWith("dino") -> "Dinoland"
+        id.startsWith("pirat") -> "Pirateninsel"
         else -> "Bauernhof & Alpen"
     }
 
@@ -325,6 +328,34 @@ object Rules {
         Chapter("dino12", "dino", "Das Geburtstagsfest",
             "Heute hat das Dino-Baby Geburtstag, seinen allerersten! Findest du die letzten Unterschiede?",
             "Das Dino-Baby pustet die Kerze aus, und alle singen dazu. Fips und Wusel dürfen immer wiederkommen. Und du bekommst einen ganz besonderen Sticker!", 7),
+        // Teil 8: Fips und die zerrissene Schatzkarte
+        Chapter("pirat1", "pirates", "Im Piratenhafen",
+            "Im Hafen liegt ein grosses Holzschiff. Käpten Brumm, der Bär, ist ganz verzweifelt: Jemand hat meine Schatzkarte zerrissen! Findest du die Unterschiede?",
+            "Am Steg klebt ein Stück der Karte! Käpten Brumm ruft: Alle Mann an Bord, wir suchen den Rest!", 8),
+        Chapter("pirat2", "pirates", "Leinen los!",
+            "Das Schiff schaukelt auf den Wellen. Wusel pustet ins Segel, und los geht die Fahrt! Was ist hier anders?",
+            "Unter dem Steuerrad liegt das zweite Stück. Jetzt sieht man schon eine kleine Insel.", 8),
+        Chapter("pirat3", "pirates", "In der Kajüte",
+            "In der Kajüte steht ein Tisch voller Karten. Hier riecht es nach Meer und nach Keksen. Findest du die Unterschiede?",
+            "Fips klebt die Stücke zusammen. Eins fehlt noch, aber der Weg zur Insel ist klar.", 8),
+        Chapter("pirat9", "pirates", "Im Sturm",
+            "Oh nein, ein Sturm! Die Wellen sind so hoch wie Häuser. Wusel hält die Wolken fest. Was ist hier anders?",
+            "Ein freundlicher Wal schiebt das Schiff aus dem Sturm. Puh! Da vorne ist die Insel.", 8),
+        Chapter("pirat4", "pirates", "Land in Sicht",
+            "Der Sand ist warm, und die Palmen rauschen. Wo geht es zum Schatz? Findest du die Unterschiede?",
+            "In einer Flasche steckt das letzte Stück der Karte! Der Weg führt mitten durch den Dschungel.", 8),
+        Chapter("pirat5", "pirates", "Im Inseldschungel",
+            "Im Dschungel kichert es aus allen Bäumen. Wer versteckt sich da? Findest du die Unterschiede?",
+            "Ein kleiner Affe springt vom Baum. Er sagt leise: Ich habe die Karte zerrissen. Ich wollte doch nur einen Papierflieger basteln.", 8),
+        Chapter("pirat7", "pirates", "Die Schatzsuche",
+            "Der kleine Affe hilft jetzt mit. Alle graben im Sand, bis es klopft. Findest du die Unterschiede?",
+            "Unter dem Sand ist eine Treppe! Sie führt tief hinunter in eine Höhle.", 8),
+        Chapter("pirat8", "pirates", "Die Schatzhöhle",
+            "In der Höhle glitzert und funkelt es überall. Aber was ist hier anders?",
+            "In der Schatztruhe liegt ein Zettel: Der grösste Schatz sind gute Freunde. Käpten Brumm wischt sich eine Träne ab.", 8),
+        Chapter("pirat12", "pirates", "Das Piratenfest",
+            "Am Abend feiern alle ein Fest am Strand. Der kleine Affe tanzt am wildesten. Findest du die letzten Unterschiede?",
+            "Fips schenkt dem Affen ein ganzes Heft voll Papier. Bald fliegen überall Papierflieger durch die Nacht! Und du bekommst einen ganz besonderen Sticker!", 8),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

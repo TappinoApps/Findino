@@ -18342,5 +18342,945 @@
   ],
   "file": "tools/quelle/dino12.png",
   "edit": "tools/quelle/dino12_edit.png"
+ },
+ {
+  "id": "pirat1",
+  "name": "Im Piratenhafen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     209,
+     579,
+     345,
+     658
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1030,
+     288,
+     1154,
+     497
+    ],
+    "patch": true,
+    "text": "Der Papagei ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     719,
+     778,
+     926,
+     950
+    ],
+    "patch": true,
+    "text": "Der Seestern fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     81,
+     358,
+     273,
+     581
+    ],
+    "patch": true,
+    "text": "Das Fass fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     134,
+     43,
+     397,
+     242
+    ],
+    "patch": true,
+    "text": "Die Möwe fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat1.png",
+  "edit": "tools/quelle/pirat1_edit.png"
+ },
+ {
+  "id": "pirat2",
+  "name": "Auf dem Piratenschiff",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     207,
+     510,
+     352,
+     603
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1000,
+     34,
+     1198,
+     323
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     491,
+     321,
+     767,
+     548
+    ],
+    "patch": true,
+    "text": "Der Mantel ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     733,
+     723,
+     1022,
+     952
+    ],
+    "patch": true,
+    "text": "Eine Schildkröte statt der Krabbe.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     978,
+     410,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Der Eimer fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat2.png",
+  "edit": "tools/quelle/pirat2_edit.png"
+ },
+ {
+  "id": "pirat3",
+  "name": "In der Kapitänskajüte",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     769,
+     493,
+     887,
+     603
+    ],
+    "patch": true,
+    "text": "Der Kompass fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     264,
+     561,
+     400,
+     645
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     970,
+     656,
+     1220,
+     809
+    ],
+    "patch": true,
+    "text": "Der Piratenhut fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     718,
+     782,
+     951,
+     935
+    ],
+    "patch": true,
+    "text": "Ein Hund statt der Katze.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     100,
+     141,
+     359,
+     298
+    ],
+    "patch": true,
+    "text": "Das Flaschenschiff fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     528,
+     0,
+     757,
+     331
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     920,
+     153,
+     1085,
+     525
+    ],
+    "patch": true,
+    "text": "Der Vorhang ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/pirat3.png",
+  "edit": "tools/quelle/pirat3_edit.png"
+ },
+ {
+  "id": "pirat4",
+  "name": "Der Inselstrand",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     217,
+     515,
+     374,
+     603
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     732,
+     735,
+     971,
+     940
+    ],
+    "patch": true,
+    "text": "Die Muschel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     409,
+     449,
+     733,
+     592
+    ],
+    "patch": true,
+    "text": "Das Boot ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     910,
+     642,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Die Flaschenpost fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     820,
+     220,
+     1280,
+     790
+    ],
+    "patch": true,
+    "text": "Der Wegweiser fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat4.png",
+  "edit": "tools/quelle/pirat4_edit.png"
+ },
+ {
+  "id": "pirat6",
+  "name": "Die Piratenküche",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     234,
+     552,
+     371,
+     640
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     696,
+     389,
+     826,
+     550
+    ],
+    "patch": true,
+    "text": "Die Schürze ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     697,
+     715,
+     993,
+     910
+    ],
+    "patch": true,
+    "text": "Der Holzlöffel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     93,
+     340,
+     335,
+     504
+    ],
+    "patch": true,
+    "text": "Ein Kürbis statt dem Fisch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     968,
+     568,
+     1201,
+     925
+    ],
+    "patch": true,
+    "text": "Die Ananas fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat6.png",
+  "edit": "tools/quelle/pirat6_edit.png"
+ },
+ {
+  "id": "pirat7",
+  "name": "Die Schatzsuche",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     245,
+     291,
+     379,
+     379
+    ],
+    "patch": true,
+    "text": "Die Fahne ist gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     223,
+     554,
+     366,
+     651
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     771,
+     71,
+     932,
+     230
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     734,
+     769,
+     947,
+     929
+    ],
+    "patch": true,
+    "text": "Die Eidechse fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     929,
+     695,
+     1206,
+     863
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     989,
+     247,
+     1238,
+     417
+    ],
+    "patch": true,
+    "text": "Das Zelt ist orange.",
+    "op": "color"
+   },
+   {
+    "box": [
+     695,
+     504,
+     1125,
+     744
+    ],
+    "patch": true,
+    "text": "Das rote Kreuz fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat7.png",
+  "edit": "tools/quelle/pirat7_edit.png"
+ },
+ {
+  "id": "pirat8",
+  "name": "Die Schatzhöhle",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     223,
+     558,
+     372,
+     655
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     758,
+     715,
+     1026,
+     925
+    ],
+    "patch": true,
+    "text": "Die Krone fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1024,
+     579,
+     1233,
+     897
+    ],
+    "patch": true,
+    "text": "Die Vase ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     172,
+     145,
+     429,
+     585
+    ],
+    "patch": true,
+    "text": "Der Kerzenleuchter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     613,
+     31,
+     1026,
+     272
+    ],
+    "patch": true,
+    "text": "Die Fledermaus fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat8.png",
+  "edit": "tools/quelle/pirat8_edit.png"
+ },
+ {
+  "id": "pirat9",
+  "name": "Im Sturm",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     266,
+     483,
+     388,
+     558
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1084,
+     572,
+     1280,
+     730
+    ],
+    "patch": true,
+    "text": "Das Fass fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     538,
+     179,
+     764,
+     389
+    ],
+    "patch": true,
+    "text": "Das Segel ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     688,
+     588,
+     1012,
+     862
+    ],
+    "patch": true,
+    "text": "Ein Pinguin statt dem Seehund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     970,
+     655,
+     1275,
+     960
+    ],
+    "patch": true,
+    "text": "Der Rettungsring fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     670,
+     0,
+     1280,
+     464
+    ],
+    "patch": true,
+    "text": "Die Gewitterwolke fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat9.png",
+  "edit": "tools/quelle/pirat9_edit.png"
+ },
+ {
+  "id": "pirat10",
+  "name": "Unter Deck",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     235,
+     535,
+     396,
+     635
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     771,
+     714,
+     950,
+     931
+    ],
+    "patch": true,
+    "text": "Die Maus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     70,
+     253,
+     235,
+     482
+    ],
+    "patch": true,
+    "text": "Die Kerze fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     982,
+     426,
+     1184,
+     616
+    ],
+    "patch": true,
+    "text": "Ein Ball statt dem Teddy.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     961,
+     659,
+     1257,
+     925
+    ],
+    "patch": true,
+    "text": "Die Stiefel fehlen.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat10.png",
+  "edit": "tools/quelle/pirat10_edit.png"
+ },
+ {
+  "id": "pirat11",
+  "name": "Der Piratenmarkt",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     182,
+     32,
+     380,
+     222
+    ],
+    "patch": true,
+    "text": "Die Möwe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     238,
+     564,
+     361,
+     641
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     990,
+     240,
+     1166,
+     466
+    ],
+    "patch": true,
+    "text": "Der gelbe Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1107,
+     290,
+     1280,
+     535
+    ],
+    "patch": true,
+    "text": "Der Anker fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     738,
+     628,
+     986,
+     912
+    ],
+    "patch": true,
+    "text": "Ein Waschbär statt dem Affen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     944,
+     705,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Der Korb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     492,
+     73,
+     1007,
+     273
+    ],
+    "patch": true,
+    "text": "Das Dach ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/pirat11.png",
+  "edit": "tools/quelle/pirat11_edit.png"
+ },
+ {
+  "id": "pirat12",
+  "name": "Das Piratenfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     225,
+     565,
+     350,
+     648
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1074,
+     452,
+     1214,
+     593
+    ],
+    "patch": true,
+    "text": "Eine Torte statt der Melone.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     80,
+     422,
+     306,
+     564
+    ],
+    "patch": true,
+    "text": "Eine Gitarre statt dem Akkordeon.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     733,
+     643,
+     919,
+     932
+    ],
+    "patch": true,
+    "text": "Ein Hase statt dem Huhn.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1012,
+     658,
+     1256,
+     958
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     775,
+     0,
+     1116,
+     445
+    ],
+    "patch": true,
+    "text": "Der Mond fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat12.png",
+  "edit": "tools/quelle/pirat12_edit.png"
+ },
+ {
+  "id": "pirat5",
+  "name": "Im Inseldschungel",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     274,
+     531,
+     397,
+     611
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     742,
+     692,
+     904,
+     853
+    ],
+    "patch": true,
+    "text": "Eine Schnecke statt dem Frosch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     596,
+     58,
+     819,
+     354
+    ],
+    "patch": true,
+    "text": "Der Affe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     945,
+     46,
+     1206,
+     346
+    ],
+    "patch": true,
+    "text": "Der Tukan fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     905,
+     260,
+     1190,
+     695
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     870,
+     605,
+     1275,
+     955
+    ],
+    "patch": true,
+    "text": "Die Obstkiste fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/pirat5.png",
+  "edit": "tools/quelle/pirat5_edit.png"
  }
 ]
