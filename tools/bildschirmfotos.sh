@@ -1,9 +1,9 @@
 #!/bin/bash
 # Startet die App im Emulator, öffnet einige Bilder und macht Bildschirmfotos nach fotos/. Bricht ab, wenn die App abstürzt.
 mkdir -p fotos
-P=ch.findino.app
+P=ch.finpirat.app
 adb root; sleep 3; adb wait-for-device
-adb install -r Findino.apk
+adb install -r Finpirat.apk
 adb shell settings put system accelerometer_rotation 0
 adb shell settings put global window_animation_scale 0
 adb shell settings put secure immersive_mode_confirmations confirmed
@@ -17,13 +17,13 @@ adb shell am start -W -n $P/.MainActivity; foto menu 8
 adb shell input swipe 540 1900 540 500 400; foto menu2 3
 adb shell am start -W -n $P/.StoryActivity; foto geschichte
 for i in 1 2 3 4 5 6 7 8; do adb shell input swipe 540 2000 540 200 200; done; foto geschichte2 3
-spiel hoch_dino1 pair dino1
+spiel hoch_pirat1 pair pirat1
 adb shell settings put system user_rotation 1
-spiel dino3 pair dino3
-spiel dino6 pair dino6
-spiel dino12 pair dino12
-spiel dino9 pair dino9
-spiel kapitel55 story dino1 54
+spiel pirat3 pair pirat3
+spiel pirat6 pair pirat6
+spiel pirat12 pair pirat12
+spiel pirat9 pair pirat9
+spiel kapitel64 story pirat1 63
 
 adb logcat -d -s AndroidRuntime:E > fotos/abstuerze.txt
 ! grep -q "FATAL" fotos/abstuerze.txt
