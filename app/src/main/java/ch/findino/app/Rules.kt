@@ -285,7 +285,7 @@ object Rules {
             "Fauch schlürft einen ganzen Topf heisse Suppe leer. Aus seiner Nase kommt schon ein kleines Rauchwölkchen.", 6),
         Chapter("burg8", "castle", "Am Froschteich",
             "Am Teich sitzt der Froschkönig mit seiner Krone. Er hat eine goldene Kugel. Was ist hier anders?",
-            "Der Froschkönig leiht Fauch die goldene Kugel. Sie ist ganz warm und wärmt ihm den Bauch.", 6),
+            "Der Froschkönig gibt dem Drachen die goldene Kugel. Sie ist ganz warm und wärmt ihm den Bauch.", 6),
         Chapter("burg9", "castle", "Beim Riesen",
             "Jetzt fehlt nur noch ein lautes Lachen. Und wer lacht am lautesten? Der Riese! Findest du die Unterschiede?",
             "Wusel kitzelt den Riesen am Ohr. Hahaha! Er lacht so laut, dass die Äpfel vom Baum fallen. Da muss auch Fauch lachen.", 6),
