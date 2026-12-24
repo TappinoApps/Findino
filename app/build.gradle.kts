@@ -16,6 +16,7 @@ android {
         // CI sets the run number, which is also the release tag "test-<number>"; the updater compares it.
         versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionName = System.getenv("GITHUB_RUN_NUMBER")?.let { "test-$it" } ?: "1.0"
+        testInstrumentationRunner = "ch.findino.app.Spieltest"
     }
 
     // A debug key kept in the repository, so that APKs built on any machine or in CI
