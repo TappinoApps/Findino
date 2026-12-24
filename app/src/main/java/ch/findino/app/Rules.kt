@@ -95,16 +95,17 @@ object Rules {
         StoryPart("Fips im Wolkenland", "Wer bringt das Wolkenland durcheinander?"),
         StoryPart("Fips und der kleine Stern", "Wer hilft dem kleinen Stern nach Hause?"),
         StoryPart("Fips und die goldene Glocke", "Wer hat die Winterglocke mitgenommen?"),
+        StoryPart("Fips und die verlorenen Briefe", "Wo sind die Einladungen zum Stadtfest?"),
     )
 
     /** The place names and colours of the story map. */
     val PLACES = mapOf(
         "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
-        "winter" to ("Winterwelt" to rgb("#3f86b8")),
+        "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -112,6 +113,7 @@ object Rules {
         id.startsWith("wolk") -> "Wolkenland"
         id.startsWith("stern") -> "Sternenhimmel"
         id.startsWith("winter") -> "Winterwelt"
+        id.startsWith("stadt") -> "Stadt"
         else -> "Bauernhof & Alpen"
     }
 
@@ -234,6 +236,34 @@ object Rules {
         Chapter("winter12", "winter", "Das Winterfest",
             "Am Lagerfeuer warten schon alle. Fips hängt die goldene Glocke auf. Findest du die letzten Unterschiede?",
             "Bim, bam, bum! Die Glocke klingt durch die Nacht, und der Zauberschnee glitzert noch einmal auf. Alle singen, und die Mäuse singen am lautesten. Und du bekommst einen ganz besonderen Sticker!", 4),
+        // Teil 5: Fips und die verlorenen Briefe
+        Chapter("stadt1", "city", "Die Brieftaube",
+            "Auf dem Marktplatz sitzt Paula, die Brieftaube, und ist ganz aufgeregt. Der Wind hat ihre Einladungen zum Stadtfest weggeweht! Sie sind mit Zaubertinte geschrieben. Wo ein Brief liegt, sieht etwas anders aus. Findest du die Unterschiede?",
+            "Unter dem Gemüsestand liegt der erste Brief! Er ist für den Schaffner am Bahnhof. Fips und Wusel bringen ihn hin.", 5),
+        Chapter("stadt4", "city", "Am Bahnhof",
+            "Tut tut! Am Bahnhof steht der grüne Zug. Irgendwo hier muss noch ein Brief sein. Schau genau hin!",
+            "Der Brief klebt am Fenster der Lokomotive. Der Schaffner freut sich über seine Einladung und sagt: Ein Brief ist zur Bäckerei geflogen!", 5),
+        Chapter("stadt5", "city", "In der Bäckerei",
+            "In der Bäckerei duftet es nach frischem Brot. Wusel möchte am liebsten alles probieren. Was hat die Zaubertinte hier verändert?",
+            "Der Brief steckt zwischen zwei Broten. Der Bäcker lacht: Ich backe für das Fest einen riesigen Kuchen!", 5),
+        Chapter("stadt8", "city", "In der Bibliothek",
+            "Psst! In der Bibliothek muss man leise sein. Fips schleicht auf Zehenspitzen. Findest du die Unterschiede?",
+            "In einem dicken Buch steckt der nächste Brief, wie ein Lesezeichen. Er ist für den Ritter im Museum.", 5),
+        Chapter("stadt6", "city", "Im Museum",
+            "Im Museum steht ein riesiger Dinosaurier. Zum Glück ist er nur aus Knochen. Was ist hier anders?",
+            "Klapper, klapper! In der Ritterrüstung sitzt eine kleine Maus und winkt mit dem Brief. Sie kommt auch zum Fest.", 5),
+        Chapter("stadt3", "city", "Bei der Feuerwehr",
+            "Bei der Feuerwehr glänzt das rote Auto. Alle sind bereit für den nächsten Einsatz. Findest du die Unterschiede?",
+            "Ein Brief hängt ganz oben auf der Leiter. Der Feuerwehrbär holt ihn herunter. Da fallen die ersten Regentropfen.", 5),
+        Chapter("stadt11", "city", "Im Regen",
+            "Platsch! Jetzt regnet es in der ganzen Stadt. Schnell, die Briefe dürfen nicht nass werden! Was ist hier anders?",
+            "Der Brief schwimmt in der Pfütze. Wusel pustet ihn trocken. Nur ein Brief fehlt noch, und den hat der Wind auf die Dächer getragen.", 5),
+        Chapter("stadt9", "city", "Über den Dächern",
+            "Hier oben sieht man die ganze Stadt. Der Regen ist vorbei, und der Mond geht auf. Wo ist der letzte Brief?",
+            "Der letzte Brief liegt im Storchennest! Paula liest, was darauf steht: Für Fips und Wusel. Ihr seid auch eingeladen!", 5),
+        Chapter("stadt12", "city", "Das Stadtfest",
+            "Alle sind zum Stadtfest gekommen. Die Bärenband spielt, und das Riesenrad dreht sich. Findest du die letzten Unterschiede?",
+            "Paula fliegt eine Runde über den Platz und ruft: Danke, Fips! Danke, Wusel! Dann tanzen alle bis spät in die Nacht. Und du bekommst einen ganz besonderen Sticker!", 5),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

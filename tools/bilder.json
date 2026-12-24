@@ -15504,5 +15504,959 @@
   ],
   "file": "tools/quelle/winter12.png",
   "edit": "tools/quelle/winter12_edit.png"
+ },
+ {
+  "id": "stadt1",
+  "name": "Auf dem Marktplatz",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     606,
+     250,
+     742,
+     389
+    ],
+    "patch": true,
+    "text": "Die Taube fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     925,
+     495,
+     1275,
+     795
+    ],
+    "patch": true,
+    "text": "Das Fahrrad fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     793,
+     726,
+     1127,
+     937
+    ],
+    "patch": true,
+    "text": "Eine Katze statt dem Dackel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     35,
+     263,
+     398,
+     397
+    ],
+    "patch": true,
+    "text": "Der Sonnenschirm ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     218,
+     565,
+     353,
+     648
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt1.png",
+  "edit": "tools/quelle/stadt1_edit.png"
+ },
+ {
+  "id": "stadt2",
+  "name": "Auf dem Spielplatz",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1008,
+     709,
+     1237,
+     935
+    ],
+    "patch": true,
+    "text": "Der Ball fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1061,
+     350,
+     1224,
+     522
+    ],
+    "patch": true,
+    "text": "Der Rucksack fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     649,
+     312,
+     789,
+     500
+    ],
+    "patch": true,
+    "text": "Ein Bär statt dem Hasen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     769,
+     559,
+     880,
+     681
+    ],
+    "patch": true,
+    "text": "Der Eimer ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     200,
+     556,
+     354,
+     643
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt2.png",
+  "edit": "tools/quelle/stadt2_edit.png"
+ },
+ {
+  "id": "stadt3",
+  "name": "Bei der Feuerwehr",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     337,
+     86,
+     512,
+     362
+    ],
+    "patch": true,
+    "text": "Die Glocke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     0,
+     637,
+     266,
+     893
+    ],
+    "patch": true,
+    "text": "Die Stiefel fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1109,
+     508,
+     1252,
+     748
+    ],
+    "patch": true,
+    "text": "Der Hydrant ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     853,
+     620,
+     1112,
+     940
+    ],
+    "patch": true,
+    "text": "Eine Katze statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     359,
+     606,
+     481,
+     683
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt3.png",
+  "edit": "tools/quelle/stadt3_edit.png"
+ },
+ {
+  "id": "stadt4",
+  "name": "Am Bahnhof",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     15,
+     590,
+     230,
+     780
+    ],
+    "patch": true,
+    "text": "Der Koffer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1069,
+     651,
+     1268,
+     960
+    ],
+    "patch": true,
+    "text": "Der Papierkorb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     0,
+     720,
+     265,
+     960
+    ],
+    "patch": true,
+    "text": "Der Blumentopf fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     543,
+     33,
+     714,
+     267
+    ],
+    "patch": true,
+    "text": "Eine Laterne statt der Uhr.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     123,
+     503,
+     312,
+     742
+    ],
+    "patch": true,
+    "text": "Ein Igel statt dem Maulwurf.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     974,
+     279,
+     1280,
+     406
+    ],
+    "patch": true,
+    "text": "Das Dach ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     307,
+     621,
+     415,
+     693
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt4.png",
+  "edit": "tools/quelle/stadt4_edit.png"
+ },
+ {
+  "id": "stadt5",
+  "name": "In der Bäckerei",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     511,
+     0,
+     768,
+     253
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     690,
+     637,
+     1081,
+     954
+    ],
+    "patch": true,
+    "text": "Der Korb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     471,
+     377,
+     651,
+     521
+    ],
+    "patch": true,
+    "text": "Ein Gugelhupf statt der Torte.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     995,
+     454,
+     1129,
+     567
+    ],
+    "patch": true,
+    "text": "Die Teekanne ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     239,
+     489,
+     366,
+     585
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt5.png",
+  "edit": "tools/quelle/stadt5_edit.png"
+ },
+ {
+  "id": "stadt6",
+  "name": "Im Museum",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     904,
+     482,
+     1116,
+     735
+    ],
+    "patch": true,
+    "text": "Der Globus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1116,
+     375,
+     1280,
+     636
+    ],
+    "patch": true,
+    "text": "Die Vase fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     853,
+     272,
+     1021,
+     385
+    ],
+    "patch": true,
+    "text": "Ein Berg statt dem Schiff.",
+    "op": "swap",
+    "thr": 0.05
+   },
+   {
+    "box": [
+     935,
+     731,
+     1047,
+     859
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt der Maus.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     156,
+     63,
+     388,
+     595
+    ],
+    "patch": true,
+    "text": "Der Vorhang ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1117,
+     230,
+     1277,
+     407
+    ],
+    "patch": true,
+    "text": "Eine Uhr an der Wand.",
+    "op": "add"
+   },
+   {
+    "box": [
+     294,
+     608,
+     398,
+     684
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt6.png",
+  "edit": "tools/quelle/stadt6_edit.png"
+ },
+ {
+  "id": "stadt7",
+  "name": "Auf der Baustelle",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     928,
+     344,
+     1060,
+     600
+    ],
+    "patch": true,
+    "text": "Die Leiter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     935,
+     747,
+     1125,
+     956
+    ],
+    "patch": true,
+    "text": "Der Kegel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     430,
+     40,
+     537,
+     135
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     480,
+     286,
+     951,
+     623
+    ],
+    "patch": true,
+    "text": "Der Bagger ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     752,
+     695,
+     948,
+     800
+    ],
+    "patch": true,
+    "text": "Blumen statt Steine.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     110,
+     584,
+     208,
+     654
+    ],
+    "patch": true,
+    "text": "Der Helm ist weiss.",
+    "op": "color"
+   },
+   {
+    "box": [
+     296,
+     632,
+     403,
+     704
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt7.png",
+  "edit": "tools/quelle/stadt7_edit.png"
+ },
+ {
+  "id": "stadt8",
+  "name": "In der Bibliothek",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     880,
+     549,
+     1207,
+     947
+    ],
+    "patch": true,
+    "text": "Der Bücherstapel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1012,
+     293,
+     1218,
+     564
+    ],
+    "patch": true,
+    "text": "Die Pflanze fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     167,
+     381,
+     330,
+     533
+    ],
+    "patch": true,
+    "text": "Eine Maus statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     529,
+     392,
+     652,
+     465
+    ],
+    "patch": true,
+    "text": "Die Lampe ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     225,
+     606,
+     346,
+     681
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt8.png",
+  "edit": "tools/quelle/stadt8_edit.png"
+ },
+ {
+  "id": "stadt9",
+  "name": "Über den Dächern",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     625,
+     520,
+     860,
+     795
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     560,
+     630,
+     845,
+     895
+    ],
+    "patch": true,
+    "text": "Der Blumenkasten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     760,
+     152,
+     919,
+     390
+    ],
+    "patch": true,
+    "text": "Die Wetterfahne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1076,
+     521,
+     1259,
+     725
+    ],
+    "patch": true,
+    "text": "Eine Eule statt dem Kater.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     432,
+     28,
+     630,
+     254
+    ],
+    "patch": true,
+    "text": "Der Ballon ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     123,
+     64,
+     309,
+     221
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Storch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     182,
+     551,
+     298,
+     625
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt9.png",
+  "edit": "tools/quelle/stadt9_edit.png"
+ },
+ {
+  "id": "stadt10",
+  "name": "Im Stadtpark",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     0,
+     425,
+     470,
+     890
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     970,
+     305,
+     1210,
+     530
+    ],
+    "patch": true,
+    "text": "Das Eichhörnchen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     923,
+     523,
+     1107,
+     727
+    ],
+    "patch": true,
+    "text": "Ein Hase statt der Schildkröte.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     107,
+     189,
+     389,
+     286
+    ],
+    "patch": true,
+    "text": "Das Dach ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     284,
+     581,
+     399,
+     658
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt10.png",
+  "edit": "tools/quelle/stadt10_edit.png"
+ },
+ {
+  "id": "stadt11",
+  "name": "Im Regen",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     900,
+     460,
+     1060,
+     735
+    ],
+    "patch": true,
+    "text": "Der Briefkasten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     436,
+     773,
+     599,
+     909
+    ],
+    "patch": true,
+    "text": "Das Papierschiff fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     0,
+     428,
+     188,
+     555
+    ],
+    "patch": true,
+    "text": "Der Regenschirm ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1103,
+     400,
+     1238,
+     587
+    ],
+    "patch": true,
+    "text": "Ein Roboter statt dem Teddy.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     873,
+     723,
+     1057,
+     960
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Frosch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     461,
+     357,
+     836,
+     599
+    ],
+    "patch": true,
+    "text": "Der Bus ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     155,
+     620,
+     256,
+     691
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt11.png",
+  "edit": "tools/quelle/stadt11_edit.png"
+ },
+ {
+  "id": "stadt12",
+  "name": "Das Stadtfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     778,
+     753,
+     1046,
+     960
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     499,
+     0,
+     1037,
+     305
+    ],
+    "patch": true,
+    "text": "Das Feuerwerk fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     145,
+     579,
+     228,
+     675
+    ],
+    "patch": true,
+    "text": "Der Ballon ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     963,
+     409,
+     1280,
+     529
+    ],
+    "patch": true,
+    "text": "Das Dach ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     427,
+     37,
+     518,
+     121
+    ],
+    "patch": true,
+    "text": "Die Fahne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     286,
+     627,
+     383,
+     695
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stadt12.png",
+  "edit": "tools/quelle/stadt12_edit.png"
  }
 ]
