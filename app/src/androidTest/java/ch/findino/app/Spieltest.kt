@@ -35,6 +35,7 @@ class Spieltest : Instrumentation() {
 
     override fun onStart() {
         super.onStart()
+        listener.start()
         try {
             if (shard == 0) {
                 step("Aufnahmen") { recordings() }
@@ -104,13 +105,20 @@ class Spieltest : Instrumentation() {
         notes.add("Drei Sätze nacheinander in ${SystemClock.elapsedRealtime() - t} ms abgespielt")
     }
 
-    /** Whether Fips was heard since it was last set to false; [waitFor] listens all the time. */
-    private var heard = false
+    /** Whether Fips was heard since it was last set to false; [listener] listens all the time. */
+    @Volatile private var heard = false
 
     private fun listen() {
         val p = field(Voice, "player") as MediaPlayer? ?: return
         try { if (p.isPlaying) heard = true } catch (_: IllegalStateException) {}
     }
+
+    private val listener = Thread {
+        while (true) {
+            listen()
+            SystemClock.sleep(30)
+        }
+    }.apply { isDaemon = true }
 
     private fun speaking(what: String) = waitFor("$what: Fips spricht", 8000) { heard }
 
@@ -326,7 +334,6 @@ class Spieltest : Instrumentation() {
     private fun waitFor(what: String, ms: Long, test: () -> Boolean) {
         val end = SystemClock.elapsedRealtime() + ms
         while (SystemClock.elapsedRealtime() < end) {
-            listen()
             if (test()) return
             SystemClock.sleep(20)
         }

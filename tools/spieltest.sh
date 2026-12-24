@@ -8,4 +8,4 @@ adb shell settings put system user_rotation $(($1 % 2))
 sleep 30 # Nach dem Start ist der Emulator noch eine Weile beschäftigt.
 adb logcat -c
 adb shell am instrument -w -e shard "$1" -e shards "$2" ch.findino.app.test/ch.findino.app.Spieltest | tee ergebnis.txt
-grep -q "fehler=0" ergebnis.txt || { adb logcat -d -s AndroidRuntime:E Spieltest:E | tail -150; exit 1; }
+grep -q "fehler=0" ergebnis.txt || { adb logcat -d -s AndroidRuntime:E Spieltest:E MediaPlayer:W MediaPlayerNative:W NuPlayer:W | tail -150; exit 1; }
