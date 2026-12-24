@@ -1,9 +1,9 @@
 #!/bin/bash
 # Startet die App im Emulator, öffnet einige Bilder und macht Bildschirmfotos nach fotos/. Bricht ab, wenn die App abstürzt.
 mkdir -p fotos
-P=ch.finpirat.app
+P=ch.findino.app
 adb root; sleep 3; adb wait-for-device
-adb install -r Finpirat.apk
+adb install -r Findino.apk
 adb shell settings put system accelerometer_rotation 0
 adb shell settings put global window_animation_scale 0
 adb shell settings put secure immersive_mode_confirmations confirmed
