@@ -116,6 +116,12 @@ class GameActivity : Screen() {
     private fun fullscreen() {
         if (android.os.Build.VERSION.SDK_INT >= 30) {
             window.setDecorFitsSystemWindows(false)
+            // The yellow page also fills the strip beside the camera, which would otherwise stay black.
+            if (window.attributes.layoutInDisplayCutoutMode != android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS) {
+                window.attributes = window.attributes.apply {
+                    layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                }
+            }
             window.insetsController?.let {
                 it.hide(android.view.WindowInsets.Type.systemBars())
                 it.systemBarsBehavior = android.view.WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
@@ -190,7 +196,16 @@ class GameActivity : Screen() {
 
         setContentView(LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            fitsSystemWindows = true
+            if (android.os.Build.VERSION.SDK_INT >= 30) {
+                // Nothing to tap lies under the camera or the bars.
+                setOnApplyWindowInsetsListener { v, insets ->
+                    val i = insets.getInsets(android.view.WindowInsets.Type.systemBars() or android.view.WindowInsets.Type.displayCutout())
+                    v.setPadding(i.left, i.top, i.right, i.bottom)
+                    insets
+                }
+            } else {
+                fitsSystemWindows = true
+            }
             addView(bar, lp(MATCH, WRAP))
             addView(stage, lp(MATCH, 0, 1f))
             addView(foxbar, lp(MATCH, WRAP))
