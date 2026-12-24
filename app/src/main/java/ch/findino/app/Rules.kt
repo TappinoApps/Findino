@@ -237,7 +237,7 @@ object Rules {
             "Am Lagerfeuer warten schon alle. Fips hängt die goldene Glocke auf. Findest du die letzten Unterschiede?",
             "Bim, bam, bum! Die Glocke klingt durch die Nacht, und der Zauberschnee glitzert noch einmal auf. Alle singen, und die Mäuse singen am lautesten. Und du bekommst einen ganz besonderen Sticker!", 4),
         // Teil 5: Fips und die verlorenen Briefe
-        Chapter("stadt1", "city", "Die Brieftaube",
+        Chapter("stadt1", "city", "Auf dem Markt",
             "Auf dem Marktplatz sitzt Paula, die Brieftaube, und ist ganz aufgeregt. Der Wind hat ihre Einladungen zum Stadtfest weggeweht! Sie sind mit Zaubertinte geschrieben. Wo ein Brief liegt, sieht etwas anders aus. Findest du die Unterschiede?",
             "Unter dem Gemüsestand liegt der erste Brief! Er ist für den Schaffner am Bahnhof. Fips und Wusel bringen ihn hin.", 5),
         Chapter("stadt4", "city", "Am Bahnhof",

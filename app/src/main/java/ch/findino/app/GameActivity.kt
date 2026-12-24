@@ -256,7 +256,7 @@ class GameActivity : Screen() {
             p != null -> p.name
             else -> world.name
         }
-        subText.text = "${a.name}, ${a.sub}"
+        subText.text = a.name
         timerText.visibility = if (a.timer) View.VISIBLE else View.GONE
         timerText.text = "0:00"
         newButton.visibility = if (mode == FREE) View.VISIBLE else View.GONE
