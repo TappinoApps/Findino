@@ -4,8 +4,8 @@
   "name": "Bauernhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof1_a.jpg",
-  "b": "levels/hof1_b.jpg",
+  "a": "levels/hof1_a.webp",
+  "b": "levels/hof1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -60,8 +60,8 @@
   "name": "Alpdorf",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp1_a.jpg",
-  "b": "levels/alp1_b.jpg",
+  "a": "levels/alp1_a.webp",
+  "b": "levels/alp1_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -137,8 +137,8 @@
   "name": "Unterwasser",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer1_a.jpg",
-  "b": "levels/meer1_b.jpg",
+  "a": "levels/meer1_a.webp",
+  "b": "levels/meer1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -193,8 +193,8 @@
   "name": "Weltraum",
   "w": 1280,
   "h": 960,
-  "a": "levels/all1_a.jpg",
-  "b": "levels/all1_b.jpg",
+  "a": "levels/all1_a.webp",
+  "b": "levels/all1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -331,8 +331,8 @@
   "name": "Mondstation",
   "w": 1280,
   "h": 960,
-  "a": "levels/all2_a.jpg",
-  "b": "levels/all2_b.jpg",
+  "a": "levels/all2_a.webp",
+  "b": "levels/all2_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -408,8 +408,8 @@
   "name": "Korallenriff",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer2_a.jpg",
-  "b": "levels/meer2_b.jpg",
+  "a": "levels/meer2_a.webp",
+  "b": "levels/meer2_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -717,8 +717,8 @@
   "name": "Die Zauberkamera",
   "w": 1280,
   "h": 960,
-  "a": "levels/k1_a.jpg",
-  "b": "levels/k1_b.jpg",
+  "a": "levels/k1_a.webp",
+  "b": "levels/k1_b.webp",
   "ages": [
    "story"
   ],
@@ -772,8 +772,8 @@
   "name": "Am Abend",
   "w": 1280,
   "h": 960,
-  "a": "levels/k2_a.jpg",
-  "b": "levels/k2_b.jpg",
+  "a": "levels/k2_a.webp",
+  "b": "levels/k2_b.webp",
   "ages": [
    "story"
   ],
@@ -827,8 +827,8 @@
   "name": "Bei den Krabben",
   "w": 1280,
   "h": 960,
-  "a": "levels/k3_a.jpg",
-  "b": "levels/k3_b.jpg",
+  "a": "levels/k3_a.webp",
+  "b": "levels/k3_b.webp",
   "ages": [
    "story"
   ],
@@ -882,8 +882,8 @@
   "name": "Die grosse Blase",
   "w": 1280,
   "h": 960,
-  "a": "levels/k4_a.jpg",
-  "b": "levels/k4_b.jpg",
+  "a": "levels/k4_a.webp",
+  "b": "levels/k4_b.webp",
   "ages": [
    "story"
   ],
@@ -1039,8 +1039,8 @@
   "name": "Das Marsmännchen",
   "w": 1280,
   "h": 960,
-  "a": "levels/k5_a.jpg",
-  "b": "levels/k5_b.jpg",
+  "a": "levels/k5_a.webp",
+  "b": "levels/k5_b.webp",
   "ages": [
    "story"
   ],
@@ -1094,8 +1094,8 @@
   "name": "Hinter dem Mond",
   "w": 1280,
   "h": 960,
-  "a": "levels/k6_a.jpg",
-  "b": "levels/k6_b.jpg",
+  "a": "levels/k6_a.webp",
+  "b": "levels/k6_b.webp",
   "ages": [
    "story"
   ],
@@ -1149,8 +1149,8 @@
   "name": "Gemüsegarten",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof2_a.jpg",
-  "b": "levels/hof2_b.jpg",
+  "a": "levels/hof2_a.webp",
+  "b": "levels/hof2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -1205,8 +1205,8 @@
   "name": "Wochenmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp2_a.jpg",
-  "b": "levels/alp2_b.jpg",
+  "a": "levels/alp2_a.webp",
+  "b": "levels/alp2_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -1282,8 +1282,8 @@
   "name": "Am Strand",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer3_a.jpg",
-  "b": "levels/meer3_b.jpg",
+  "a": "levels/meer3_a.webp",
+  "b": "levels/meer3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -1468,8 +1468,8 @@
   "name": "Mond-Picknick",
   "w": 1280,
   "h": 960,
-  "a": "levels/all3_a.jpg",
-  "b": "levels/all3_b.jpg",
+  "a": "levels/all3_a.webp",
+  "b": "levels/all3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -1574,8 +1574,8 @@
   "name": "Versunkene Stadt",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer4_a.jpg",
-  "b": "levels/meer4_b.jpg",
+  "a": "levels/meer4_a.webp",
+  "b": "levels/meer4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -1729,8 +1729,8 @@
   "name": "Raumstation",
   "w": 1280,
   "h": 960,
-  "a": "levels/all4_a.jpg",
-  "b": "levels/all4_b.jpg",
+  "a": "levels/all4_a.webp",
+  "b": "levels/all4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -1806,8 +1806,8 @@
   "name": "Winter auf der Alp",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp3_a.jpg",
-  "b": "levels/alp3_b.jpg",
+  "a": "levels/alp3_a.webp",
+  "b": "levels/alp3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -2074,8 +2074,8 @@
   "name": "Jahrmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp4_a.jpg",
-  "b": "levels/alp4_b.jpg",
+  "a": "levels/alp4_a.webp",
+  "b": "levels/alp4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -2349,8 +2349,8 @@
   "name": "Im Aquarium",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer5_a.jpg",
-  "b": "levels/meer5_b.jpg",
+  "a": "levels/meer5_a.webp",
+  "b": "levels/meer5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -2405,8 +2405,8 @@
   "name": "Alien-Markt",
   "w": 1280,
   "h": 960,
-  "a": "levels/all5_a.jpg",
-  "b": "levels/all5_b.jpg",
+  "a": "levels/all5_a.webp",
+  "b": "levels/all5_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -2482,8 +2482,8 @@
   "name": "Raketenstart",
   "w": 1280,
   "h": 960,
-  "a": "levels/all6_a.jpg",
-  "b": "levels/all6_b.jpg",
+  "a": "levels/all6_a.webp",
+  "b": "levels/all6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -2624,8 +2624,8 @@
   "name": "Piratenwrack",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer6_a.jpg",
-  "b": "levels/meer6_b.jpg",
+  "a": "levels/meer6_a.webp",
+  "b": "levels/meer6_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -2701,8 +2701,8 @@
   "name": "Herbstwald",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof3_a.jpg",
-  "b": "levels/hof3_b.jpg",
+  "a": "levels/hof3_a.webp",
+  "b": "levels/hof3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -2973,8 +2973,8 @@
   "name": "Bergbahnhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp5_a.jpg",
-  "b": "levels/alp5_b.jpg",
+  "a": "levels/alp5_a.webp",
+  "b": "levels/alp5_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -3050,8 +3050,8 @@
   "name": "Sternen-Tiere",
   "w": 1280,
   "h": 960,
-  "a": "levels/all7_a.jpg",
-  "b": "levels/all7_b.jpg",
+  "a": "levels/all7_a.webp",
+  "b": "levels/all7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -3550,8 +3550,8 @@
   "name": "Am Bergsee",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp6_a.jpg",
-  "b": "levels/alp6_b.jpg",
+  "a": "levels/alp6_a.webp",
+  "b": "levels/alp6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -3716,8 +3716,8 @@
   "name": "Raumhafen",
   "w": 1280,
   "h": 960,
-  "a": "levels/all8_a.jpg",
-  "b": "levels/all8_b.jpg",
+  "a": "levels/all8_a.webp",
+  "b": "levels/all8_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -3793,8 +3793,8 @@
   "name": "Polarmeer",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer7_a.jpg",
-  "b": "levels/meer7_b.jpg",
+  "a": "levels/meer7_a.webp",
+  "b": "levels/meer7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -3955,8 +3955,8 @@
   "name": "Bauernhof-Fest",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof4_a.jpg",
-  "b": "levels/hof4_b.jpg",
+  "a": "levels/hof4_a.webp",
+  "b": "levels/hof4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -4032,8 +4032,8 @@
   "name": "Roboter-Freund",
   "w": 1280,
   "h": 960,
-  "a": "levels/all9_a.jpg",
-  "b": "levels/all9_b.jpg",
+  "a": "levels/all9_a.webp",
+  "b": "levels/all9_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -4274,8 +4274,8 @@
   "name": "Korallen-Dorf",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer8_a.jpg",
-  "b": "levels/meer8_b.jpg",
+  "a": "levels/meer8_a.webp",
+  "b": "levels/meer8_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -4351,8 +4351,8 @@
   "name": "Spielplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof5_a.jpg",
-  "b": "levels/hof5_b.jpg",
+  "a": "levels/hof5_a.webp",
+  "b": "levels/hof5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -4625,8 +4625,8 @@
   "name": "Seerosenteich",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer9_a.jpg",
-  "b": "levels/meer9_b.jpg",
+  "a": "levels/meer9_a.webp",
+  "b": "levels/meer9_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -4681,8 +4681,8 @@
   "name": "Weltraum-Werkstatt",
   "w": 1280,
   "h": 960,
-  "a": "levels/all10_a.jpg",
-  "b": "levels/all10_b.jpg",
+  "a": "levels/all10_a.webp",
+  "b": "levels/all10_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -5498,8 +5498,8 @@
   "name": "Picknick auf der Alp",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp7_a.jpg",
-  "b": "levels/alp7_b.jpg",
+  "a": "levels/alp7_a.webp",
+  "b": "levels/alp7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -5554,8 +5554,8 @@
   "name": "Erntefest auf dem Bauernhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof6_a.jpg",
-  "b": "levels/hof6_b.jpg",
+  "a": "levels/hof6_a.webp",
+  "b": "levels/hof6_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -5631,8 +5631,8 @@
   "name": "Im Korallenriff",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer10_a.jpg",
-  "b": "levels/meer10_b.jpg",
+  "a": "levels/meer10_a.webp",
+  "b": "levels/meer10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -5885,8 +5885,8 @@
   "name": "Hühnerstall am Morgen",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof7_a.jpg",
-  "b": "levels/hof7_b.jpg",
+  "a": "levels/hof7_a.webp",
+  "b": "levels/hof7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -5941,8 +5941,8 @@
   "name": "Heuernte",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof8_a.jpg",
-  "b": "levels/hof8_b.jpg",
+  "a": "levels/hof8_a.webp",
+  "b": "levels/hof8_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6018,8 +6018,8 @@
   "name": "Kürbisfeld",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof9_a.jpg",
-  "b": "levels/hof9_b.jpg",
+  "a": "levels/hof9_a.webp",
+  "b": "levels/hof9_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6074,8 +6074,8 @@
   "name": "Hofmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof10_a.jpg",
-  "b": "levels/hof10_b.jpg",
+  "a": "levels/hof10_a.webp",
+  "b": "levels/hof10_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6151,8 +6151,8 @@
   "name": "Ententeich",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof11_a.jpg",
-  "b": "levels/hof11_b.jpg",
+  "a": "levels/hof11_a.webp",
+  "b": "levels/hof11_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6207,8 +6207,8 @@
   "name": "Auf der Alpweide",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp8_a.jpg",
-  "b": "levels/alp8_b.jpg",
+  "a": "levels/alp8_a.webp",
+  "b": "levels/alp8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6263,8 +6263,8 @@
   "name": "Alpabzug im Dorf",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp9_a.jpg",
-  "b": "levels/alp9_b.jpg",
+  "a": "levels/alp9_a.webp",
+  "b": "levels/alp9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6340,8 +6340,8 @@
   "name": "Skitag",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp11_a.jpg",
-  "b": "levels/alp11_b.jpg",
+  "a": "levels/alp11_a.webp",
+  "b": "levels/alp11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6417,8 +6417,8 @@
   "name": "Bei den Murmeltieren",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp12_a.jpg",
-  "b": "levels/alp12_b.jpg",
+  "a": "levels/alp12_a.webp",
+  "b": "levels/alp12_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6473,8 +6473,8 @@
   "name": "In der Alp-Käserei",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp10_a.jpg",
-  "b": "levels/alp10_b.jpg",
+  "a": "levels/alp10_a.webp",
+  "b": "levels/alp10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6529,8 +6529,8 @@
   "name": "Am Leuchtturm",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer11_a.jpg",
-  "b": "levels/meer11_b.jpg",
+  "a": "levels/meer11_a.webp",
+  "b": "levels/meer11_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6585,8 +6585,8 @@
   "name": "Im Fischerhafen",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer12_a.jpg",
-  "b": "levels/meer12_b.jpg",
+  "a": "levels/meer12_a.webp",
+  "b": "levels/meer12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6655,8 +6655,8 @@
   "name": "Bei den Delfinen",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer13_a.jpg",
-  "b": "levels/meer13_b.jpg",
+  "a": "levels/meer13_a.webp",
+  "b": "levels/meer13_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6711,8 +6711,8 @@
   "name": "Schatzsuche unter Wasser",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer14_a.jpg",
-  "b": "levels/meer14_b.jpg",
+  "a": "levels/meer14_a.webp",
+  "b": "levels/meer14_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6788,8 +6788,8 @@
   "name": "Am Felsenstrand",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer15_a.jpg",
-  "b": "levels/meer15_b.jpg",
+  "a": "levels/meer15_a.webp",
+  "b": "levels/meer15_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -6844,8 +6844,8 @@
   "name": "Die Unterwasser-Station",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer16_a.jpg",
-  "b": "levels/meer16_b.jpg",
+  "a": "levels/meer16_a.webp",
+  "b": "levels/meer16_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -6921,8 +6921,8 @@
   "name": "Bei den Seeottern",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer17_a.jpg",
-  "b": "levels/meer17_b.jpg",
+  "a": "levels/meer17_a.webp",
+  "b": "levels/meer17_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7051,8 +7051,8 @@
   "name": "Das Muschelschloss",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer18_a.jpg",
-  "b": "levels/meer18_b.jpg",
+  "a": "levels/meer18_a.webp",
+  "b": "levels/meer18_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7128,8 +7128,8 @@
   "name": "Strand bei Nacht",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer19_a.jpg",
-  "b": "levels/meer19_b.jpg",
+  "a": "levels/meer19_a.webp",
+  "b": "levels/meer19_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7184,8 +7184,8 @@
   "name": "Strandfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer20_a.jpg",
-  "b": "levels/meer20_b.jpg",
+  "a": "levels/meer20_a.webp",
+  "b": "levels/meer20_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7331,8 +7331,8 @@
   "name": "Weltraum-Spielplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/all11_a.jpg",
-  "b": "levels/all11_b.jpg",
+  "a": "levels/all11_a.webp",
+  "b": "levels/all11_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7387,8 +7387,8 @@
   "name": "Im Raumschiff-Cockpit",
   "w": 1280,
   "h": 960,
-  "a": "levels/all12_a.jpg",
-  "b": "levels/all12_b.jpg",
+  "a": "levels/all12_a.webp",
+  "b": "levels/all12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7457,8 +7457,8 @@
   "name": "Mondlandung",
   "w": 1280,
   "h": 960,
-  "a": "levels/all13_a.jpg",
-  "b": "levels/all13_b.jpg",
+  "a": "levels/all13_a.webp",
+  "b": "levels/all13_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7513,8 +7513,8 @@
   "name": "Im Alien-Zoo",
   "w": 1280,
   "h": 960,
-  "a": "levels/all14_a.jpg",
-  "b": "levels/all14_b.jpg",
+  "a": "levels/all14_a.webp",
+  "b": "levels/all14_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7590,8 +7590,8 @@
   "name": "In der Sternwarte",
   "w": 1280,
   "h": 960,
-  "a": "levels/all15_a.jpg",
-  "b": "levels/all15_b.jpg",
+  "a": "levels/all15_a.webp",
+  "b": "levels/all15_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7712,8 +7712,8 @@
   "name": "Kristall-Bergwerk",
   "w": 1280,
   "h": 960,
-  "a": "levels/all16_a.jpg",
-  "b": "levels/all16_b.jpg",
+  "a": "levels/all16_a.webp",
+  "b": "levels/all16_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7782,8 +7782,8 @@
   "name": "Eislaufen im Weltall",
   "w": 1280,
   "h": 960,
-  "a": "levels/all17_a.jpg",
-  "b": "levels/all17_b.jpg",
+  "a": "levels/all17_a.webp",
+  "b": "levels/all17_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7838,8 +7838,8 @@
   "name": "Die Roboter-Fabrik",
   "w": 1280,
   "h": 960,
-  "a": "levels/all18_a.jpg",
-  "b": "levels/all18_b.jpg",
+  "a": "levels/all18_a.webp",
+  "b": "levels/all18_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -7915,8 +7915,8 @@
   "name": "Garten auf dem Mars",
   "w": 1280,
   "h": 960,
-  "a": "levels/all19_a.jpg",
-  "b": "levels/all19_b.jpg",
+  "a": "levels/all19_a.webp",
+  "b": "levels/all19_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -7964,8 +7964,8 @@
   "name": "Weltraum-Bahnhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/all20_a.jpg",
-  "b": "levels/all20_b.jpg",
+  "a": "levels/all20_a.webp",
+  "b": "levels/all20_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -8041,8 +8041,8 @@
   "name": "Affen im Dschungel",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch1_a.jpg",
-  "b": "levels/dsch1_b.jpg",
+  "a": "levels/dsch1_a.webp",
+  "b": "levels/dsch1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8097,8 +8097,8 @@
   "name": "Am grossen Wasserfall",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch2_a.jpg",
-  "b": "levels/dsch2_b.jpg",
+  "a": "levels/dsch2_a.webp",
+  "b": "levels/dsch2_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -8277,8 +8277,8 @@
   "name": "Bootsfahrt auf dem Fluss",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch3_a.jpg",
-  "b": "levels/dsch3_b.jpg",
+  "a": "levels/dsch3_a.webp",
+  "b": "levels/dsch3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8333,8 +8333,8 @@
   "name": "Die alte Tempelruine",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch4_a.jpg",
-  "b": "levels/dsch4_b.jpg",
+  "a": "levels/dsch4_a.webp",
+  "b": "levels/dsch4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -8410,8 +8410,8 @@
   "name": "Faultier und Tukan",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch5_a.jpg",
-  "b": "levels/dsch5_b.jpg",
+  "a": "levels/dsch5_a.webp",
+  "b": "levels/dsch5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8466,8 +8466,8 @@
   "name": "Elefanten baden",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch6_a.jpg",
-  "b": "levels/dsch6_b.jpg",
+  "a": "levels/dsch6_a.webp",
+  "b": "levels/dsch6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8522,8 +8522,8 @@
   "name": "Das Baumhausdorf",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch7_a.jpg",
-  "b": "levels/dsch7_b.jpg",
+  "a": "levels/dsch7_a.webp",
+  "b": "levels/dsch7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -8599,8 +8599,8 @@
   "name": "Die bunte Blumenlichtung",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch8_a.jpg",
-  "b": "levels/dsch8_b.jpg",
+  "a": "levels/dsch8_a.webp",
+  "b": "levels/dsch8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8655,8 +8655,8 @@
   "name": "Dschungel bei Nacht",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch9_a.jpg",
-  "b": "levels/dsch9_b.jpg",
+  "a": "levels/dsch9_a.webp",
+  "b": "levels/dsch9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -8732,8 +8732,8 @@
   "name": "Am Wasserloch",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch10_a.jpg",
-  "b": "levels/dsch10_b.jpg",
+  "a": "levels/dsch10_a.webp",
+  "b": "levels/dsch10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8788,8 +8788,8 @@
   "name": "Bei den Papageien",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch11_a.jpg",
-  "b": "levels/dsch11_b.jpg",
+  "a": "levels/dsch11_a.webp",
+  "b": "levels/dsch11_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -8984,8 +8984,8 @@
   "name": "Die Hängebrücke",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch12_a.jpg",
-  "b": "levels/dsch12_b.jpg",
+  "a": "levels/dsch12_a.webp",
+  "b": "levels/dsch12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -9159,8 +9159,8 @@
   "name": "Tigerbabys spielen",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch13_a.jpg",
-  "b": "levels/dsch13_b.jpg",
+  "a": "levels/dsch13_a.webp",
+  "b": "levels/dsch13_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -9215,8 +9215,8 @@
   "name": "Forscherlager im Dschungel",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch14_a.jpg",
-  "b": "levels/dsch14_b.jpg",
+  "a": "levels/dsch14_a.webp",
+  "b": "levels/dsch14_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -9734,8 +9734,8 @@
   "name": "Die Flusspferde",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch15_a.jpg",
-  "b": "levels/dsch15_b.jpg",
+  "a": "levels/dsch15_a.webp",
+  "b": "levels/dsch15_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -9945,8 +9945,8 @@
   "name": "Dschungel-Markt",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch16_a.jpg",
-  "b": "levels/dsch16_b.jpg",
+  "a": "levels/dsch16_a.webp",
+  "b": "levels/dsch16_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -10400,8 +10400,8 @@
   "name": "Im Regen",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch17_a.jpg",
-  "b": "levels/dsch17_b.jpg",
+  "a": "levels/dsch17_a.webp",
+  "b": "levels/dsch17_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -10742,8 +10742,8 @@
   "name": "Die geheime Höhle",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch18_a.jpg",
-  "b": "levels/dsch18_b.jpg",
+  "a": "levels/dsch18_a.webp",
+  "b": "levels/dsch18_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -11027,8 +11027,8 @@
   "name": "Gorilla-Familie",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch19_a.jpg",
-  "b": "levels/dsch19_b.jpg",
+  "a": "levels/dsch19_a.webp",
+  "b": "levels/dsch19_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -11305,8 +11305,8 @@
   "name": "Dschungel-Fest",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch20_a.jpg",
-  "b": "levels/dsch20_b.jpg",
+  "a": "levels/dsch20_a.webp",
+  "b": "levels/dsch20_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -11693,8 +11693,8 @@
   "name": "Beim Wal",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer21_a.jpg",
-  "b": "levels/meer21_b.jpg",
+  "a": "levels/meer21_a.webp",
+  "b": "levels/meer21_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -12021,8 +12021,8 @@
   "name": "Im Hafen",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer22_a.jpg",
-  "b": "levels/meer22_b.jpg",
+  "a": "levels/meer22_a.webp",
+  "b": "levels/meer22_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -12091,8 +12091,8 @@
   "name": "Sandburgen bauen",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer23_a.jpg",
-  "b": "levels/meer23_b.jpg",
+  "a": "levels/meer23_a.webp",
+  "b": "levels/meer23_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -12140,8 +12140,8 @@
   "name": "Unterwasser-Schule",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer24_a.jpg",
-  "b": "levels/meer24_b.jpg",
+  "a": "levels/meer24_a.webp",
+  "b": "levels/meer24_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -12217,8 +12217,8 @@
   "name": "Auf dem Saturnring",
   "w": 1280,
   "h": 960,
-  "a": "levels/all21_a.jpg",
-  "b": "levels/all21_b.jpg",
+  "a": "levels/all21_a.webp",
+  "b": "levels/all21_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -12459,8 +12459,8 @@
   "name": "Weltraum-Schule",
   "w": 1280,
   "h": 960,
-  "a": "levels/all22_a.jpg",
-  "b": "levels/all22_b.jpg",
+  "a": "levels/all22_a.webp",
+  "b": "levels/all22_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -12627,8 +12627,8 @@
   "name": "Weltraum-Garten",
   "w": 1280,
   "h": 960,
-  "a": "levels/all23_a.jpg",
-  "b": "levels/all23_b.jpg",
+  "a": "levels/all23_a.webp",
+  "b": "levels/all23_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -12683,8 +12683,8 @@
   "name": "Raumschiff-Küche",
   "w": 1280,
   "h": 960,
-  "a": "levels/all24_a.jpg",
-  "b": "levels/all24_b.jpg",
+  "a": "levels/all24_a.webp",
+  "b": "levels/all24_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -12889,8 +12889,8 @@
   "name": "Schlittschuhlaufen",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp13_a.jpg",
-  "b": "levels/alp13_b.jpg",
+  "a": "levels/alp13_a.webp",
+  "b": "levels/alp13_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -13075,8 +13075,8 @@
   "name": "Im Bergrestaurant",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp14_a.jpg",
-  "b": "levels/alp14_b.jpg",
+  "a": "levels/alp14_a.webp",
+  "b": "levels/alp14_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -13460,8 +13460,8 @@
   "name": "Im Kuhstall",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof12_a.jpg",
-  "b": "levels/hof12_b.jpg",
+  "a": "levels/hof12_a.webp",
+  "b": "levels/hof12_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -13516,8 +13516,8 @@
   "name": "Apfelernte",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof13_a.jpg",
-  "b": "levels/hof13_b.jpg",
+  "a": "levels/hof13_a.webp",
+  "b": "levels/hof13_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -13593,8 +13593,8 @@
   "name": "Sennhütte am Morgen",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp15_a.jpg",
-  "b": "levels/alp15_b.jpg",
+  "a": "levels/alp15_a.webp",
+  "b": "levels/alp15_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -13649,8 +13649,8 @@
   "name": "Wanderweg zum Gipfel",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp16_a.jpg",
-  "b": "levels/alp16_b.jpg",
+  "a": "levels/alp16_a.webp",
+  "b": "levels/alp16_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -13712,8 +13712,8 @@
   "name": "Schneemann bauen",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp17_a.jpg",
-  "b": "levels/alp17_b.jpg",
+  "a": "levels/alp17_a.webp",
+  "b": "levels/alp17_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -14012,8 +14012,8 @@
   "name": "Das Bergdorf-Fest",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp18_a.jpg",
-  "b": "levels/alp18_b.jpg",
+  "a": "levels/alp18_a.webp",
+  "b": "levels/alp18_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -14763,8 +14763,8 @@
   "name": "Beim Bergsee-Picknick",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp19_a.jpg",
-  "b": "levels/alp19_b.jpg",
+  "a": "levels/alp19_a.webp",
+  "b": "levels/alp19_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -15116,8 +15116,8 @@
   "name": "In der Berghütte",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp20_a.jpg",
-  "b": "levels/alp20_b.jpg",
+  "a": "levels/alp20_a.webp",
+  "b": "levels/alp20_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -15405,8 +15405,8 @@
   "name": "Die Schafweide",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof14_a.jpg",
-  "b": "levels/hof14_b.jpg",
+  "a": "levels/hof14_a.webp",
+  "b": "levels/hof14_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -15619,8 +15619,8 @@
   "name": "Im Hühnerhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof15_a.jpg",
-  "b": "levels/hof15_b.jpg",
+  "a": "levels/hof15_a.webp",
+  "b": "levels/hof15_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -15800,8 +15800,8 @@
   "name": "Die Einladung",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk1_a.jpg",
-  "b": "levels/wolk1_b.jpg",
+  "a": "levels/wolk1_a.webp",
+  "b": "levels/wolk1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -16054,8 +16054,8 @@
   "name": "Am Regenbogen",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk2_a.jpg",
-  "b": "levels/wolk2_b.jpg",
+  "a": "levels/wolk2_a.webp",
+  "b": "levels/wolk2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -16246,8 +16246,8 @@
   "name": "Das Wolkenschloss",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk3_a.jpg",
-  "b": "levels/wolk3_b.jpg",
+  "a": "levels/wolk3_a.webp",
+  "b": "levels/wolk3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -16316,8 +16316,8 @@
   "name": "Das Wolkenfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk4_a.jpg",
-  "b": "levels/wolk4_b.jpg",
+  "a": "levels/wolk4_a.webp",
+  "b": "levels/wolk4_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -16398,8 +16398,8 @@
   "name": "Die kleinen Schweinchen",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof16_a.jpg",
-  "b": "levels/hof16_b.jpg",
+  "a": "levels/hof16_a.webp",
+  "b": "levels/hof16_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -16674,8 +16674,8 @@
   "name": "Auf dem Weizenfeld",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof17_a.jpg",
-  "b": "levels/hof17_b.jpg",
+  "a": "levels/hof17_a.webp",
+  "b": "levels/hof17_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -17111,8 +17111,8 @@
   "name": "Beim Pferdestall",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof18_a.jpg",
-  "b": "levels/hof18_b.jpg",
+  "a": "levels/hof18_a.webp",
+  "b": "levels/hof18_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -17341,8 +17341,8 @@
   "name": "Der Bauernhof-Teich",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof19_a.jpg",
-  "b": "levels/hof19_b.jpg",
+  "a": "levels/hof19_a.webp",
+  "b": "levels/hof19_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -17650,8 +17650,8 @@
   "name": "Winter auf dem Hof",
   "w": 1280,
   "h": 960,
-  "a": "levels/hof20_a.jpg",
-  "b": "levels/hof20_b.jpg",
+  "a": "levels/hof20_a.webp",
+  "b": "levels/hof20_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -18309,8 +18309,8 @@
   "name": "Ein Stern fällt",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern1_a.jpg",
-  "b": "levels/stern1_b.jpg",
+  "a": "levels/stern1_a.webp",
+  "b": "levels/stern1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -18634,8 +18634,8 @@
   "name": "Die Sternenwiese",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern2_a.jpg",
-  "b": "levels/stern2_b.jpg",
+  "a": "levels/stern2_a.webp",
+  "b": "levels/stern2_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -18953,8 +18953,8 @@
   "name": "Ein Fest unter Sternen",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern3_a.jpg",
-  "b": "levels/stern3_b.jpg",
+  "a": "levels/stern3_a.webp",
+  "b": "levels/stern3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -19009,8 +19009,8 @@
   "name": "Die Wolkenbäckerei",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk5_a.jpg",
-  "b": "levels/wolk5_b.jpg",
+  "a": "levels/wolk5_a.webp",
+  "b": "levels/wolk5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -19128,8 +19128,8 @@
   "name": "Der Wolkenmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk6_a.jpg",
-  "b": "levels/wolk6_b.jpg",
+  "a": "levels/wolk6_a.webp",
+  "b": "levels/wolk6_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -19657,8 +19657,8 @@
   "name": "Wolkenschafe",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk7_a.jpg",
-  "b": "levels/wolk7_b.jpg",
+  "a": "levels/wolk7_a.webp",
+  "b": "levels/wolk7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -19713,8 +19713,8 @@
   "name": "Die Regenfabrik",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk8_a.jpg",
-  "b": "levels/wolk8_b.jpg",
+  "a": "levels/wolk8_a.webp",
+  "b": "levels/wolk8_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -19931,8 +19931,8 @@
   "name": "Schlafenszeit",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk9_a.jpg",
-  "b": "levels/wolk9_b.jpg",
+  "a": "levels/wolk9_a.webp",
+  "b": "levels/wolk9_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -20173,8 +20173,8 @@
   "name": "Wolken-Olympiade",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk10_a.jpg",
-  "b": "levels/wolk10_b.jpg",
+  "a": "levels/wolk10_a.webp",
+  "b": "levels/wolk10_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -20555,8 +20555,8 @@
   "name": "Am Wasserfall",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch21_a.jpg",
-  "b": "levels/dsch21_b.jpg",
+  "a": "levels/dsch21_a.webp",
+  "b": "levels/dsch21_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -21079,8 +21079,8 @@
   "name": "Das Baumhausdorf",
   "w": 1280,
   "h": 960,
-  "a": "levels/dsch22_a.jpg",
-  "b": "levels/dsch22_b.jpg",
+  "a": "levels/dsch22_a.webp",
+  "b": "levels/dsch22_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -21149,8 +21149,8 @@
   "name": "Auf der Alp",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp21_a.jpg",
-  "b": "levels/alp21_b.jpg",
+  "a": "levels/alp21_a.webp",
+  "b": "levels/alp21_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -21205,8 +21205,8 @@
   "name": "Die Bergbahn",
   "w": 1280,
   "h": 960,
-  "a": "levels/alp22_a.jpg",
-  "b": "levels/alp22_b.jpg",
+  "a": "levels/alp22_a.webp",
+  "b": "levels/alp22_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -21282,8 +21282,8 @@
   "name": "Im Ruderboot",
   "w": 1280,
   "h": 960,
-  "a": "levels/meer25_a.jpg",
-  "b": "levels/meer25_b.jpg",
+  "a": "levels/meer25_a.webp",
+  "b": "levels/meer25_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -21496,8 +21496,8 @@
   "name": "Auf dem Mond",
   "w": 1280,
   "h": 960,
-  "a": "levels/all25_a.jpg",
-  "b": "levels/all25_b.jpg",
+  "a": "levels/all25_a.webp",
+  "b": "levels/all25_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -21877,8 +21877,8 @@
   "name": "Mondspielplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern4_a.jpg",
-  "b": "levels/stern4_b.jpg",
+  "a": "levels/stern4_a.webp",
+  "b": "levels/stern4_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -22087,8 +22087,8 @@
   "name": "Planetenzirkus",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern5_a.jpg",
-  "b": "levels/stern5_b.jpg",
+  "a": "levels/stern5_a.webp",
+  "b": "levels/stern5_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -22807,8 +22807,8 @@
   "name": "Raumstation",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern6_a.jpg",
-  "b": "levels/stern6_b.jpg",
+  "a": "levels/stern6_a.webp",
+  "b": "levels/stern6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -22986,8 +22986,8 @@
   "name": "Sternschnuppennacht",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern7_a.jpg",
-  "b": "levels/stern7_b.jpg",
+  "a": "levels/stern7_a.webp",
+  "b": "levels/stern7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -23318,8 +23318,8 @@
   "name": "Weltraumgarten",
   "w": 1280,
   "h": 960,
-  "a": "levels/stern8_a.jpg",
-  "b": "levels/stern8_b.jpg",
+  "a": "levels/stern8_a.webp",
+  "b": "levels/stern8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -23374,8 +23374,8 @@
   "name": "Wolkenbäckerei",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk11_a.jpg",
-  "b": "levels/wolk11_b.jpg",
+  "a": "levels/wolk11_a.webp",
+  "b": "levels/wolk11_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -23575,8 +23575,8 @@
   "name": "Wolkenschiff",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk12_a.jpg",
-  "b": "levels/wolk12_b.jpg",
+  "a": "levels/wolk12_a.webp",
+  "b": "levels/wolk12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -23907,8 +23907,8 @@
   "name": "Regenbogenrutsche",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk13_a.jpg",
-  "b": "levels/wolk13_b.jpg",
+  "a": "levels/wolk13_a.webp",
+  "b": "levels/wolk13_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -24196,8 +24196,8 @@
   "name": "Wolkenschule",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk14_a.jpg",
-  "b": "levels/wolk14_b.jpg",
+  "a": "levels/wolk14_a.webp",
+  "b": "levels/wolk14_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -24266,8 +24266,8 @@
   "name": "Wolkenkonzert",
   "w": 1280,
   "h": 960,
-  "a": "levels/wolk15_a.jpg",
-  "b": "levels/wolk15_b.jpg",
+  "a": "levels/wolk15_a.webp",
+  "b": "levels/wolk15_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -24973,8 +24973,8 @@
   "name": "Der erste Schnee",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter1_a.jpg",
-  "b": "levels/winter1_b.jpg",
+  "a": "levels/winter1_a.webp",
+  "b": "levels/winter1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -25248,8 +25248,8 @@
   "name": "Schneeballschlacht",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter2_a.jpg",
-  "b": "levels/winter2_b.jpg",
+  "a": "levels/winter2_a.webp",
+  "b": "levels/winter2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -25511,8 +25511,8 @@
   "name": "Auf dem Eis",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter3_a.jpg",
-  "b": "levels/winter3_b.jpg",
+  "a": "levels/winter3_a.webp",
+  "b": "levels/winter3_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -25574,8 +25574,8 @@
   "name": "Weihnachtsmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter4_a.jpg",
-  "b": "levels/winter4_b.jpg",
+  "a": "levels/winter4_a.webp",
+  "b": "levels/winter4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -25899,8 +25899,8 @@
   "name": "Die Weihnachtsbäckerei",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter5_a.jpg",
-  "b": "levels/winter5_b.jpg",
+  "a": "levels/winter5_a.webp",
+  "b": "levels/winter5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -25948,8 +25948,8 @@
   "name": "Beim Christbaum",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter6_a.jpg",
-  "b": "levels/winter6_b.jpg",
+  "a": "levels/winter6_a.webp",
+  "b": "levels/winter6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -26243,8 +26243,8 @@
   "name": "Rentiere im Wald",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter7_a.jpg",
-  "b": "levels/winter7_b.jpg",
+  "a": "levels/winter7_a.webp",
+  "b": "levels/winter7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -26634,8 +26634,8 @@
   "name": "Der Iglu",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter8_a.jpg",
-  "b": "levels/winter8_b.jpg",
+  "a": "levels/winter8_a.webp",
+  "b": "levels/winter8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -26676,8 +26676,8 @@
   "name": "Skipiste",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter9_a.jpg",
-  "b": "levels/winter9_b.jpg",
+  "a": "levels/winter9_a.webp",
+  "b": "levels/winter9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -26861,8 +26861,8 @@
   "name": "Futter für die Vögel",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter10_a.jpg",
-  "b": "levels/winter10_b.jpg",
+  "a": "levels/winter10_a.webp",
+  "b": "levels/winter10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -27076,8 +27076,8 @@
   "name": "Die Wichtelwerkstatt",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter11_a.jpg",
-  "b": "levels/winter11_b.jpg",
+  "a": "levels/winter11_a.webp",
+  "b": "levels/winter11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -27361,8 +27361,8 @@
   "name": "Das Winterfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/winter12_a.jpg",
-  "b": "levels/winter12_b.jpg",
+  "a": "levels/winter12_a.webp",
+  "b": "levels/winter12_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -27594,8 +27594,8 @@
   "name": "Auf dem Marktplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt1_a.jpg",
-  "b": "levels/stadt1_b.jpg",
+  "a": "levels/stadt1_a.webp",
+  "b": "levels/stadt1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -27971,8 +27971,8 @@
   "name": "Auf dem Spielplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt2_a.jpg",
-  "b": "levels/stadt2_b.jpg",
+  "a": "levels/stadt2_a.webp",
+  "b": "levels/stadt2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -28020,8 +28020,8 @@
   "name": "Bei der Feuerwehr",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt3_a.jpg",
-  "b": "levels/stadt3_b.jpg",
+  "a": "levels/stadt3_a.webp",
+  "b": "levels/stadt3_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -28219,8 +28219,8 @@
   "name": "Am Bahnhof",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt4_a.jpg",
-  "b": "levels/stadt4_b.jpg",
+  "a": "levels/stadt4_a.webp",
+  "b": "levels/stadt4_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -28522,8 +28522,8 @@
   "name": "In der Bäckerei",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt5_a.jpg",
-  "b": "levels/stadt5_b.jpg",
+  "a": "levels/stadt5_a.webp",
+  "b": "levels/stadt5_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -28781,8 +28781,8 @@
   "name": "Im Museum",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt6_a.jpg",
-  "b": "levels/stadt6_b.jpg",
+  "a": "levels/stadt6_a.webp",
+  "b": "levels/stadt6_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -28982,8 +28982,8 @@
   "name": "Auf der Baustelle",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt7_a.jpg",
-  "b": "levels/stadt7_b.jpg",
+  "a": "levels/stadt7_a.webp",
+  "b": "levels/stadt7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -29207,8 +29207,8 @@
   "name": "In der Bibliothek",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt8_a.jpg",
-  "b": "levels/stadt8_b.jpg",
+  "a": "levels/stadt8_a.webp",
+  "b": "levels/stadt8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -29526,8 +29526,8 @@
   "name": "Über den Dächern",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt9_a.jpg",
-  "b": "levels/stadt9_b.jpg",
+  "a": "levels/stadt9_a.webp",
+  "b": "levels/stadt9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -29969,8 +29969,8 @@
   "name": "Im Stadtpark",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt10_a.jpg",
-  "b": "levels/stadt10_b.jpg",
+  "a": "levels/stadt10_a.webp",
+  "b": "levels/stadt10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -30380,8 +30380,8 @@
   "name": "Im Regen",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt11_a.jpg",
-  "b": "levels/stadt11_b.jpg",
+  "a": "levels/stadt11_a.webp",
+  "b": "levels/stadt11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -30581,8 +30581,8 @@
   "name": "Das Stadtfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/stadt12_a.jpg",
-  "b": "levels/stadt12_b.jpg",
+  "a": "levels/stadt12_a.webp",
+  "b": "levels/stadt12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -31009,8 +31009,8 @@
   "name": "Vor der Burg",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg1_a.jpg",
-  "b": "levels/burg1_b.jpg",
+  "a": "levels/burg1_a.webp",
+  "b": "levels/burg1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -31264,8 +31264,8 @@
   "name": "Der kleine Drache",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg2_a.jpg",
-  "b": "levels/burg2_b.jpg",
+  "a": "levels/burg2_a.webp",
+  "b": "levels/burg2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -31313,8 +31313,8 @@
   "name": "Im Rittersaal",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg3_a.jpg",
-  "b": "levels/burg3_b.jpg",
+  "a": "levels/burg3_a.webp",
+  "b": "levels/burg3_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -31847,8 +31847,8 @@
   "name": "Im Zauberwald",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg4_a.jpg",
-  "b": "levels/burg4_b.jpg",
+  "a": "levels/burg4_a.webp",
+  "b": "levels/burg4_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -32280,8 +32280,8 @@
   "name": "Beim Zauberer",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg5_a.jpg",
-  "b": "levels/burg5_b.jpg",
+  "a": "levels/burg5_a.webp",
+  "b": "levels/burg5_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -32739,8 +32739,8 @@
   "name": "Das Ritterturnier",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg6_a.jpg",
-  "b": "levels/burg6_b.jpg",
+  "a": "levels/burg6_a.webp",
+  "b": "levels/burg6_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -32972,8 +32972,8 @@
   "name": "In der Burgküche",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg7_a.jpg",
-  "b": "levels/burg7_b.jpg",
+  "a": "levels/burg7_a.webp",
+  "b": "levels/burg7_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -33021,8 +33021,8 @@
   "name": "Der Froschteich",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg8_a.jpg",
-  "b": "levels/burg8_b.jpg",
+  "a": "levels/burg8_a.webp",
+  "b": "levels/burg8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -33070,8 +33070,8 @@
   "name": "Beim Riesen",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg9_a.jpg",
-  "b": "levels/burg9_b.jpg",
+  "a": "levels/burg9_a.webp",
+  "b": "levels/burg9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -33618,8 +33618,8 @@
   "name": "Im Burggarten",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg10_a.jpg",
-  "b": "levels/burg10_b.jpg",
+  "a": "levels/burg10_a.webp",
+  "b": "levels/burg10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -33829,8 +33829,8 @@
   "name": "Auf dem hohen Turm",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg11_a.jpg",
-  "b": "levels/burg11_b.jpg",
+  "a": "levels/burg11_a.webp",
+  "b": "levels/burg11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -34486,8 +34486,8 @@
   "name": "Das Drachenfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/burg12_a.jpg",
-  "b": "levels/burg12_b.jpg",
+  "a": "levels/burg12_a.webp",
+  "b": "levels/burg12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -34668,8 +34668,8 @@
   "name": "Im Dino-Tal",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino1_a.jpg",
-  "b": "levels/dino1_b.jpg",
+  "a": "levels/dino1_a.webp",
+  "b": "levels/dino1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -35067,8 +35067,8 @@
   "name": "Das Dino-Nest",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino2_a.jpg",
-  "b": "levels/dino2_b.jpg",
+  "a": "levels/dino2_a.webp",
+  "b": "levels/dino2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -35652,8 +35652,8 @@
   "name": "Im Forscherlager",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino3_a.jpg",
-  "b": "levels/dino3_b.jpg",
+  "a": "levels/dino3_a.webp",
+  "b": "levels/dino3_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -36147,8 +36147,8 @@
   "name": "Am Wasserloch",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino4_a.jpg",
-  "b": "levels/dino4_b.jpg",
+  "a": "levels/dino4_a.webp",
+  "b": "levels/dino4_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -36580,8 +36580,8 @@
   "name": "Der Dino-Spielplatz",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino5_a.jpg",
-  "b": "levels/dino5_b.jpg",
+  "a": "levels/dino5_a.webp",
+  "b": "levels/dino5_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -36900,8 +36900,8 @@
   "name": "In der Höhle",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino6_a.jpg",
-  "b": "levels/dino6_b.jpg",
+  "a": "levels/dino6_a.webp",
+  "b": "levels/dino6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -37233,8 +37233,8 @@
   "name": "Am Vulkan",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino7_a.jpg",
-  "b": "levels/dino7_b.jpg",
+  "a": "levels/dino7_a.webp",
+  "b": "levels/dino7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -37783,8 +37783,8 @@
   "name": "Dino-Picknick",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino8_a.jpg",
-  "b": "levels/dino8_b.jpg",
+  "a": "levels/dino8_a.webp",
+  "b": "levels/dino8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -38073,8 +38073,8 @@
   "name": "Im Farnwald bei Nacht",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino9_a.jpg",
-  "b": "levels/dino9_b.jpg",
+  "a": "levels/dino9_a.webp",
+  "b": "levels/dino9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -38129,8 +38129,8 @@
   "name": "Matschbad",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino10_a.jpg",
-  "b": "levels/dino10_b.jpg",
+  "a": "levels/dino10_a.webp",
+  "b": "levels/dino10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -38280,8 +38280,8 @@
   "name": "Das Dino-Wettrennen",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino11_a.jpg",
-  "b": "levels/dino11_b.jpg",
+  "a": "levels/dino11_a.webp",
+  "b": "levels/dino11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -38336,8 +38336,8 @@
   "name": "Das Dino-Geburtstagsfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/dino12_a.jpg",
-  "b": "levels/dino12_b.jpg",
+  "a": "levels/dino12_a.webp",
+  "b": "levels/dino12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -38530,8 +38530,8 @@
   "name": "Im Piratenhafen",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat1_a.jpg",
-  "b": "levels/pirat1_b.jpg",
+  "a": "levels/pirat1_a.webp",
+  "b": "levels/pirat1_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -38579,8 +38579,8 @@
   "name": "Auf dem Piratenschiff",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat2_a.jpg",
-  "b": "levels/pirat2_b.jpg",
+  "a": "levels/pirat2_a.webp",
+  "b": "levels/pirat2_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -38898,8 +38898,8 @@
   "name": "In der Kapitänskajüte",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat3_a.jpg",
-  "b": "levels/pirat3_b.jpg",
+  "a": "levels/pirat3_a.webp",
+  "b": "levels/pirat3_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -39237,8 +39237,8 @@
   "name": "Der Inselstrand",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat4_a.jpg",
-  "b": "levels/pirat4_b.jpg",
+  "a": "levels/pirat4_a.webp",
+  "b": "levels/pirat4_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -39860,8 +39860,8 @@
   "name": "Die Piratenküche",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat6_a.jpg",
-  "b": "levels/pirat6_b.jpg",
+  "a": "levels/pirat6_a.webp",
+  "b": "levels/pirat6_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -40055,8 +40055,8 @@
   "name": "Die Schatzsuche",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat7_a.jpg",
-  "b": "levels/pirat7_b.jpg",
+  "a": "levels/pirat7_a.webp",
+  "b": "levels/pirat7_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -40458,8 +40458,8 @@
   "name": "Die Schatzhöhle",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat8_a.jpg",
-  "b": "levels/pirat8_b.jpg",
+  "a": "levels/pirat8_a.webp",
+  "b": "levels/pirat8_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -41077,8 +41077,8 @@
   "name": "Im Sturm",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat9_a.jpg",
-  "b": "levels/pirat9_b.jpg",
+  "a": "levels/pirat9_a.webp",
+  "b": "levels/pirat9_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -41985,8 +41985,8 @@
   "name": "Unter Deck",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat10_a.jpg",
-  "b": "levels/pirat10_b.jpg",
+  "a": "levels/pirat10_a.webp",
+  "b": "levels/pirat10_b.webp",
   "ages": [
    "mini",
    "kids"
@@ -42034,8 +42034,8 @@
   "name": "Der Piratenmarkt",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat11_a.jpg",
-  "b": "levels/pirat11_b.jpg",
+  "a": "levels/pirat11_a.webp",
+  "b": "levels/pirat11_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -42461,8 +42461,8 @@
   "name": "Das Piratenfest",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat12_a.jpg",
-  "b": "levels/pirat12_b.jpg",
+  "a": "levels/pirat12_a.webp",
+  "b": "levels/pirat12_b.webp",
   "ages": [
    "pro",
    "expert"
@@ -42783,8 +42783,8 @@
   "name": "Im Inseldschungel",
   "w": 1280,
   "h": 960,
-  "a": "levels/pirat5_a.jpg",
-  "b": "levels/pirat5_b.jpg",
+  "a": "levels/pirat5_a.webp",
+  "b": "levels/pirat5_b.webp",
   "ages": [
    "pro",
    "expert"

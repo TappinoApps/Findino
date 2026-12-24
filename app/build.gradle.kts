@@ -57,7 +57,7 @@ android {
 
     // The painted pictures are JPEGs and the voice clips MP3s: kept uncompressed so they can be opened directly.
     androidResources {
-        noCompress += listOf("jpg", "mp3")
+        noCompress += listOf("jpg", "webp", "mp3")
     }
 
     compileOptions {

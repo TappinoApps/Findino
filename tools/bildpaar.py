@@ -18,7 +18,7 @@ Bearbeitete Fassung (weglassen, dazufügen, austauschen):
   Weglassen 0.10; kleine Flecken werden entfernt, ausser bei "open": false, damit
   dünne Linien wie eine Drachenschnur mitkommen; Löcher werden gefüllt; mindestens
   "minPx" Pixel, Standard 120), weich eingeblendet. "op" ist "remove", "add" oder "swap".
-Ergebnis: app/src/main/assets/levels/<id>_a.jpg, <id>_b.jpg und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
+Ergebnis: app/src/main/assets/levels/<id>_a.webp, <id>_b.webp und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
 import json, os
 import numpy as np
@@ -181,9 +181,9 @@ for lv in cfg:
             print(f'⚠ {lv["id"]}: Unterschied «{d["text"]}» betrifft nur {n} Pixel'); continue
         diffs.append(treffer(ys + y0, xs + x0, W, H, d, d.get('op', 'color')))
         print(f'✓ {lv["id"]}: {d["text"]} ({n} Pixel)')
-    Image.fromarray((a * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_a.jpg', quality=86, optimize=True)
-    Image.fromarray((np.clip(b, 0, 1) * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_b.jpg', quality=86, optimize=True)
-    levels.append({'id': lv['id'], 'name': lv['name'], 'w': W, 'h': H, 'a': f'levels/{lv["id"]}_a.jpg', 'b': f'levels/{lv["id"]}_b.jpg', 'ages': lv.get('ages', []), 'diffs': diffs})
+    Image.fromarray((a * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_a.webp', 'WEBP', quality=82, method=6)
+    Image.fromarray((np.clip(b, 0, 1) * 255).round().astype(np.uint8)).save(f'{OUT}/{lv["id"]}_b.webp', 'WEBP', quality=82, method=6)
+    levels.append({'id': lv['id'], 'name': lv['name'], 'w': W, 'h': H, 'a': f'levels/{lv["id"]}_a.webp', 'b': f'levels/{lv["id"]}_b.webp', 'ages': lv.get('ages', []), 'diffs': diffs})
 
 old = []
 try:
