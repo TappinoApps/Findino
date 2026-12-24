@@ -16,14 +16,14 @@ adb shell settings put system user_rotation 0
 adb shell am start -W -n $P/.MainActivity; foto menu 8
 adb shell input swipe 540 1900 540 500 400; foto menu2 3
 adb shell am start -W -n $P/.StoryActivity; foto geschichte
-adb shell input swipe 540 2000 540 200 200; adb shell input swipe 540 2000 540 200 200; adb shell input swipe 540 2000 540 200 200; foto geschichte2 3
-spiel hoch_winter1 pair winter1
+for i in 1 2 3 4 5 6; do adb shell input swipe 540 2000 540 200 200; done; foto geschichte2 3
+spiel hoch_stadt1 pair stadt1
 adb shell settings put system user_rotation 1
-spiel winter4 pair winter4
-spiel wolk15 pair wolk15
-spiel stern5 pair stern5
-spiel meer13 pair meer13
-spiel kapitel28 story winter1 27
+spiel stadt4 pair stadt4
+spiel stadt9 pair stadt9
+spiel stadt12 pair stadt12
+spiel stadt6 pair stadt6
+spiel kapitel37 story stadt1 36
 
 adb logcat -d -s AndroidRuntime:E > fotos/abstuerze.txt
 ! grep -q "FATAL" fotos/abstuerze.txt
