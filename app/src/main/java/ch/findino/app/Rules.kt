@@ -97,6 +97,7 @@ object Rules {
         StoryPart("Fips und die goldene Glocke", "Wer hat die Winterglocke mitgenommen?"),
         StoryPart("Fips und die verlorenen Briefe", "Wo sind die Einladungen zum Stadtfest?"),
         StoryPart("Fips und der kleine Drache", "Wer findet das verlorene Drachenfeuer?"),
+        StoryPart("Fips und das Dino-Ei", "Wem gehört das Ei im Nest?"),
     )
 
     /** The place names and colours of the story map. */
@@ -104,10 +105,10 @@ object Rules {
         "farm" to ("Bauernhof" to rgb("#2fae62")), "sea" to ("Unterwasser" to rgb("#1e8fd0")), "space" to ("Weltraum" to rgb("#6d4bd8")),
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
-        "castle" to ("Märchenland" to rgb("#a03a8f")),
+        "castle" to ("Märchenland" to rgb("#a03a8f")), "dino" to ("Dinoland" to rgb("#5c7a1f")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -117,6 +118,7 @@ object Rules {
         id.startsWith("winter") -> "Winterwelt"
         id.startsWith("stadt") -> "Stadt"
         id.startsWith("burg") -> "Märchenland"
+        id.startsWith("dino") -> "Dinoland"
         else -> "Bauernhof & Alpen"
     }
 
@@ -295,6 +297,34 @@ object Rules {
         Chapter("burg12", "castle", "Das Drachenfest",
             "Heute ist das grosse Drachenfest. Fauch zündet alle Kerzen auf der Torte an. Findest du die letzten Unterschiede?",
             "Fauch strahlt: Ohne euch hätte ich es nie geschafft! Alle essen Torte, und niemand muss mehr niesen. Und du bekommst einen ganz besonderen Sticker!", 6),
+        // Teil 7: Fips und das Dino-Ei
+        Chapter("dino1", "dino", "Das Dino-Tal",
+            "Hinter einem Wasserfall entdecken Fips und Wusel ein geheimes Tal. Hier leben noch Dinosaurier! Und da liegt ein Ei ganz allein im Nest. Findest du die Unterschiede?",
+            "Das Ei wackelt! Fips sagt: Wir müssen seine Mama finden, bevor es schlüpft.", 7),
+        Chapter("dino3", "dino", "Im Forscherlager",
+            "Im Forscherlager hängt eine Karte vom ganzen Tal. Aber irgendjemand hat hier Unordnung gemacht. Was ist anders?",
+            "Auf der Karte ist ein Nest eingezeichnet, weit hinten beim Vulkan. Wusel trägt das Ei ganz vorsichtig.", 7),
+        Chapter("dino4", "dino", "Am Wasserloch",
+            "Am Wasserloch trinken die Dinosaurier. Vielleicht kennt jemand das Ei. Findest du die Unterschiede?",
+            "Der Dino mit den drei Hörnern schüttelt den Kopf: Mein Ei ist das nicht. Fragt doch die Langhälse!", 7),
+        Chapter("dino5", "dino", "Der Dino-Spielplatz",
+            "Auf dem Spielplatz rutschen die kleinen Dinos den langen Hals hinunter. Hui! Was hat sich hier verändert?",
+            "Der Langhals schaut über alle Bäume und sagt: Eine Dino-Mama sucht etwas, dort drüben im Farnwald!", 7),
+        Chapter("dino9", "dino", "Im Farnwald",
+            "Im Farnwald ist es schon dunkel. Die Pilze leuchten, und irgendwo knackt es. Findest du die Unterschiede?",
+            "Knack! Das war das Ei. Ein kleiner Riss ist schon zu sehen. Jetzt aber schnell!", 7),
+        Chapter("dino6", "dino", "In der Höhle",
+            "Fips und Wusel ruhen sich in einer Höhle aus. An der Wand sind alte Bilder. Was ist hier anders?",
+            "Ein Bild an der Wand zeigt eine Dino-Mama mit einem Nest am Vulkan. Dort müssen sie hin!", 7),
+        Chapter("dino7", "dino", "Am Vulkan",
+            "Der Vulkan brummt leise, aber er schläft nur. Hier muss das Nest sein. Findest du die Unterschiede?",
+            "Da kommt die Dino-Mama gelaufen! Sie hat ihr Ei überall gesucht. Der Wind hatte es fortgerollt.", 7),
+        Chapter("dino2", "dino", "Das Baby schlüpft",
+            "Knack, knack, knack! Das Ei geht auf, und ein kleiner Kopf schaut heraus. Findest du die Unterschiede?",
+            "Das Dino-Baby sagt sein erstes Wort: Fips! Alle lachen, und die Mama gibt Fips einen dicken Kuss.", 7),
+        Chapter("dino12", "dino", "Das Geburtstagsfest",
+            "Heute hat das Dino-Baby Geburtstag, seinen allerersten! Findest du die letzten Unterschiede?",
+            "Das Dino-Baby pustet die Kerze aus, und alle singen dazu. Fips und Wusel dürfen immer wiederkommen. Und du bekommst einen ganz besonderen Sticker!", 7),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

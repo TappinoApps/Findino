@@ -17,13 +17,13 @@ adb shell am start -W -n $P/.MainActivity; foto menu 8
 adb shell input swipe 540 1900 540 500 400; foto menu2 3
 adb shell am start -W -n $P/.StoryActivity; foto geschichte
 for i in 1 2 3 4 5 6 7 8; do adb shell input swipe 540 2000 540 200 200; done; foto geschichte2 3
-spiel hoch_burg1 pair burg1
+spiel hoch_dino1 pair dino1
 adb shell settings put system user_rotation 1
-spiel burg3 pair burg3
-spiel burg6 pair burg6
-spiel burg12 pair burg12
-spiel burg9 pair burg9
-spiel kapitel46 story burg1 45
+spiel dino3 pair dino3
+spiel dino6 pair dino6
+spiel dino12 pair dino12
+spiel dino9 pair dino9
+spiel kapitel55 story dino1 54
 
 adb logcat -d -s AndroidRuntime:E > fotos/abstuerze.txt
 ! grep -q "FATAL" fotos/abstuerze.txt

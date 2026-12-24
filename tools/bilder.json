@@ -17416,5 +17416,931 @@
   ],
   "file": "tools/quelle/burg12.png",
   "edit": "tools/quelle/burg12_edit.png"
+ },
+ {
+  "id": "dino1",
+  "name": "Im Dino-Tal",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     975,
+     651,
+     1201,
+     875
+    ],
+    "patch": true,
+    "text": "Das Dino-Ei fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     304,
+     49,
+     632,
+     277
+    ],
+    "patch": true,
+    "text": "Der Flugsaurier fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     0,
+     31,
+     355,
+     568
+    ],
+    "patch": true,
+    "text": "Die Palme fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     696,
+     752,
+     894,
+     918
+    ],
+    "patch": true,
+    "text": "Die Blume ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     217,
+     519,
+     365,
+     611
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino1.png",
+  "edit": "tools/quelle/dino1_edit.png"
+ },
+ {
+  "id": "dino2",
+  "name": "Das Dino-Nest",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     698,
+     616,
+     1068,
+     949
+    ],
+    "patch": true,
+    "text": "Der Korb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     668,
+     87,
+     863,
+     236
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     101,
+     389,
+     292,
+     556
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt der Eidechse.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     745,
+     229,
+     1239,
+     729
+    ],
+    "patch": true,
+    "text": "Die Dino-Mama ist lila.",
+    "op": "color"
+   },
+   {
+    "box": [
+     254,
+     599,
+     382,
+     679
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino2.png",
+  "edit": "tools/quelle/dino2_edit.png"
+ },
+ {
+  "id": "dino3",
+  "name": "Im Forscherlager",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     923,
+     371,
+     1068,
+     589
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     979,
+     541,
+     1195,
+     875
+    ],
+    "patch": true,
+    "text": "Die Schaufel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     730,
+     788,
+     951,
+     941
+    ],
+    "patch": true,
+    "text": "Das Fernglas fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     933,
+     46,
+     1157,
+     303
+    ],
+    "patch": true,
+    "text": "Der Hut fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1040,
+     250,
+     1197,
+     407
+    ],
+    "patch": true,
+    "text": "Ein Hase statt dem Dino.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     48,
+     233,
+     516,
+     554
+    ],
+    "patch": true,
+    "text": "Das Zelt ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     263,
+     595,
+     396,
+     679
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino3.png",
+  "edit": "tools/quelle/dino3_edit.png"
+ },
+ {
+  "id": "dino4",
+  "name": "Am Wasserloch",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     304,
+     69,
+     548,
+     307
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     158,
+     277,
+     379,
+     520
+    ],
+    "patch": true,
+    "text": "Der Pilz fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     770,
+     673,
+     1214,
+     934
+    ],
+    "patch": true,
+    "text": "Ein Krebs statt der Schildkröte.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     351,
+     240,
+     802,
+     592
+    ],
+    "patch": true,
+    "text": "Der Dino ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     214,
+     528,
+     363,
+     623
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino4.png",
+  "edit": "tools/quelle/dino4_edit.png"
+ },
+ {
+  "id": "dino5",
+  "name": "Der Dino-Spielplatz",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     949,
+     788,
+     1102,
+     944
+    ],
+    "patch": true,
+    "text": "Der Ball fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     842,
+     744,
+     962,
+     905
+    ],
+    "patch": true,
+    "text": "Die Trinkflasche fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     820,
+     20,
+     1220,
+     314
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     83,
+     91,
+     237,
+     212
+    ],
+    "patch": true,
+    "text": "Das Vogelnest fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     507,
+     134,
+     1063,
+     553
+    ],
+    "patch": true,
+    "text": "Der Langhals ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     178,
+     624,
+     295,
+     698
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino5.png",
+  "edit": "tools/quelle/dino5_edit.png"
+ },
+ {
+  "id": "dino6",
+  "name": "In der Höhle",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     250,
+     516,
+     407,
+     630
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     10,
+     382,
+     292,
+     698
+    ],
+    "patch": true,
+    "text": "Der Tontopf fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     768,
+     115,
+     1148,
+     335
+    ],
+    "patch": true,
+    "text": "Die Fledermaus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     928,
+     664,
+     1261,
+     912
+    ],
+    "patch": true,
+    "text": "Die Farbschale fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     835,
+     539,
+     1109,
+     706
+    ],
+    "patch": true,
+    "text": "Der Dino ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino6.png",
+  "edit": "tools/quelle/dino6_edit.png"
+ },
+ {
+  "id": "dino7",
+  "name": "Am Vulkan",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     936,
+     679,
+     1246,
+     957
+    ],
+    "patch": true,
+    "text": "Die Obstkiste fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     875,
+     9,
+     1050,
+     243
+    ],
+    "patch": true,
+    "text": "Der Heissluftballon fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     64,
+     205,
+     239,
+     491
+    ],
+    "patch": true,
+    "text": "Der Wegweiser fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     777,
+     702,
+     949,
+     887
+    ],
+    "patch": true,
+    "text": "Der Kristall ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     849,
+     449,
+     1256,
+     681
+    ],
+    "patch": true,
+    "text": "Der Dino ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     231,
+     557,
+     358,
+     642
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino7.png",
+  "edit": "tools/quelle/dino7_edit.png"
+ },
+ {
+  "id": "dino8",
+  "name": "Dino-Picknick",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     834,
+     393,
+     1024,
+     532
+    ],
+    "patch": true,
+    "text": "Der Dino isst Kuchen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     654,
+     325,
+     868,
+     565
+    ],
+    "patch": true,
+    "text": "Der Krug fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     503,
+     403,
+     754,
+     632
+    ],
+    "patch": true,
+    "text": "Ein Kuchen statt der Melone.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     925,
+     680,
+     1159,
+     873
+    ],
+    "patch": true,
+    "text": "Der Käfer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     835,
+     238,
+     1249,
+     689
+    ],
+    "patch": true,
+    "text": "Der Dino ist orange.",
+    "op": "color"
+   },
+   {
+    "box": [
+     250,
+     504,
+     418,
+     609
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/dino8.png",
+  "edit": "tools/quelle/dino8_edit.png"
+ },
+ {
+  "id": "dino9",
+  "name": "Im Farnwald bei Nacht",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     349,
+     589,
+     453,
+     659
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     374,
+     114,
+     545,
+     295
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1009,
+     82,
+     1160,
+     265
+    ],
+    "patch": true,
+    "text": "Die Eule fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     739,
+     709,
+     905,
+     869
+    ],
+    "patch": true,
+    "text": "Die Pilze sind rosa.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1006,
+     685,
+     1160,
+     844
+    ],
+    "patch": true,
+    "text": "Eine Maus statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     64,
+     698,
+     270,
+     922
+    ],
+    "patch": true,
+    "text": "Der Rucksack fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/dino9.png",
+  "edit": "tools/quelle/dino9_edit.png"
+ },
+ {
+  "id": "dino10",
+  "name": "Matschbad",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     157,
+     591,
+     316,
+     687
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     179,
+     399,
+     442,
+     621
+    ],
+    "patch": true,
+    "text": "Der Eimer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1111,
+     285,
+     1252,
+     484
+    ],
+    "patch": true,
+    "text": "Das Handtuch ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     854,
+     637,
+     1068,
+     842
+    ],
+    "patch": true,
+    "text": "Ein Boot statt der Ente.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     136,
+     58,
+     588,
+     335
+    ],
+    "patch": true,
+    "text": "Der Flugsaurier fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/dino10.png",
+  "edit": "tools/quelle/dino10_edit.png"
+ },
+ {
+  "id": "dino11",
+  "name": "Das Dino-Wettrennen",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1019,
+     54,
+     1145,
+     168
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     211,
+     544,
+     353,
+     631
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     808,
+     723,
+     937,
+     945
+    ],
+    "patch": true,
+    "text": "Die Wasserflasche fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     652,
+     469,
+     846,
+     647
+    ],
+    "patch": true,
+    "text": "Der gelbe Dino ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1108,
+     156,
+     1277,
+     428
+    ],
+    "patch": true,
+    "text": "Der Kaktus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1001,
+     595,
+     1227,
+     866
+    ],
+    "patch": true,
+    "text": "Der Pokal fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/dino11.png",
+  "edit": "tools/quelle/dino11_edit.png"
+ },
+ {
+  "id": "dino12",
+  "name": "Das Dino-Geburtstagsfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     715,
+     282,
+     782,
+     370
+    ],
+    "patch": true,
+    "text": "Der Partyhut ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     213,
+     549,
+     346,
+     631
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     768,
+     700,
+     946,
+     913
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt der Maus.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1060,
+     253,
+     1225,
+     559
+    ],
+    "patch": true,
+    "text": "Die Fackel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     912,
+     47,
+     1128,
+     258
+    ],
+    "patch": true,
+    "text": "Die Luftballons sind gelb.",
+    "op": "color"
+   },
+   {
+    "box": [
+     975,
+     689,
+     1244,
+     954
+    ],
+    "patch": true,
+    "text": "Das Geschenk fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/dino12.png",
+  "edit": "tools/quelle/dino12_edit.png"
  }
 ]
