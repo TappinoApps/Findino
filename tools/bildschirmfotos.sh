@@ -6,6 +6,7 @@ adb root; sleep 3; adb wait-for-device
 adb install -r Findino.apk
 adb shell settings put system accelerometer_rotation 0
 adb shell settings put global window_animation_scale 0
+adb shell settings put secure immersive_mode_confirmations confirmed
 adb logcat -c
 
 foto() { sleep "${2:-6}"; adb exec-out screencap -p > "fotos/$1.png"; }

@@ -4,11 +4,14 @@ import android.content.Intent
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
+import android.text.Layout
 import android.view.Gravity
+import android.view.View
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import java.util.Locale
 
 /** Fips' stories (Rules.PARTS), chapters played one after the other; a part opens when the one before is finished. */
 class StoryActivity : Screen() {
@@ -84,12 +87,18 @@ class StoryActivity : Screen() {
                     setPadding(dp(18), dp(14), dp(22), dp(22))
                 }
                 band.addView(heading(name, 24f).apply { setTextColor(Color.WHITE) }, lp(MATCH, WRAP).apply { bottomMargin = dp(10) })
-                val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-                while (i <= range.last && Rules.STORY[i].world == key) {
-                    row.addView(station(i, Rules.STORY[i], color, done), lp(0, WRAP, 1f).apply { if (row.childCount > 0) leftMargin = dp(12) })
-                    i++
+                // At most three chapters side by side on a phone, so that their titles stay readable.
+                val cols = if (resources.configuration.screenWidthDp < 560) 3 else 5
+                val first = i
+                while (i <= range.last && Rules.STORY[i].world == key) i++
+                (first until i).chunked(cols).forEachIndexed { r, line ->
+                    val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+                    for (k in 0 until if (i - first > cols) cols else line.size) {
+                        val cell = line.getOrNull(k)?.let { station(it, Rules.STORY[it], color, done) } ?: View(this)
+                        row.addView(cell, lp(0, WRAP, 1f).apply { if (k > 0) leftMargin = dp(12) })
+                    }
+                    band.addView(row, lp(MATCH, WRAP).apply { if (r > 0) topMargin = dp(12) })
                 }
-                band.addView(row, lp(MATCH, WRAP))
                 chapters.addView(band, lp(MATCH, WRAP).apply { topMargin = dp(14) })
             }
         }
@@ -117,7 +126,11 @@ class StoryActivity : Screen() {
                 }
             }
             addView(num, lp(dp(42), dp(42)))
-            addView(text(c.title, 15f, Look.BOLD, rgb("#2a1a0a")).apply { gravity = Gravity.CENTER }, lp(MATCH, WRAP).apply { topMargin = dp(4) })
+            addView(text(c.title, 15f, Look.BOLD, rgb("#2a1a0a")).apply {
+                gravity = Gravity.CENTER
+                textLocale = Locale.GERMAN
+                hyphenationFrequency = Layout.HYPHENATION_FREQUENCY_FULL
+            }, lp(MATCH, WRAP).apply { topMargin = dp(4) })
             if (i > done) enabledLook(false) else setOnClickListener { intro(i) }
         }
     }
