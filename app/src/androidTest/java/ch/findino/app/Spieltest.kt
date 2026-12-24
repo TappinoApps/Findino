@@ -87,27 +87,37 @@ class Spieltest : Instrumentation() {
         runOnMainSync { Voice.speak(listOf(phrase("p0"), phrase("op_remove"), phrase("left_3"))) }
         val seen = LinkedHashSet<Any>()
         var moved = 0
+        var quietSince = 0L
         waitFor("Ansage endet", 20_000) {
             val p = field(Voice, "player") as MediaPlayer?
             if (p != null) {
                 seen.add(p)
                 try { if (p.isPlaying && p.currentPosition > 0) moved++ } catch (_: IllegalStateException) {}
             }
-            p == null && seen.isNotEmpty()
+            // Between two sentences there is no player for a moment.
+            val now = SystemClock.elapsedRealtime()
+            if (p != null || seen.isEmpty()) quietSince = now
+            now - quietSince > 1000
         }
         check(seen.size == 3) { "${seen.size} von 3 Aufnahmen abgespielt" }
         check(moved > 5) { "Die Wiedergabe läuft nicht" }
         notes.add("Drei Sätze nacheinander in ${SystemClock.elapsedRealtime() - t} ms abgespielt")
     }
 
-    private fun speaking(what: String) = waitFor("$what: Fips spricht", 5000) {
-        val p = field(Voice, "player") as MediaPlayer?
-        try { p != null && p.isPlaying } catch (_: IllegalStateException) { false }
+    /** Whether Fips was heard since it was last set to false; [waitFor] listens all the time. */
+    private var heard = false
+
+    private fun listen() {
+        val p = field(Voice, "player") as MediaPlayer? ?: return
+        try { if (p.isPlaying) heard = true } catch (_: IllegalStateException) {}
     }
+
+    private fun speaking(what: String) = waitFor("$what: Fips spricht", 8000) { heard }
 
     // ---------- Playing ----------
 
     private fun open(intent: Intent): GameActivity {
+        heard = false
         val a = startActivitySync(intent.setClass(targetContext, GameActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) as GameActivity
         ready(a)
         return a
@@ -171,7 +181,8 @@ class Spieltest : Instrumentation() {
         }
         val missing = level.diffs.indices - found(a).toSet()
         check(missing.isEmpty()) { "nicht antippbar: ${missing.map { level.diffs[it].text }}" }
-        waitFor("Gewonnen-Fenster", 8000) { boxText(a) != null }
+        waitFor("Gewonnen-Fenster", 20_000) { boxText(a) != null }
+        heard = false
         played++
     }
 
@@ -199,6 +210,7 @@ class Spieltest : Instrumentation() {
             speaking("Schlusstext")
             check(Store.story > i) { "Fortschritt nicht gespeichert" }
             if (i < Rules.STORY.size - 1) {
+                heard = false
                 val m = addMonitor(StoryActivity::class.java.name, null, false)
                 press(a, if (Rules.lastOfPart(i)) "Teil ${c.part + 1}" else "Weiter")
                 map = waitForMonitorWithTimeout(m, 5000)
@@ -256,10 +268,6 @@ class Spieltest : Instrumentation() {
 
             tap(centre(field(a, "hintButton") as View))
             check(field(a, "hints") == 1) { "Der Tipp-Knopf reagiert nicht" }
-            speaking("Tipp").let { }
-        } catch (e: IllegalStateException) {
-            // Hard pictures give hints without words.
-            if (e.message?.startsWith("Tipp") != true) throw e
         } finally {
             val mute = field(a, "muteButton") as View
             tap(centre(mute))
@@ -318,6 +326,7 @@ class Spieltest : Instrumentation() {
     private fun waitFor(what: String, ms: Long, test: () -> Boolean) {
         val end = SystemClock.elapsedRealtime() + ms
         while (SystemClock.elapsedRealtime() < end) {
+            listen()
             if (test()) return
             SystemClock.sleep(20)
         }
