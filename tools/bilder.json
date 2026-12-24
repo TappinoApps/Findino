@@ -13709,5 +13709,814 @@
   ],
   "file": "tools/quelle/all25.png",
   "edit": "tools/quelle/all25_edit.png"
+ },
+ {
+  "id": "stern4",
+  "name": "Mondspielplatz",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     820,
+     648,
+     994,
+     825
+    ],
+    "patch": true,
+    "text": "Der Eimer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     665,
+     437,
+     1019,
+     661
+    ],
+    "patch": true,
+    "text": "Das Trampolin fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     492,
+     63,
+     664,
+     180
+    ],
+    "patch": true,
+    "text": "Ein Komet am Himmel.",
+    "op": "add"
+   },
+   {
+    "box": [
+     986,
+     505,
+     1189,
+     661
+    ],
+    "patch": true,
+    "text": "Eine Katze statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     198,
+     555,
+     353,
+     649
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     555,
+     155,
+     751,
+     482
+    ],
+    "patch": true,
+    "text": "Die Rakete ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stern4.png",
+  "edit": "tools/quelle/stern4_edit.png"
+ },
+ {
+  "id": "stern5",
+  "name": "Planetenzirkus",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     926,
+     554,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Das Popcorn fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     781,
+     733,
+     951,
+     941
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1085,
+     187,
+     1245,
+     558
+    ],
+    "patch": true,
+    "text": "Die Leiter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     668,
+     582,
+     805,
+     738
+    ],
+    "patch": true,
+    "text": "Ein Roller statt dem Einrad.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     418,
+     408,
+     552,
+     512
+    ],
+    "patch": true,
+    "text": "Sterne statt Bälle.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     143,
+     613,
+     322,
+     714
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     675,
+     84,
+     1081,
+     554
+    ],
+    "patch": true,
+    "text": "Das Zirkuszelt ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stern5.png",
+  "edit": "tools/quelle/stern5_edit.png"
+ },
+ {
+  "id": "stern6",
+  "name": "Raumstation",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     762,
+     428,
+     1001,
+     702
+    ],
+    "patch": true,
+    "text": "Eine Puppe statt dem Teddy.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     976,
+     570,
+     1275,
+     797
+    ],
+    "patch": true,
+    "text": "Der Werkzeugkasten fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     547,
+     387,
+     724,
+     550
+    ],
+    "patch": true,
+    "text": "Ein Apfel statt der Banane.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     269,
+     542,
+     465,
+     663
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1046,
+     322,
+     1223,
+     499
+    ],
+    "patch": true,
+    "text": "Der Helm ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stern6.png",
+  "edit": "tools/quelle/stern6_edit.png"
+ },
+ {
+  "id": "stern7",
+  "name": "Sternschnuppennacht",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     891,
+     129,
+     1236,
+     608
+    ],
+    "patch": true,
+    "text": "Ein Baumhaus statt dem Zelt.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     479,
+     677,
+     718,
+     832
+    ],
+    "patch": true,
+    "text": "Die Decke ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     696,
+     762,
+     844,
+     871
+    ],
+    "patch": true,
+    "text": "Ein Hase statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     460,
+     251,
+     530,
+     295
+    ],
+    "patch": true,
+    "text": "Der Vogel hat eine Brille.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     140,
+     672,
+     298,
+     763
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/stern7.png",
+  "edit": "tools/quelle/stern7_edit.png"
+ },
+ {
+  "id": "stern8",
+  "name": "Weltraumgarten",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     30,
+     141,
+     329,
+     461
+    ],
+    "patch": true,
+    "text": "Die Pilze sind lila.",
+    "op": "color"
+   },
+   {
+    "box": [
+     239,
+     574,
+     424,
+     691
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     403,
+     236,
+     488,
+     329
+    ],
+    "patch": true,
+    "text": "Ein Schmetterling mehr.",
+    "op": "add"
+   },
+   {
+    "box": [
+     598,
+     328,
+     862,
+     572
+    ],
+    "patch": true,
+    "text": "Ein Schlauch statt der Giesskanne.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     730,
+     520,
+     910,
+     770
+    ],
+    "patch": true,
+    "text": "Der Gartenzwerg fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     880,
+     570,
+     1140,
+     840
+    ],
+    "patch": true,
+    "text": "Die Schubkarre fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/stern8.png",
+  "edit": "tools/quelle/stern8_edit.png"
+ },
+ {
+  "id": "wolk11",
+  "name": "Wolkenbäckerei",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     830,
+     554,
+     1070,
+     806
+    ],
+    "patch": true,
+    "text": "Der Mehlsack fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     633,
+     475,
+     800,
+     609
+    ],
+    "patch": true,
+    "text": "Die Waage fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     568,
+     403,
+     696,
+     519
+    ],
+    "patch": true,
+    "text": "Kerzen auf dem Kuchen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     916,
+     312,
+     1230,
+     605
+    ],
+    "patch": true,
+    "text": "Der Ofen ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1027,
+     124,
+     1120,
+     245
+    ],
+    "patch": true,
+    "text": "Der Kamin ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     201,
+     528,
+     345,
+     610
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk11.png",
+  "edit": "tools/quelle/wolk11_edit.png"
+ },
+ {
+  "id": "wolk12",
+  "name": "Wolkenschiff",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     830,
+     273,
+     927,
+     351
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     773,
+     610,
+     882,
+     794
+    ],
+    "patch": true,
+    "text": "Ein Rettungsring statt dem Anker.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1007,
+     732,
+     1240,
+     932
+    ],
+    "patch": true,
+    "text": "Eine Möwe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     39,
+     179,
+     266,
+     348
+    ],
+    "patch": true,
+    "text": "Ein Wolkenwal mehr.",
+    "op": "add"
+   },
+   {
+    "box": [
+     348,
+     283,
+     512,
+     451
+    ],
+    "patch": true,
+    "text": "Eine Taube statt dem Papagei.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     538,
+     623,
+     660,
+     757
+    ],
+    "patch": true,
+    "text": "Ein Korb statt der Kiste.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     169,
+     666,
+     270,
+     734
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     259,
+     121,
+     1153,
+     545
+    ],
+    "patch": true,
+    "text": "Die Segel sind gelb.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk12.png",
+  "edit": "tools/quelle/wolk12_edit.png"
+ },
+ {
+  "id": "wolk13",
+  "name": "Regenbogenrutsche",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     890,
+     643,
+     1233,
+     911
+    ],
+    "patch": true,
+    "text": "Ein Ballon statt der Kissen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     762,
+     41,
+     992,
+     300
+    ],
+    "patch": true,
+    "text": "Der Ballon ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     631,
+     349,
+     857,
+     575
+    ],
+    "patch": true,
+    "text": "Ein Pinguin statt dem Bär.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     202,
+     23,
+     542,
+     312
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     176,
+     532,
+     319,
+     619
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/wolk13.png",
+  "edit": "tools/quelle/wolk13_edit.png"
+ },
+ {
+  "id": "wolk14",
+  "name": "Wolkenschule",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     639,
+     279,
+     760,
+     490
+    ],
+    "patch": true,
+    "text": "Der Globus fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1002,
+     361,
+     1102,
+     478
+    ],
+    "patch": true,
+    "text": "Die Glocke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1048,
+     450,
+     1242,
+     638
+    ],
+    "patch": true,
+    "text": "Der Regenschirm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     895,
+     407,
+     981,
+     488
+    ],
+    "patch": true,
+    "text": "Ein Apfel auf dem Pult.",
+    "op": "add"
+   },
+   {
+    "box": [
+     289,
+     281,
+     390,
+     394
+    ],
+    "patch": true,
+    "text": "Ein Sonnenbild statt der Uhr.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     813,
+     712,
+     927,
+     845
+    ],
+    "patch": true,
+    "text": "Ein Korb statt dem Schulranzen.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     163,
+     589,
+     267,
+     663
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     808,
+     128,
+     1082,
+     312
+    ],
+    "patch": true,
+    "text": "Die Tafel ist blau.",
+    "op": "color",
+    "thr": 0.03
+   }
+  ],
+  "file": "tools/quelle/wolk14.png",
+  "edit": "tools/quelle/wolk14_edit.png"
+ },
+ {
+  "id": "wolk15",
+  "name": "Wolkenkonzert",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     170,
+     559,
+     299,
+     640
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     394,
+     495,
+     597,
+     654
+    ],
+    "patch": true,
+    "text": "Eine Trompete statt der Trommel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     168,
+     0,
+     1112,
+     572
+    ],
+    "patch": true,
+    "text": "Die Vorhänge sind blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     545,
+     0,
+     720,
+     265
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     798,
+     338,
+     1002,
+     572
+    ],
+    "patch": true,
+    "text": "Eine Gitarre statt der Geige.",
+    "op": "swap"
+   }
+  ],
+  "file": "tools/quelle/wolk15.png",
+  "edit": "tools/quelle/wolk15_edit.png"
  }
 ]
