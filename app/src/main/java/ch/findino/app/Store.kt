@@ -28,7 +28,30 @@ object Store {
     val seen = HashSet<String>()
     /** Painted pictures solved in any mode, for the album. */
     val solved = HashSet<String>()
-    var story = 0
+    /** Finished story chapters (indices in Rules.STORY) and the part played last. */
+    val chapters = HashSet<Int>()
+    var part = 1
+
+    /** The first chapter of [part] not finished yet, or null when the part is complete. */
+    fun nextIn(part: Int): Int? = Rules.partRange(part).firstOrNull { it !in chapters }
+
+    private fun firstUnfinished(): Int? = Rules.STORY.indices.firstOrNull { it !in chapters }
+
+    /** Within a part the chapters open one after the other; finished ones stay open. */
+    fun isOpen(i: Int) = i in chapters || i == if (Rules.FREE_STORIES) nextIn(Rules.STORY[i].part) else firstUnfinished()
+
+    /** Where the story goes on: in the part played last, otherwise in the first part that is not complete. */
+    fun nextChapter(): Int? = (if (Rules.FREE_STORIES) nextIn(part) else null) ?: firstUnfinished()
+
+    fun finishChapter(i: Int) {
+        chapters.add(i)
+        part = Rules.STORY[i].part
+    }
+
+    fun resetStory() {
+        chapters.clear()
+        part = 1
+    }
 
     fun isSolved(id: String) = id in solved || (stars[id] ?: 0) > 0
 
@@ -61,7 +84,12 @@ object Store {
             j.optJSONArray("solved")?.let { a -> for (i in 0 until a.length()) solved.add(a.getString(i)) }
             best.clear()
             j.optJSONObject("best")?.let { b -> b.keys().forEach { best[it] = b.getLong(it) } }
-            story = j.optInt("story", 0)
+            chapters.clear()
+            val a = j.optJSONArray("chapters")
+            if (a != null) for (i in 0 until a.length()) chapters.add(a.getInt(i))
+            else chapters.addAll(0 until j.optInt("story", 0)) // up to test-65 only the number of finished chapters was stored
+            chapters.retainAll { it in Rules.STORY.indices }
+            part = j.optInt("part", chapters.maxOrNull()?.let { Rules.STORY[it].part } ?: 1)
             j.optJSONObject("set")?.let { s ->
                 voice = s.optBoolean("voice", true)
                 hintDelay = s.optInt("hintDelay", 0).coerceAtLeast(0)
@@ -87,7 +115,8 @@ object Store {
             .put("stars", JSONObject().apply { stars.forEach { (k, v) -> put(k, v) } })
             .put("seen", JSONArray().apply { seen.forEach { put(it) } })
             .put("solved", JSONArray().apply { solved.forEach { put(it) } })
-            .put("story", story)
+            .put("chapters", JSONArray().apply { chapters.forEach { put(it) } })
+            .put("part", part)
             .put("set", JSONObject().put("voice", voice).put("hintDelay", hintDelay).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))
             .put("day", JSONObject().put("d", dayDate).put("n", dayCount).put("u", dayUnlocked))
         appContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, j.toString()).apply()

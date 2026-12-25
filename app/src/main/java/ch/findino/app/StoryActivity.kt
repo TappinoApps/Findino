@@ -13,9 +13,10 @@ import android.widget.ScrollView
 import android.widget.TextView
 import java.util.Locale
 
-/** Fips' stories (Rules.PARTS), chapters played one after the other; a part opens when the one before is finished. */
+/** Fips' stories (Rules.PARTS), each free to choose (Rules.FREE_STORIES); within a part the chapters are played one after the other. */
 class StoryActivity : Screen() {
     private lateinit var chapters: LinearLayout
+    private lateinit var scroller: ScrollView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -32,11 +33,12 @@ class StoryActivity : Screen() {
         column.addView(bar, lp(MATCH, WRAP))
         chapters = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         column.addView(chapters, lp(MATCH, WRAP).apply { topMargin = dp(6) })
-        setContentView(ScrollView(this).apply {
+        scroller = ScrollView(this).apply {
             fitsSystemWindows = true
             isFillViewport = true
             addView(FrameLayout(context).apply { addView(column, FrameLayout.LayoutParams(MATCH, WRAP, Gravity.CENTER_HORIZONTAL)) })
-        })
+        }
+        setContentView(scroller)
         if (savedInstanceState == null) showIntent(intent)
     }
 
@@ -66,14 +68,19 @@ class StoryActivity : Screen() {
 
     private fun render() {
         chapters.removeAllViews()
-        val done = minOf(Store.story, Rules.STORY.size)
         Rules.PARTS.forEachIndexed { pi, part ->
             val range = Rules.partRange(pi + 1)
             if (range.first < 0) return@forEachIndexed
-            chapters.addView(heading("Teil ${pi + 1}: ${part.title}", 26f), lp(MATCH, WRAP).apply { topMargin = dp(if (pi == 0) 6 else 26) })
-            if (range.first > done) {
-                chapters.addView(text("Spiel zuerst Teil $pi zu Ende, dann geht es hier weiter.", 16f), lp(MATCH, WRAP).apply { topMargin = dp(4) })
-            }
+            val title = heading("Teil ${pi + 1}: ${part.title}", 26f)
+            // The map opens at the part played last.
+            if (pi > 0 && pi + 1 == Store.part) title.addOnLayoutChangeListener(object : View.OnLayoutChangeListener {
+                override fun onLayoutChange(v: View, l: Int, t: Int, r: Int, b: Int, ol: Int, ot: Int, or: Int, ob: Int) {
+                    v.removeOnLayoutChangeListener(this)
+                    scroller.post { scroller.scrollTo(0, chapters.top + v.top - dp(10)) }
+                }
+            })
+            chapters.addView(title, lp(MATCH, WRAP).apply { topMargin = dp(if (pi == 0) 6 else 26) })
+            chapters.addView(text(if (Rules.FREE_STORIES || range.first in Store.chapters || Store.isOpen(range.first)) part.teaser else "Spiel zuerst Teil $pi zu Ende, dann geht es hier weiter.", 16f), lp(MATCH, WRAP).apply { topMargin = dp(4) })
             // One coloured band for each place the part visits, in the order of the chapters.
             var i = range.first
             while (i <= range.last) {
@@ -94,7 +101,7 @@ class StoryActivity : Screen() {
                 (first until i).chunked(cols).forEachIndexed { r, line ->
                     val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
                     for (k in 0 until if (i - first > cols) cols else line.size) {
-                        val cell = line.getOrNull(k)?.let { station(it, Rules.STORY[it], color, done) } ?: View(this)
+                        val cell = line.getOrNull(k)?.let { station(it, Rules.STORY[it], color) } ?: View(this)
                         row.addView(cell, lp(0, WRAP, 1f).apply { if (k > 0) leftMargin = dp(12) })
                     }
                     band.addView(row, lp(MATCH, WRAP).apply { if (r > 0) topMargin = dp(12) })
@@ -104,9 +111,10 @@ class StoryActivity : Screen() {
         }
     }
 
-    private fun station(i: Int, c: Chapter, color: Int, done: Int): LinearLayout {
+    private fun station(i: Int, c: Chapter, color: Int): LinearLayout {
+        val finished = i in Store.chapters
         val box = ComicBox(resources.displayMetrics.density, withAlpha(Color.WHITE, 0.95f), 20f, shadow = 4f)
-        if (i == done) box.outlineColor = Color.WHITE
+        if (!finished && Store.isOpen(i)) box.outlineColor = Color.WHITE
         return LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER_HORIZONTAL
@@ -114,15 +122,15 @@ class StoryActivity : Screen() {
             minimumHeight = dp(100)
             setPadding(dp(8), dp(10), dp(12), dp(14))
             val num = TextView(context).apply {
-                text = if (i < done) "★" else "${Rules.chapterNo(i)}"
+                text = if (finished) "★" else "${Rules.chapterNo(i)}"
                 textSize = 22f
                 typeface = Look.HEAVY
                 gravity = Gravity.CENTER
                 includeFontPadding = false
-                setTextColor(if (i < done) rgb("#2a1a0a") else Color.WHITE)
+                setTextColor(if (finished) rgb("#2a1a0a") else Color.WHITE)
                 background = GradientDrawable().apply {
                     shape = GradientDrawable.OVAL
-                    setColor(if (i < done) rgb("#ffcc33") else color)
+                    setColor(if (finished) rgb("#ffcc33") else color)
                 }
             }
             addView(num, lp(dp(42), dp(42)))
@@ -131,7 +139,7 @@ class StoryActivity : Screen() {
                 textLocale = Locale.GERMAN
                 hyphenationFrequency = Layout.HYPHENATION_FREQUENCY_FULL
             }, lp(MATCH, WRAP).apply { topMargin = dp(4) })
-            if (i > done) enabledLook(false) else setOnClickListener { intro(i) }
+            if (!Store.isOpen(i)) enabledLook(false) else setOnClickListener { intro(i) }
         }
     }
 

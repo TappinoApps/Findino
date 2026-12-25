@@ -226,7 +226,7 @@ abstract class Screen : Activity() {
             val stories = grid()
             Rules.PARTS.forEachIndexed { pi, part ->
                 val range = Rules.partRange(pi + 1)
-                val done = range.first >= 0 && Store.story > range.last
+                val done = range.first >= 0 && Store.nextIn(pi + 1) == null
                 val lastPair = byId[Rules.STORY[range.last].pair]
                 val cell = LinearLayout(context).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER_HORIZONTAL }
                 if (lastPair == null) {
@@ -445,7 +445,7 @@ abstract class Screen : Activity() {
             section("Daten")
             val data = Flow(context, dp(10), center = false)
             data.addView(confirmButton("Sticker-Album leeren") { Store.stickers.clear() })
-            data.addView(confirmButton("Geschichte neu beginnen") { Store.story = 0 })
+            data.addView(confirmButton("Geschichte neu beginnen") { Store.resetStory() })
             addView(data, lp(MATCH, WRAP).apply { topMargin = dp(10) })
             buttons(pill("Fertig", go = true) { closeBox() })
         }

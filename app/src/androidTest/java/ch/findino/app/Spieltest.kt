@@ -41,6 +41,7 @@ class Spieltest : Instrumentation() {
                 step("Aufnahmen") { recordings() }
                 step("Ansage") { sequence() }
                 step("Bedienung") { gestures() }
+                step("Fortschritt") { progress() }
             }
             Rules.pairs(targetContext).forEachIndexed { i, p ->
                 if (i % shards == shard) step("Bild ${p.id}") { picture(p) }
@@ -216,7 +217,7 @@ class Spieltest : Instrumentation() {
             solve(a, "Kapitel $i")
             check(c.outro in boxText(a)!!) { "Schlusstext fehlt" }
             speaking("Schlusstext")
-            check(Store.story > i) { "Fortschritt nicht gespeichert" }
+            check(i in Store.chapters) { "Fortschritt nicht gespeichert" }
             if (i < Rules.STORY.size - 1) {
                 heard = false
                 val m = addMonitor(StoryActivity::class.java.name, null, false)
@@ -230,6 +231,40 @@ class Spieltest : Instrumentation() {
         } finally {
             map?.let { close(it) }
             close(a)
+        }
+    }
+
+    /** Which chapters are open, and where the story goes on. */
+    private fun progress() {
+        val saved = Store.chapters.toSet()
+        val part = Store.part
+        try {
+            Store.resetStory()
+            check(Store.nextChapter() == 0) { "Neu beginnt nicht bei Kapitel 0" }
+            val open = Rules.STORY.indices.filter { Store.isOpen(it) }
+            val want = if (Rules.FREE_STORIES) Rules.PARTS.indices.map { Rules.partRange(it + 1).first } else listOf(0)
+            check(open == want) { "Offen sind $open statt $want" }
+            if (Rules.FREE_STORIES) {
+                val r = Rules.partRange(3)
+                Store.finishChapter(r.first)
+                check(Store.nextChapter() == r.first + 1 && Store.isOpen(r.first)) { "Teil 3 geht nicht weiter" }
+                r.forEach { Store.finishChapter(it) }
+                check(Store.nextIn(3) == null && Store.nextChapter() == 0) { "Teil 3 gilt nicht als fertig" }
+            }
+            // Up to test-65 only the number of finished chapters was stored.
+            val prefs = targetContext.getSharedPreferences("findino", 0)
+            Store.save()
+            val raw = prefs.getString("state", null)
+            prefs.edit().putString("state", """{"story":12}""").commit()
+            Store.load(targetContext)
+            val old = Store.chapters.toSet()
+            prefs.edit().putString("state", raw).commit()
+            Store.load(targetContext)
+            check(old == (0 until 12).toSet()) { "Alter Spielstand wird zu $old" }
+        } finally {
+            Store.resetStory()
+            Store.chapters.addAll(saved)
+            Store.part = part
         }
     }
 

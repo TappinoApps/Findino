@@ -24,6 +24,7 @@ spiel pirat6 pair pirat6
 spiel pirat12 pair pirat12
 spiel pirat9 pair pirat9
 spiel kapitel64 story pirat1 63
+adb shell settings put system user_rotation 0
 
 adb logcat -d -s AndroidRuntime:E > fotos/abstuerze.txt
 ! grep -q "FATAL" fotos/abstuerze.txt

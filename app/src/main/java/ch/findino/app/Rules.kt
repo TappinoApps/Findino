@@ -125,6 +125,9 @@ object Rules {
         else -> "Bauernhof & Alpen"
     }
 
+    /** true: every story can be started at any time. false: a story opens when the one before is finished. */
+    const val FREE_STORIES = true
+
     /** Index of the first and last chapter of [part]. */
     fun partRange(part: Int): IntRange = STORY.indexOfFirst { it.part == part }..STORY.indexOfLast { it.part == part }
 
@@ -344,7 +347,7 @@ object Rules {
         Chapter("pirat4", "pirates", "Land in Sicht",
             "Der Sand ist warm, und die Palmen rauschen. Wo geht es zum Schatz? Findest du die Unterschiede?",
             "In einer Flasche steckt das letzte Stück der Karte! Der Weg führt mitten durch den Dschungel.", 8),
-        Chapter("pirat5", "pirates", "Im Inseldschungel",
+        Chapter("pirat5", "pirates", "Im Dschungel",
             "Im Dschungel kichert es aus allen Bäumen. Wer versteckt sich da? Findest du die Unterschiede?",
             "Ein kleiner Affe springt vom Baum. Er sagt leise: Ich habe die Karte zerrissen. Ich wollte doch nur einen Papierflieger basteln.", 8),
         Chapter("pirat7", "pirates", "Die Schatzsuche",

@@ -209,7 +209,7 @@ class MainActivity : Screen() {
             background = ripple(ShadowWrap(grad, Look.line, dpf(4f)), 26f)
             setPadding(dp(if (narrow) 14 else 22), dp(if (narrow) 10 else 16), dp(if (narrow) 18 else 26), dp(if (narrow) 14 else 20))
             setOnClickListener {
-                startActivity(Intent(this@MainActivity, StoryActivity::class.java).putExtra(StoryActivity.INTRO, minOf(Store.story, Rules.STORY.size - 1)))
+                startActivity(Intent(this@MainActivity, StoryActivity::class.java).putExtra(StoryActivity.INTRO, Store.nextChapter() ?: -1))
             }
         }
         val art = LinearLayout(this).apply {
@@ -241,10 +241,11 @@ class MainActivity : Screen() {
 
     private fun renderStory() {
         val total = Rules.STORY.size
-        val done = minOf(Store.story, total)
+        val done = Store.chapters.size
+        val next = Store.nextChapter()
         storyText.text = when {
-            done >= total -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
-            done > 0 -> "Weiter mit Teil ${Rules.STORY[done].part}, Kapitel ${Rules.chapterNo(done)}: ${Rules.STORY[done].title}"
+            next == null -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
+            done > 0 -> "Weiter mit Teil ${Rules.STORY[next].part}, Kapitel ${Rules.chapterNo(next)}: ${Rules.STORY[next].title}"
             else -> "${Rules.PARTS.size} Geschichten in Suchbildern. ${Rules.PARTS[0].teaser}"
         }
         val bar = storyProgress.parent as View

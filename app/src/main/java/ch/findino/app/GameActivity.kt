@@ -442,7 +442,7 @@ class GameActivity : Screen() {
             if (before == null || ms < before) Store.best[key] = ms
             record = "Zeit: ${clock(ms)} · Bestzeit: ${clock(Store.best.getValue(key))}${if (before != null && ms < before) " · Neuer Rekord!" else ""}"
         }
-        if (mode == STORY && chapter + 1 > Store.story) Store.story = chapter + 1
+        if (mode == STORY) Store.finishChapter(chapter)
         Store.countPlayed()
         Store.save()
         Sfx.win()
