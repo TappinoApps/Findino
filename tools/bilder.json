@@ -19282,5 +19282,911 @@
   ],
   "file": "tools/quelle/pirat5.png",
   "edit": "tools/quelle/pirat5_edit.png"
+ },
+ {
+  "id": "zirk1",
+  "name": "Vor dem Zirkuszelt",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     245,
+     489,
+     410,
+     590
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     700,
+     650,
+     986,
+     960
+    ],
+    "patch": true,
+    "text": "Das Popcorn fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     927,
+     575,
+     1275,
+     960
+    ],
+    "patch": true,
+    "text": "Die Trommel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     250,
+     25,
+     550,
+     462
+    ],
+    "patch": true,
+    "text": "Die Ballons fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     517,
+     68,
+     1076,
+     555
+    ],
+    "patch": true,
+    "text": "Das Zirkuszelt ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/zirk1.png",
+  "edit": "tools/quelle/zirk1_edit.png"
+ },
+ {
+  "id": "zirk2",
+  "name": "In der Manege",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     266,
+     526,
+     401,
+     613
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     890,
+     505,
+     1031,
+     664
+    ],
+    "patch": true,
+    "text": "Der Ball fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     688,
+     693,
+     931,
+     870
+    ],
+    "patch": true,
+    "text": "Die Keulen fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     988,
+     486,
+     1230,
+     640
+    ],
+    "patch": true,
+    "text": "Das Podest ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     220,
+     0,
+     472,
+     343
+    ],
+    "patch": true,
+    "text": "Das Trapez fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     730,
+     0,
+     1078,
+     404
+    ],
+    "patch": true,
+    "text": "Der Scheinwerfer fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk2.png",
+  "edit": "tools/quelle/zirk2_edit.png"
+ },
+ {
+  "id": "zirk3",
+  "name": "In der Garderobe",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     215,
+     524,
+     364,
+     612
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     638,
+     555,
+     965,
+     795
+    ],
+    "patch": true,
+    "text": "Der Clownschuh fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1005,
+     242,
+     1280,
+     535
+    ],
+    "patch": true,
+    "text": "Die Perücke fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     760,
+     515,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Der Koffer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     838,
+     46,
+     1142,
+     592
+    ],
+    "patch": true,
+    "text": "Der Vorhang ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/zirk3.png",
+  "edit": "tools/quelle/zirk3_edit.png"
+ },
+ {
+  "id": "zirk4",
+  "name": "Im Clownwagen",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     246,
+     530,
+     382,
+     611
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     269,
+     287,
+     436,
+     384
+    ],
+    "patch": true,
+    "text": "Die Trompete fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     489,
+     429,
+     661,
+     550
+    ],
+    "patch": true,
+    "text": "Die Jacke ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     729,
+     637,
+     948,
+     821
+    ],
+    "patch": true,
+    "text": "Die Torte fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     977,
+     591,
+     1198,
+     740
+    ],
+    "patch": true,
+    "text": "Ein Hund statt der Katze.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     1087,
+     137,
+     1280,
+     502
+    ],
+    "patch": true,
+    "text": "Die Uhr fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk4.png",
+  "edit": "tools/quelle/zirk4_edit.png"
+ },
+ {
+  "id": "zirk5",
+  "name": "Zuckerwatte und Popcorn",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     230,
+     458,
+     397,
+     558
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     482,
+     12,
+     712,
+     398
+    ],
+    "patch": true,
+    "text": "Der Ballon fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     730,
+     640,
+     937,
+     915
+    ],
+    "patch": true,
+    "text": "Eine Maus statt dem Igel.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     899,
+     613,
+     1280,
+     917
+    ],
+    "patch": true,
+    "text": "Die Apfelkiste fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     631,
+     118,
+     1240,
+     317
+    ],
+    "patch": true,
+    "text": "Das Dach ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/zirk5.png",
+  "edit": "tools/quelle/zirk5_edit.png"
+ },
+ {
+  "id": "zirk6",
+  "name": "Auf dem Karussell",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     237,
+     603,
+     367,
+     681
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     728,
+     745,
+     877,
+     917
+    ],
+    "patch": true,
+    "text": "Ein Hase statt der Ente.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     985,
+     497,
+     1230,
+     835
+    ],
+    "patch": true,
+    "text": "Der Teddy fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     895,
+     15,
+     1195,
+     258
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1082,
+     175,
+     1280,
+     655
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     157,
+     18,
+     433,
+     286
+    ],
+    "patch": true,
+    "text": "Der Mond fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk6.png",
+  "edit": "tools/quelle/zirk6_edit.png"
+ },
+ {
+  "id": "zirk7",
+  "name": "Im Riesenrad",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     229,
+     510,
+     360,
+     596
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     718,
+     568,
+     994,
+     867
+    ],
+    "patch": true,
+    "text": "Eine Ziege statt dem Schaf.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     895,
+     620,
+     1255,
+     960
+    ],
+    "patch": true,
+    "text": "Der Picknickkorb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     967,
+     417,
+     1240,
+     596
+    ],
+    "patch": true,
+    "text": "Der Zirkuswagen ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     276,
+     33,
+     518,
+     356
+    ],
+    "patch": true,
+    "text": "Der Heissluftballon fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk7.png",
+  "edit": "tools/quelle/zirk7_edit.png"
+ },
+ {
+  "id": "zirk8",
+  "name": "Seiltanz",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     1127,
+     42,
+     1249,
+     126
+    ],
+    "patch": true,
+    "text": "Die Fahne ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     232,
+     590,
+     361,
+     678
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     580,
+     23,
+     771,
+     209
+    ],
+    "patch": true,
+    "text": "Der Regenschirm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     762,
+     525,
+     1061,
+     625
+    ],
+    "patch": true,
+    "text": "Das Trampolin ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     756,
+     664,
+     962,
+     897
+    ],
+    "patch": true,
+    "text": "Ein Affe statt dem Frosch.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     998,
+     640,
+     1278,
+     953
+    ],
+    "patch": true,
+    "text": "Die Würfel fehlen.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk8.png",
+  "edit": "tools/quelle/zirk8_edit.png"
+ },
+ {
+  "id": "zirk9",
+  "name": "Die Probe",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     231,
+     464,
+     401,
+     563
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     685,
+     725,
+     918,
+     942
+    ],
+    "patch": true,
+    "text": "Die Bälle fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     86,
+     56,
+     309,
+     241
+    ],
+    "patch": true,
+    "text": "Der Vogel fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     635,
+     381,
+     893,
+     542
+    ],
+    "patch": true,
+    "text": "Der Umhang ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     813,
+     568,
+     1215,
+     915
+    ],
+    "patch": true,
+    "text": "Der Koffer fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk9.png",
+  "edit": "tools/quelle/zirk9_edit.png"
+ },
+ {
+  "id": "zirk10",
+  "name": "Die Zirkuskapelle",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     211,
+     582,
+     348,
+     665
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     558,
+     434,
+     731,
+     540
+    ],
+    "patch": true,
+    "text": "Die Pauke ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     836,
+     278,
+     1120,
+     449
+    ],
+    "patch": true,
+    "text": "Die Geige fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     739,
+     556,
+     937,
+     779
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Huhn.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     919,
+     548,
+     1189,
+     960
+    ],
+    "patch": true,
+    "text": "Der Notenständer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1011,
+     0,
+     1262,
+     627
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk10.png",
+  "edit": "tools/quelle/zirk10_edit.png"
+ },
+ {
+  "id": "zirk11",
+  "name": "Beim Waschtag",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     231,
+     528,
+     371,
+     611
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     895,
+     81,
+     1098,
+     355
+    ],
+    "patch": true,
+    "text": "Die Hose fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     891,
+     354,
+     1165,
+     569
+    ],
+    "patch": true,
+    "text": "Das Velo fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     670,
+     530,
+     1015,
+     935
+    ],
+    "patch": true,
+    "text": "Die Gummiente fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     955,
+     515,
+     1280,
+     950
+    ],
+    "patch": true,
+    "text": "Das Fass fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk11.png",
+  "edit": "tools/quelle/zirk11_edit.png"
+ },
+ {
+  "id": "zirk12",
+  "name": "Die grosse Vorstellung",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     175,
+     592,
+     344,
+     691
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     622,
+     448,
+     823,
+     609
+    ],
+    "patch": true,
+    "text": "Der Umhang ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     780,
+     566,
+     979,
+     805
+    ],
+    "patch": true,
+    "text": "Eine Katze statt dem Hund.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     0,
+     0,
+     380,
+     315
+    ],
+    "patch": true,
+    "text": "Der goldene Stern fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     905,
+     84,
+     1185,
+     327
+    ],
+    "patch": true,
+    "text": "Die Eule fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     929,
+     668,
+     1260,
+     949
+    ],
+    "patch": true,
+    "text": "Der Blumenstrauss fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zirk12.png",
+  "edit": "tools/quelle/zirk12_edit.png"
  }
 ]

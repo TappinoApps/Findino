@@ -99,6 +99,7 @@ object Rules {
         StoryPart("Fips und der kleine Drache", "Wer findet das verlorene Drachenfeuer?"),
         StoryPart("Fips und das Dino-Ei", "Wem gehört das Ei im Nest?"),
         StoryPart("Fips und die zerrissene Schatzkarte", "Wer hat die Karte zerrissen?"),
+        StoryPart("Fips und der fliegende Zauberhut", "Wer versteckt sich unter dem Hut?"),
     )
 
     /** The place names and colours of the story map. */
@@ -107,10 +108,10 @@ object Rules {
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
         "castle" to ("Märchenland" to rgb("#a03a8f")), "dino" to ("Dinoland" to rgb("#5c7a1f")),
-        "pirates" to ("Pirateninsel" to rgb("#0f7c80")),
+        "pirates" to ("Pirateninsel" to rgb("#0f7c80")), "circus" to ("Zirkus" to rgb("#c2316b")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel, zirk = Zirkus). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -122,6 +123,7 @@ object Rules {
         id.startsWith("burg") -> "Märchenland"
         id.startsWith("dino") -> "Dinoland"
         id.startsWith("pirat") -> "Pirateninsel"
+        id.startsWith("zirk") -> "Zirkus"
         else -> "Bauernhof & Alpen"
     }
 
@@ -359,6 +361,34 @@ object Rules {
         Chapter("pirat12", "pirates", "Das Piratenfest",
             "Am Abend feiern alle ein Fest am Strand. Der kleine Affe tanzt am wildesten. Findest du die letzten Unterschiede?",
             "Fips schenkt dem Affen ein ganzes Heft voll Papier. Bald fliegen überall Papierflieger durch die Nacht! Und du bekommst einen ganz besonderen Sticker!", 8),
+        // Teil 9: Fips und der fliegende Zauberhut
+        Chapter("zirk1", "circus", "Vor dem Zelt",
+            "Der Zirkus ist da! Doch Hops, der Zauberhase, lässt die Ohren hängen: Mein Zauberhut ist weggeflogen! Findest du die Unterschiede?",
+            "Fips entdeckt Glitzer im Gras. Die Spur führt in das grosse Zelt. Schnell hinterher!", 9),
+        Chapter("zirk2", "circus", "In der Manege",
+            "In der Manege üben alle für den Abend. Der Bär fährt auf einem Rad. Was ist hier anders?",
+            "Da oben! Der Hut saust unter dem Dach entlang. Schon ist er wieder weg.", 9),
+        Chapter("zirk3", "circus", "Hinter dem Vorhang",
+            "Hinter dem Vorhang hängen bunte Kleider. Versteckt sich der Hut hier? Findest du die Unterschiede?",
+            "Unter dem Tisch liegt ein Stück Käse. Seltsam! Wer isst denn im Zirkus Käse?", 9),
+        Chapter("zirk5", "circus", "Beim Zuckerstand",
+            "Draussen duftet es nach Zuckerwatte und Popcorn. Wusel sieht selbst aus wie Zuckerwatte. Was ist hier anders?",
+            "Wusel niest, und alles ist voller Zucker! Auf dem Boden sieht man jetzt ganz kleine Pfoten.", 9),
+        Chapter("zirk6", "circus", "Das Karussell",
+            "Die kleinen Pfoten führen zum Karussell. Die Pferde drehen sich im Kreis. Findest du die Unterschiede?",
+            "Der Hut fährt auf einem Pferd mit! Als Fips winkt, hüpft er schnell davon.", 9),
+        Chapter("zirk7", "circus", "Das Riesenrad",
+            "Vom Riesenrad aus sieht man den ganzen Platz. Fips hält sich gut fest. Was ist hier anders?",
+            "Von ganz oben sieht Fips den Hut. Er sitzt auf dem Dach vom Clownwagen!", 9),
+        Chapter("zirk4", "circus", "Beim Clown",
+            "Im Wagen wohnt der Clown. Hier ist alles ein bisschen schief. Findest du die Unterschiede?",
+            "Fips hebt den Hut hoch. Darunter sitzt eine kleine Maus! Sie sagt leise: Ich möchte auch einmal im Zirkus auftreten.", 9),
+        Chapter("zirk9", "circus", "Die Probe",
+            "Hops freut sich: Eine Maus mit so viel Mut, die brauche ich! Jetzt üben alle zusammen. Was ist hier anders?",
+            "Die Maus springt durch einen Ring, und der Hut fliegt hinterher. Das klappt ja prima!", 9),
+        Chapter("zirk12", "circus", "Die Vorstellung",
+            "Das Licht geht an, und die Musik spielt. Heute tritt die kleine Maus zum ersten Mal auf! Findest du die letzten Unterschiede?",
+            "Alle klatschen und jubeln! Die Maus verbeugt sich, und Hops winkt mit dem Hut. Und du bekommst einen ganz besonderen Sticker!", 9),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")
