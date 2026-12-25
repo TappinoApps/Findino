@@ -18,6 +18,7 @@ Bearbeitete Fassung (weglassen, dazufügen, austauschen):
   Weglassen 0.10; kleine Flecken werden entfernt, ausser bei "open": false, damit
   dünne Linien wie eine Drachenschnur mitkommen; Löcher werden gefüllt; mindestens
   "minPx" Pixel, Standard 120), weich eingeblendet. "op" ist "remove", "add" oder "swap".
+  "fuell" (Standard 0.25): ab welchem Anteil geänderter Pixel ein Rasterfeld antippbar ist; kleiner für dünne Ränder.
 Ergebnis: app/src/main/assets/levels/<id>_a.webp, <id>_b.webp und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
 import json, os
