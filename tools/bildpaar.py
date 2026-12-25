@@ -70,7 +70,7 @@ def treffer(ys, xs, W, H, d, op):
         c = 40
         cells = np.zeros((H // c + 1, W // c + 1), int)
         np.add.at(cells, (ys // c, xs // c), 1)
-        spots = [[int(i * c + c // 2), int(j * c + c // 2)] for j, i in zip(*np.nonzero(cells > c * c * 0.25))]
+        spots = [[int(i * c + c // 2), int(j * c + c // 2)] for j, i in zip(*np.nonzero(cells > c * c * d.get('fuell', 0.25)))]
         if spots:
             out['spots'] = spots
             m = np.zeros((H, W), bool); m[ys, xs] = True

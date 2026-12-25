@@ -100,6 +100,7 @@ object Rules {
         StoryPart("Fips und das Dino-Ei", "Wem gehört das Ei im Nest?"),
         StoryPart("Fips und die zerrissene Schatzkarte", "Wer hat die Karte zerrissen?"),
         StoryPart("Fips und der fliegende Zauberhut", "Wer versteckt sich unter dem Hut?"),
+        StoryPart("Fips und die goldene Pfeife", "Wer hat die Pfeife der kleinen Lok?"),
     )
 
     /** The place names and colours of the story map. */
@@ -108,10 +109,10 @@ object Rules {
         "clouds" to ("Wolkenland" to rgb("#5aa9e6")), "jungle" to ("Dschungel" to rgb("#2e8b57")), "alps" to ("Alpen" to rgb("#c0392b")),
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
         "castle" to ("Märchenland" to rgb("#a03a8f")), "dino" to ("Dinoland" to rgb("#5c7a1f")),
-        "pirates" to ("Pirateninsel" to rgb("#0f7c80")), "circus" to ("Zirkus" to rgb("#c2316b")),
+        "pirates" to ("Pirateninsel" to rgb("#0f7c80")), "circus" to ("Zirkus" to rgb("#c2316b")), "train" to ("Eisenbahn" to rgb("#8a4b1f")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel, zirk = Zirkus). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel, zirk = Zirkus, zug = Eisenbahn). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -124,6 +125,7 @@ object Rules {
         id.startsWith("dino") -> "Dinoland"
         id.startsWith("pirat") -> "Pirateninsel"
         id.startsWith("zirk") -> "Zirkus"
+        id.startsWith("zug") -> "Eisenbahn"
         else -> "Bauernhof & Alpen"
     }
 
@@ -389,6 +391,34 @@ object Rules {
         Chapter("zirk12", "circus", "Die Vorstellung",
             "Das Licht geht an, und die Musik spielt. Heute tritt die kleine Maus zum ersten Mal auf! Findest du die letzten Unterschiede?",
             "Alle klatschen und jubeln! Die Maus verbeugt sich, und Hops winkt mit dem Hut. Und du bekommst einen ganz besonderen Sticker!", 9),
+        // Teil 10: Fips und die goldene Pfeife
+        Chapter("zug1", "train", "Am Bahnhof",
+            "Heute fährt Fips mit der kleinen Lok Lotti. Doch Lotti ist traurig: Meine goldene Pfeife ist weg! Findest du die Unterschiede?",
+            "Ohne Pfeife kann Lotti nicht Tut machen. Fips steigt ein und sucht mit. Los geht die Fahrt!", 10),
+        Chapter("zug2", "train", "In der Lokhalle",
+            "In der Halle putzt der Dachs die Loks. Vielleicht hat er die Pfeife gesehen? Was ist hier anders?",
+            "Der Dachs schüttelt den Kopf. Aber am Boden liegt eine kleine graue Feder!", 10),
+        Chapter("zug3", "train", "Im Speisewagen",
+            "Im Speisewagen kocht der Bär eine Suppe. Es duftet fein! Findest du die Unterschiede?",
+            "Der Bär sagt: Jemand hat meine Brotkrümel aufgepickt. Wer mag denn Krümel?", 10),
+        Chapter("zug4", "train", "Über die Brücke",
+            "Lotti fährt über die hohe Brücke. Wusel schaut lieber nicht nach unten. Was ist hier anders?",
+            "Horch! Von weit weg hört man ein leises Tut. Das ist Lottis Pfeife!", 10),
+        Chapter("zug5", "train", "Am See",
+            "Der Zug hält am See. War das Tut hier? Findest du die Unterschiede?",
+            "Der Biber zeigt zu den Bergen. Dort ist etwas Goldenes durch die Luft geflogen!", 10),
+        Chapter("zug6", "train", "Vor dem Tunnel",
+            "Vor dem Tunnel ist es schon dunkel. Lotti macht ihre Lampe an. Was ist hier anders?",
+            "Im Tunnel ruft es: Tut, tut, Kuckuck! Fips spitzt die Ohren.", 10),
+        Chapter("zug7", "train", "Im Schlafwagen",
+            "In der Nacht schlafen alle im Zug. Nur Fips ist noch wach. Findest du die Unterschiede?",
+            "Am Fenster sitzt ein kleiner Kuckuck! Doch husch, schon fliegt er zum Berg hinauf.", 10),
+        Chapter("zug9", "train", "Auf dem Berg",
+            "Oben auf dem Berg hört Fips den Kuckuck. Er hat die goldene Pfeife! Was ist hier anders?",
+            "Der Kuckuck kommt aus dem Baum und sagt leise: Ich habe keine Uhr zum Wohnen. Ich wollte nur auch einmal laut rufen.", 10),
+        Chapter("zug12", "train", "Das Bahnhofsfest",
+            "Lotti hat eine Idee: Der Kuckuck darf in der Bahnhofsuhr wohnen! Alle feiern ein Fest. Findest du die letzten Unterschiede?",
+            "Jede Stunde ruft jetzt der Kuckuck, und Lotti macht Tut dazu. Und du bekommst einen ganz besonderen Sticker!", 10),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

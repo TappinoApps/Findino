@@ -20188,5 +20188,923 @@
   ],
   "file": "tools/quelle/zirk12.png",
   "edit": "tools/quelle/zirk12_edit.png"
+ },
+ {
+  "id": "zug1",
+  "name": "Am Bahnhof",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     211,
+     511,
+     350,
+     601
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     722,
+     480,
+     1030,
+     890
+    ],
+    "patch": true,
+    "text": "Der Blumentopf fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     896,
+     610,
+     1270,
+     955
+    ],
+    "patch": true,
+    "text": "Die Koffer fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     588,
+     283,
+     997,
+     557
+    ],
+    "patch": true,
+    "text": "Die Lok ist blau.",
+    "op": "color",
+    "fuell": 0.1
+   },
+   {
+    "box": [
+     1,
+     45,
+     284,
+     583
+    ],
+    "patch": true,
+    "text": "Die Uhr fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug1.png",
+  "edit": "tools/quelle/zug1_edit.png"
+ },
+ {
+  "id": "zug2",
+  "name": "In der Lokhalle",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     257,
+     555,
+     380,
+     631
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     100,
+     310,
+     265,
+     535
+    ],
+    "patch": true,
+    "text": "Die Öllampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     833,
+     628,
+     987,
+     817
+    ],
+    "patch": true,
+    "text": "Die Latzhose ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     830,
+     0,
+     1130,
+     270
+    ],
+    "patch": true,
+    "text": "Die Hängelampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1050,
+     195,
+     1215,
+     590
+    ],
+    "patch": true,
+    "text": "Die Leiter fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     930,
+     677,
+     1280,
+     960
+    ],
+    "patch": true,
+    "text": "Die Werkzeugkiste fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug2.png",
+  "edit": "tools/quelle/zug2_edit.png"
+ },
+ {
+  "id": "zug3",
+  "name": "Im Speisewagen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     225,
+     434,
+     399,
+     534
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     1065,
+     120,
+     1275,
+     430
+    ],
+    "patch": true,
+    "text": "Die Pfanne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     921,
+     565,
+     1206,
+     808
+    ],
+    "patch": true,
+    "text": "Die Teekanne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     600,
+     610,
+     915,
+     960
+    ],
+    "patch": true,
+    "text": "Der Brotkorb fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     71,
+     115,
+     237,
+     585
+    ],
+    "patch": true,
+    "text": "Der Vorhang ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/zug3.png",
+  "edit": "tools/quelle/zug3_edit.png"
+ },
+ {
+  "id": "zug4",
+  "name": "Über die Brücke",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     208,
+     586,
+     307,
+     653
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     803,
+     20,
+     1045,
+     197
+    ],
+    "patch": true,
+    "text": "Der Adler fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1040,
+     672,
+     1181,
+     812
+    ],
+    "patch": true,
+    "text": "Ein Hase statt dem Eichhörnchen.",
+    "op": "swap",
+    "thr": 0.1
+   },
+   {
+    "box": [
+     1044,
+     120,
+     1260,
+     345
+    ],
+    "patch": true,
+    "text": "Die Windmühle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     751,
+     598,
+     954,
+     876
+    ],
+    "patch": true,
+    "text": "Das Schild fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     270,
+     0,
+     530,
+     292
+    ],
+    "patch": true,
+    "text": "Der Heissluftballon fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug4.png",
+  "edit": "tools/quelle/zug4_edit.png"
+ },
+ {
+  "id": "zug5",
+  "name": "Der Halt am See",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     210,
+     495,
+     355,
+     581
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     689,
+     251,
+     881,
+     520
+    ],
+    "patch": true,
+    "text": "Das Segelboot fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     785,
+     20,
+     1120,
+     290
+    ],
+    "patch": true,
+    "text": "Der Storch fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     749,
+     550,
+     990,
+     815
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Schwan.",
+    "op": "swap",
+    "thr": 0.1
+   },
+   {
+    "box": [
+     971,
+     585,
+     1280,
+     930
+    ],
+    "patch": true,
+    "text": "Das Fass fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug5.png",
+  "edit": "tools/quelle/zug5_edit.png"
+ },
+ {
+  "id": "zug6",
+  "name": "Im Tunnel",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     290,
+     574,
+     387,
+     641
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     262,
+     10,
+     449,
+     198
+    ],
+    "patch": true,
+    "text": "Der Mond fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     945,
+     20,
+     1255,
+     235
+    ],
+    "patch": true,
+    "text": "Die Fledermäuse fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     770,
+     668,
+     908,
+     801
+    ],
+    "patch": true,
+    "text": "Ein Igel statt dem Maulwurf.",
+    "op": "swap",
+    "thr": 0.1
+   },
+   {
+    "box": [
+     1050,
+     243,
+     1209,
+     611
+    ],
+    "patch": true,
+    "text": "Das Signal fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     984,
+     560,
+     1259,
+     870
+    ],
+    "patch": true,
+    "text": "Der Pilz fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug6.png",
+  "edit": "tools/quelle/zug6_edit.png"
+ },
+ {
+  "id": "zug7",
+  "name": "Im Schlafwagen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     237,
+     478,
+     390,
+     571
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     709,
+     744,
+     977,
+     934
+    ],
+    "patch": true,
+    "text": "Die Hausschuhe fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     930,
+     60,
+     1235,
+     390
+    ],
+    "patch": true,
+    "text": "Die Lampe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     947,
+     597,
+     1255,
+     931
+    ],
+    "patch": true,
+    "text": "Der Teddy fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     543,
+     478,
+     1032,
+     742
+    ],
+    "patch": true,
+    "text": "Die Decke ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/zug7.png",
+  "edit": "tools/quelle/zug7_edit.png"
+ },
+ {
+  "id": "zug8",
+  "name": "Der Güterzug",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     229,
+     557,
+     340,
+     634
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     825,
+     45,
+     1160,
+     235
+    ],
+    "patch": true,
+    "text": "Die Vögel fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1078,
+     739,
+     1234,
+     953
+    ],
+    "patch": true,
+    "text": "Die Milchkanne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     920,
+     205,
+     1150,
+     395
+    ],
+    "patch": true,
+    "text": "Die Holzstämme fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     545,
+     205,
+     812,
+     420
+    ],
+    "patch": true,
+    "text": "Die Kürbisse fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     797,
+     626,
+     1098,
+     852
+    ],
+    "patch": true,
+    "text": "Ein Pferd statt der Kuh.",
+    "op": "swap",
+    "thr": 0.1
+   }
+  ],
+  "file": "tools/quelle/zug8.png",
+  "edit": "tools/quelle/zug8_edit.png"
+ },
+ {
+  "id": "zug9",
+  "name": "Auf dem Aussichtsberg",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     207,
+     549,
+     339,
+     627
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     902,
+     266,
+     1052,
+     487
+    ],
+    "patch": true,
+    "text": "Die Fahne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     104,
+     310,
+     381,
+     497
+    ],
+    "patch": true,
+    "text": "Die Bergbahn ist rot.",
+    "op": "color"
+   },
+   {
+    "box": [
+     975,
+     504,
+     1263,
+     955
+    ],
+    "patch": true,
+    "text": "Das Fernrohr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     696,
+     431,
+     975,
+     793
+    ],
+    "patch": true,
+    "text": "Ein Murmeltier statt dem Steinbock.",
+    "op": "swap",
+    "thr": 0.1
+   }
+  ],
+  "file": "tools/quelle/zug9.png",
+  "edit": "tools/quelle/zug9_edit.png"
+ },
+ {
+  "id": "zug10",
+  "name": "Im Abteil",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     202,
+     648,
+     317,
+     721
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     768,
+     738,
+     948,
+     917
+    ],
+    "patch": true,
+    "text": "Ein Frosch statt der Maus.",
+    "op": "swap",
+    "thr": 0.1
+   },
+   {
+    "box": [
+     81,
+     32,
+     316,
+     175
+    ],
+    "patch": true,
+    "text": "Der Hut fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     850,
+     32,
+     1200,
+     180
+    ],
+    "patch": true,
+    "text": "Der Regenschirm fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     260,
+     554,
+     482,
+     696
+    ],
+    "patch": true,
+    "text": "Das Buch fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     935,
+     665,
+     1240,
+     960
+    ],
+    "patch": true,
+    "text": "Die Reisetasche fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug10.png",
+  "edit": "tools/quelle/zug10_edit.png"
+ },
+ {
+  "id": "zug11",
+  "name": "Am Bahnübergang",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     202,
+     524,
+     346,
+     611
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     954,
+     65,
+     1169,
+     288
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     593,
+     273,
+     862,
+     462
+    ],
+    "patch": true,
+    "text": "Die Lok ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     679,
+     651,
+     876,
+     916
+    ],
+    "patch": true,
+    "text": "Eine Gans statt dem Huhn.",
+    "op": "swap",
+    "thr": 0.1
+   },
+   {
+    "box": [
+     839,
+     520,
+     1272,
+     924
+    ],
+    "patch": true,
+    "text": "Der Heuwagen fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug11.png",
+  "edit": "tools/quelle/zug11_edit.png"
+ },
+ {
+  "id": "zug12",
+  "name": "Das Bahnhofsfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     229,
+     574,
+     358,
+     654
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     250,
+     375,
+     405,
+     510
+    ],
+    "patch": true,
+    "text": "Die Trompete fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1146,
+     422,
+     1247,
+     527
+    ],
+    "patch": true,
+    "text": "Die Schürze ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     561,
+     340,
+     745,
+     527
+    ],
+    "patch": true,
+    "text": "Der Blumenkranz fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     992,
+     538,
+     1280,
+     818
+    ],
+    "patch": true,
+    "text": "Die Torte fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     730,
+     0,
+     1135,
+     340
+    ],
+    "patch": true,
+    "text": "Das Feuerwerk fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/zug12.png",
+  "edit": "tools/quelle/zug12_edit.png"
  }
 ]
