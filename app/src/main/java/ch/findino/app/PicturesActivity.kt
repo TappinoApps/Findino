@@ -9,7 +9,9 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
-import java.util.concurrent.Executors
+import java.util.concurrent.PriorityBlockingQueue
+import java.util.concurrent.ThreadPoolExecutor
+import java.util.concurrent.TimeUnit
 import kotlin.random.Random
 
 /** The free play with generated worlds is hidden for now: the painted pictures and the story replace it. */
@@ -65,8 +67,13 @@ class PicturesActivity : Screen() {
         column.addView(pairSection, lp(MATCH, WRAP))
     }
 
-    /** Few at a time, so that 200 pictures do not hold up the page while it opens. */
-    private val loader = Executors.newFixedThreadPool(3)
+    /** Few at a time, so that 200 pictures do not hold up the page while it opens; the front of every row comes first. */
+    private val loader = ThreadPoolExecutor(3, 3, 0L, TimeUnit.SECONDS, PriorityBlockingQueue<Runnable>())
+
+    private class Load(val place: Int, val job: () -> Unit) : Runnable, Comparable<Load> {
+        override fun run() = job()
+        override fun compareTo(other: Load) = place.compareTo(other.place)
+    }
 
     override fun onDestroy() {
         loader.shutdownNow()
@@ -108,16 +115,16 @@ class PicturesActivity : Screen() {
         val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, 0, dp(8), dp(6)) }
         // Unsolved first, new ones at the very front, easy before tricky, so the next picture is always in view.
         val ordered = group.sortedWith(compareBy({ (Store.stars[it.id] ?: 0) > 0 }, { it.id in Store.seen }, { !it.easy }))
-        for (p in ordered) {
+        for ((place, p) in ordered.withIndex()) {
             val img = ImageView(this).apply {
                 scaleType = ImageView.ScaleType.CENTER_CROP
                 adjustViewBounds = false
                 roundCornersOf(this, dpf(if (narrow) 10f else 15f))
             }
-            loader.execute {
+            loader.execute(Load(place) {
                 val bmp = assetBitmap(p.a, 4)
                 img.post { img.setImageBitmap(bmp) }
-            }
+            })
             val holder = AspectFrame(this, 4f / 3f).apply { addView(img) }
             val c = card(holder, p.name, "Los!") {
                 play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.PAIR).putExtra(GameActivity.PAIR_ID, p.id))

@@ -17,8 +17,8 @@ adb shell am start -W -n $P/.MainActivity; foto menu 8
 adb shell input tap 540 1700; foto bilder 5
 adb shell input swipe 540 1900 540 500 400; foto bilder2 3
 adb shell input keyevent BACK
-adb shell am force-stop $P; adb shell settings put system user_rotation 1; sleep 2; adb shell am start -W -n $P/.MainActivity; foto menu_quer 7
-adb shell settings put system user_rotation 0
+adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; sleep 3; adb shell cmd window user-rotation lock 1; foto menu_quer 7
+adb shell cmd window user-rotation lock 0
 # Kleines Handy wie das Galaxy S25 (360 dp breit).
 adb shell wm density 480; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; foto menu_schmal 7
 adb shell wm density reset
