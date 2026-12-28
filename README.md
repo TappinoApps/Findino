@@ -54,7 +54,8 @@ Bei jedem Push auf `main` baut GitHub Actions die APK (`.github/workflows/androi
 
 | Pfad | Inhalt |
 | --- | --- |
-| `app/src/main/java/ch/findino/app/MainActivity.kt` | Menü: Altersstufe, allein oder zu zweit, gemalte Suchbilder, Welten, Geschichte |
+| `app/src/main/java/ch/findino/app/MainActivity.kt` | Start: zwei grosse Türen zu den Geschichten und zu den Suchbildern |
+| `app/src/main/java/ch/findino/app/PicturesActivity.kt` | Alle gemalten Suchbilder, nach Welten geordnet |
 | `app/src/main/java/ch/findino/app/StoryActivity.kt` | Karte der Geschichte mit den neun Kapiteln |
 | `app/src/main/java/ch/findino/app/GameActivity.kt` | Das Spiel: Leiste, zwei Bilder, Fips mit Sprechblase, Tipps, Stoppuhr, Gewonnen-Fenster |
 | `app/src/main/java/ch/findino/app/Screens.kt` | Gemeinsame Fenster: Sticker-Album, Eltern-Rechenaufgabe, Elternbereich, Pause |

@@ -14,7 +14,14 @@ spiel() { adb shell am force-stop $P; adb shell am start -W -n $P/.GameActivity 
 
 adb shell settings put system user_rotation 0
 adb shell am start -W -n $P/.MainActivity; foto menu 8
-adb shell input swipe 540 1900 540 500 400; foto menu2 3
+adb shell input tap 540 1700; foto bilder 5
+adb shell input swipe 540 1900 540 500 400; foto bilder2 3
+adb shell input keyevent BACK
+adb shell settings put system user_rotation 1; foto menu_quer 5
+adb shell settings put system user_rotation 0
+# Kleines Handy wie das Galaxy S25 (360 dp breit).
+adb shell wm density 480; adb shell am force-stop $P; adb shell am start -W -n $P/.MainActivity; foto menu_schmal 7
+adb shell wm density reset
 adb shell am start -W -n $P/.StoryActivity; foto geschichte
 for i in 1 2 3 4 5 6 7 8 9 10 11 12; do adb shell input swipe 540 2000 540 200 200; done; foto geschichte2 3
 spiel hoch_zug1 pair zug1

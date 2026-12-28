@@ -12,40 +12,40 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
-import kotlin.random.Random
 
-/** The free play with generated worlds is hidden for now: the painted pictures and the story replace it. */
-private const val SHOW_FREE_WORLDS = false
-
-/** The menu: painted pictures (each marked «Leicht» or «Knifflig»), the generated worlds (hidden) and the story. */
+/** The start: two big doors, one to Fips' stories and one to the painted pictures. */
 class MainActivity : Screen() {
     private lateinit var column: LinearLayout
     private lateinit var albumButton: TextView
-    private lateinit var pairSection: LinearLayout
-    private lateinit var pairGrid: Grid
-    private lateinit var storyText: TextView
-    private lateinit var storyProgress: View
+    private lateinit var story: Door
+    private lateinit var pictures: Door
 
     private val narrow get() = resources.configuration.screenWidthDp < 600
+
+    /** A phone held sideways: only the doors and one slim row fit. */
+    private val low get() = resources.configuration.screenHeightDp < 480
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         column = MaxWidth(this, dp(1120)).apply {
-            setPadding(dp(if (narrow) 12 else 24), dp(12), dp(if (narrow) 12 else 24), dp(32))
+            setPadding(dp(if (narrow) 12 else 24), dp(12), dp(if (narrow) 12 else 24), dp(if (low) 12 else 24))
         }
-        buildTop()
-        buildHero()
-        buildPairs()
-        if (SHOW_FREE_WORLDS) {
-            column.addView(h2("Welt wählen und los"))
-            buildWorlds()
+        if (low) {
+            column.addView(LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+                addView(hero(), lp(0, WRAP, 1f))
+                addView(topButtons(), lp(WRAP, WRAP))
+            }, lp(MATCH, WRAP).apply { bottomMargin = dp(8) })
+        } else {
+            column.addView(LinearLayout(this).apply {
+                gravity = Gravity.END
+                addView(topButtons())
+            }, lp(MATCH, WRAP))
+            column.addView(hero(), lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
+            column.addView(heading("Was möchtest du spielen?", if (narrow) 21f else 24f), lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
         }
-        column.addView(h2("Die Geschichte"))
-        buildStory()
-        if (SHOW_FREE_WORLDS && !narrow) {
-            column.addView(text("Jedes Suchbild im freien Spiel wird neu zusammengesetzt, es gibt also unendlich viele Runden.", 14f).apply { alpha = 0.75f },
-                lp(MATCH, WRAP).apply { topMargin = dp(22) })
-        }
+        buildDoors()
         setContentView(ScrollView(this).apply {
             fitsSystemWindows = true
             isFillViewport = true
@@ -70,37 +70,39 @@ class MainActivity : Screen() {
     }
 
     private fun refresh() {
-        albumButton.text = "Sticker-Album (${Rules.pairs(this).count { Store.isSolved(it.id) }})"
-        renderPairs()
-        renderStory()
+        val pairs = Rules.pairs(this)
+        albumButton.text = "Sticker-Album (${pairs.count { Store.isSolved(it.id) }})"
+        val done = Store.chapters.size
+        val next = Store.nextChapter()
+        story.show(when {
+            next == null -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
+            done > 0 -> "Weiter mit Teil ${Rules.STORY[next].part}, Kapitel ${Rules.chapterNo(next)}: ${Rules.STORY[next].title}"
+            else -> "${Rules.PARTS.size} Geschichten zum Miträtseln"
+        }, done, Rules.STORY.size, "$done von ${Rules.STORY.size} Kapiteln")
+        val solved = pairs.count { (Store.stars[it.id] ?: 0) > 0 }
+        pictures.show(if (solved > 0) "$solved von ${pairs.size} Bildern gelöst"
+            else "${pairs.map { Rules.pairWorld(it.id) }.distinct().size} Welten, ${pairs.size} Bilder",
+            solved, pairs.size, "$solved von ${pairs.size} Bildern")
     }
 
-    private fun h2(value: String) = heading(value, if (narrow) 21f else 24f).apply {
-        layoutParams = lp(MATCH, WRAP).apply { topMargin = dp(if (narrow) 14 else 24); bottomMargin = dp(if (narrow) 8 else 10) }
+    private fun topButtons() = Flow(this, dp(10), center = false).apply {
+        val size = if (narrow || low) 14f else 17f
+        albumButton = pill("Sticker-Album", size = size) { albumBox() }
+        addView(albumButton)
+        addView(pill("Elternbereich", size = size) { gateBox { parentBox() } })
     }
 
-    private fun buildTop() {
-        val top = Flow(this, dp(10), center = false)
-        albumButton = pill("Sticker-Album", size = if (narrow) 14f else 17f) { albumBox() }
-        top.addView(albumButton)
-        top.addView(pill("Elternbereich", size = if (narrow) 14f else 17f) { gateBox { parentBox() } })
-        val row = LinearLayout(this).apply {
-            gravity = Gravity.END
-            addView(top)
-        }
-        column.addView(row, lp(MATCH, WRAP))
-    }
-
-    private fun buildHero() {
+    private fun hero(): LinearLayout {
+        val small = narrow || low
         val hero = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
         }
-        val foxSize = if (narrow) 64 else 170
-        hero.addView(foxView(), lp(dp(foxSize), dp(foxSize)).apply { rightMargin = dp(if (narrow) 10 else 24) })
+        val foxSize = if (small) 64 else 170
+        hero.addView(foxView(), lp(dp(foxSize), dp(foxSize)).apply { rightMargin = dp(if (small) 10 else 24) })
         val right = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        right.addView(ComicTitle(this, "Findino", if (narrow) 46f else 68f))
-        if (!narrow) {
+        right.addView(ComicTitle(this, "Findino", if (small) 46f else 68f))
+        if (!small) {
             right.addView(Bubble(this).apply {
                 text = "Hallo, ich bin Fips, der Detektiv-Fuchs. Willkommen bei Findino! In meinen Bildern hat sich etwas verändert. Hilfst du mir, die Unterschiede zu finden?"
                 typeface = Look.BODY
@@ -108,151 +110,79 @@ class MainActivity : Screen() {
             }, lp(dp(540), WRAP).apply { topMargin = dp(10) })
         }
         hero.addView(right, lp(0, WRAP, 1f))
-        column.addView(hero, lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
+        return hero
     }
 
-    // ---------- Painted pictures ----------
+    // ---------- The two doors ----------
 
-    private fun buildPairs() {
-        pairSection = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        pairSection.addView(h2("Gemalte Suchbilder"))
-        pairGrid = Grid(this, 210, 3, dp(if (narrow) 8 else 14))
-        column.addView(pairSection, lp(MATCH, WRAP))
-    }
-
-    private var shownPairs: List<PairLevel>? = null
-    private var shownState = ""
-
-    private fun renderPairs() {
-        val list = Rules.pairs(this)
-        pairSection.visibility = if (list.isEmpty()) View.GONE else View.VISIBLE
-        val state = list.joinToString { "${it.id}:${Store.stars[it.id] ?: 0}:${it.id in Store.seen}" }
-        if (list == shownPairs && state == shownState) return
-        shownPairs = list
-        shownState = state
-        while (pairSection.childCount > 1) pairSection.removeViewAt(1)
-        val cardW = dp(if (narrow) 170 else 230)
-        for ((worldName, group) in list.groupBy { Rules.pairWorld(it.id) }) {
-            val solved = group.count { (Store.stars[it.id] ?: 0) > 0 }
-            pairSection.addView(text("$worldName  ·  $solved von ${group.size} gelöst", if (narrow) 15f else 17f, Look.HEAVY).apply {
-                setPadding(dp(4), dp(10), 0, dp(4))
-            })
-            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, 0, dp(8), dp(6)) }
-            // Unsolved first, new ones at the very front, easy before tricky, so the next picture is always in view.
-            val ordered = group.sortedWith(compareBy({ (Store.stars[it.id] ?: 0) > 0 }, { it.id in Store.seen }, { !it.easy }))
-            for (p in ordered) {
-                val img = ImageView(this).apply {
-                    scaleType = ImageView.ScaleType.CENTER_CROP
-                    adjustViewBounds = false
-                    roundCornersOf(this, dpf(if (narrow) 10f else 15f))
-                }
-                Thread {
-                    val bmp = assetBitmap(p.a, 4)
-                    img.post { img.setImageBitmap(bmp) }
-                }.start()
-                val holder = AspectFrame(this, 4f / 3f).apply { addView(img) }
-                val c = card(holder, p.name, "Los!") {
-                    play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.PAIR).putExtra(GameActivity.PAIR_ID, p.id))
-                }
-                val st = Store.stars[p.id] ?: 0
-                val info = when {
-                    st > 0 -> "★".repeat(st) + "☆".repeat(3 - st)
-                    p.id !in Store.seen -> "Neu!"
-                    else -> "${p.diffs.size} Unterschiede"
-                }
-                val lvl = Rules.pairAge(p)
-                val line = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-                line.addView(text(lvl.name, if (narrow) 12f else 14f, Look.HEAVY, Color.WHITE).apply {
-                    background = GradientDrawable().apply { setColor(lvl.color); cornerRadius = dpf(999f) }
-                    setPadding(dp(10), dp(2), dp(10), dp(4))
-                })
-                line.addView(text(info, if (narrow) 13f else 15f, Look.HEAVY, if (st > 0) rgb("#e8a200") else if (p.id !in Store.seen) Look.MARK else Look.ink).apply {
-                    alpha = if (st > 0 || p.id !in Store.seen) 1f else 0.7f
-                    setPadding(dp(8), 0, 0, 0)
-                })
-                c.addView(line, lp(MATCH, WRAP).apply { leftMargin = dp(4) })
-                row.addView(c, lp(cardW, WRAP).apply { rightMargin = dp(if (narrow) 8 else 14) })
-            }
-            pairSection.addView(android.widget.HorizontalScrollView(this).apply {
-                isHorizontalScrollBarEnabled = false
-                clipToPadding = false
-                addView(row)
-            }, lp(MATCH, WRAP))
+    /** One below the other on an upright phone, side by side otherwise; sized so that both are in view without scrolling. */
+    private fun buildDoors() {
+        val h = resources.configuration.screenHeightDp
+        val imageH = dp(when {
+            narrow -> ((h - 470) / 2).coerceIn(110, 230)
+            low -> (h - 230).coerceIn(110, 230)
+            else -> (h - 520).coerceIn(160, 340)
+        })
+        story = Door("Fips' Geschichten", "wolk1", intArrayOf(rgb("#2f7de1"), rgb("#6d4bd8")), imageH) {
+            startActivity(Intent(this, StoryActivity::class.java).putExtra(StoryActivity.INTRO, Store.nextChapter() ?: -1))
         }
-    }
-
-    // ---------- Worlds ----------
-
-    private fun buildWorlds() {
-        val grid = Grid(this, 210, 3, dp(if (narrow) 8 else 14))
-        for (w in Worlds.ALL) {
-            val scene = SceneView(this, framed = false)
-            scene.showWorld(w, Rules.build(w, Rules.age("kids"), 3).left)
-            grid.addView(card(scene, w.name, "Los!") {
-                play(Intent(this, GameActivity::class.java).putExtra(GameActivity.MODE, GameActivity.FREE)
-                    .putExtra(GameActivity.WORLD, w.key).putExtra(GameActivity.SEED, Random.nextInt(1_000_000)))
-            })
+        pictures = Door("Suchbilder", "hof1", intArrayOf(rgb("#2fae62"), rgb("#1f8a4c")), imageH) {
+            startActivity(Intent(this, PicturesActivity::class.java))
         }
-        column.addView(grid, lp(MATCH, WRAP))
+        val doors = LinearLayout(this).apply { orientation = if (narrow) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL }
+        if (narrow) {
+            doors.addView(story, lp(MATCH, WRAP))
+            doors.addView(pictures, lp(MATCH, WRAP).apply { topMargin = dp(14) })
+        } else {
+            doors.addView(story, lp(0, MATCH, 1f))
+            doors.addView(pictures, lp(0, MATCH, 1f).apply { leftMargin = dp(18) })
+        }
+        column.addView(doors, lp(MATCH, WRAP))
     }
 
-    // ---------- Story ----------
+    /** A big picture card with a name, a line of text and a progress bar. */
+    private inner class Door(name: String, picture: String, colors: IntArray, imageH: Int, open: () -> Unit) : LinearLayout(this@MainActivity) {
+        private val line = text("", if (narrow || low) 14f else 17f, Look.BODY, Color.WHITE)
+        private val fill = View(context)
+        private val rest = View(context)
+        private val bar = LinearLayout(context)
 
-    private fun buildStory() {
-        val button = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-            val grad = GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, intArrayOf(rgb("#2fae62"), rgb("#2f7de1"), rgb("#6d4bd8"))).apply {
+        init {
+            orientation = VERTICAL
+            background = ripple(ShadowWrap(GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, colors).apply {
                 cornerRadius = dpf(26f)
                 setStroke(dp(3), Look.line)
+            }, Look.line, dpf(4f)), 26f)
+            setPadding(dp(8), dp(8), dp(12), dp(16))
+            val img = ImageView(context).apply {
+                scaleType = ImageView.ScaleType.CENTER_CROP
+                roundCornersOf(this, dpf(18f))
             }
-            background = ripple(ShadowWrap(grad, Look.line, dpf(4f)), 26f)
-            setPadding(dp(if (narrow) 14 else 22), dp(if (narrow) 10 else 16), dp(if (narrow) 18 else 26), dp(if (narrow) 14 else 20))
-            setOnClickListener {
-                startActivity(Intent(this@MainActivity, StoryActivity::class.java).putExtra(StoryActivity.INTRO, Store.nextChapter() ?: -1))
+            Rules.pairs(context).find { it.id == picture }?.let { p ->
+                Thread {
+                    val bmp = assetBitmap(p.a, 2)
+                    img.post { img.setImageBitmap(bmp) }
+                }.start()
             }
+            addView(img, lp(MATCH, imageH))
+            addView(heading(name, if (narrow || low) 26f else 34f).apply { setTextColor(Color.WHITE) }, lp(MATCH, WRAP).apply { topMargin = dp(6); leftMargin = dp(8) })
+            addView(line, lp(MATCH, WRAP).apply { leftMargin = dp(8); rightMargin = dp(8) })
+            bar.apply {
+                background = GradientDrawable().apply { setColor(0x4DFFFFFF); cornerRadius = dpf(6f) }
+                clipToOutline = true
+                fill.setBackgroundColor(Look.SUN)
+                addView(fill)
+                addView(rest)
+            }
+            addView(bar, lp(MATCH, dp(12)).apply { topMargin = dp(8); leftMargin = dp(8); rightMargin = dp(8) })
+            setOnClickListener { open() }
         }
-        val art = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.BOTTOM
-            addView(foxView(), lp(dp(if (narrow) 52 else 96), dp(if (narrow) 52 else 96)))
-            addView(wuselView(), lp(dp(if (narrow) 38 else 70), dp(if (narrow) 32 else 58)).apply { bottomMargin = dp(if (narrow) 26 else 46) })
-        }
-        button.addView(art)
-        val right = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(dp(if (narrow) 10 else 18), 0, 0, 0)
-        }
-        right.addView(heading("Fips' Geschichten", if (narrow) 22f else 34f).apply { setTextColor(Color.WHITE) })
-        storyText = text("", if (narrow) 14f else 17f, Look.BODY, Color.WHITE)
-        right.addView(storyText, lp(MATCH, WRAP).apply { topMargin = dp(4); bottomMargin = dp(10) })
-        val bar = FrameLayout(this).apply {
-            background = GradientDrawable().apply { setColor(0x4DFFFFFF); cornerRadius = dpf(7f) }
-            clipToOutline = true
-        }
-        storyProgress = View(this).apply {
-            background = GradientDrawable().apply { setColor(Look.SUN); cornerRadius = dpf(7f) }
-        }
-        bar.addView(storyProgress, FrameLayout.LayoutParams(0, MATCH))
-        right.addView(bar, lp(MATCH, dp(14)).apply { rightMargin = dp(if (narrow) 0 else 120) })
-        button.addView(right, lp(0, WRAP, 1f))
-        column.addView(button, lp(MATCH, WRAP))
-    }
 
-    private fun renderStory() {
-        val total = Rules.STORY.size
-        val done = Store.chapters.size
-        val next = Store.nextChapter()
-        storyText.text = when {
-            next == null -> "Geschafft! Du kannst jedes Kapitel nochmals spielen."
-            done > 0 -> "Weiter mit Teil ${Rules.STORY[next].part}, Kapitel ${Rules.chapterNo(next)}: ${Rules.STORY[next].title}"
-            else -> "${Rules.PARTS.size} Geschichten in Suchbildern. ${Rules.PARTS[0].teaser}"
-        }
-        val bar = storyProgress.parent as View
-        bar.contentDescription = "$done von $total Kapiteln"
-        bar.post {
-            storyProgress.layoutParams = (storyProgress.layoutParams as FrameLayout.LayoutParams).apply { width = bar.width * done / total }
-            storyProgress.requestLayout()
+        fun show(value: String, done: Int, total: Int, spoken: String) {
+            line.text = value
+            bar.contentDescription = spoken
+            fill.layoutParams = lp(0, MATCH, done.toFloat())
+            rest.layoutParams = lp(0, MATCH, (total - done).coerceAtLeast(0).toFloat())
         }
     }
 }
