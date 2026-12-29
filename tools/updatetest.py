@@ -113,7 +113,8 @@ def net(on):
     sh(f"cmd connectivity airplane-mode {'disable' if on else 'enable'}")
     end = time.time() + 60
     while on and time.time() < end:
-        if "1 received" in sh("ping -c 1 -W 2 api.github.com"):
+        # CI blocks ping, so open a connection instead.
+        if "da" in sh("nc -w 3 api.github.com 443 < /dev/null > /dev/null 2>&1 && echo da"):
             time.sleep(1)
             return
         time.sleep(1)
@@ -176,9 +177,18 @@ def offered():
         try:
             return wait("ist da. Du hast", 12)
         except AssertionError:
+            github()
             home()
             start()
     raise AssertionError("Kein Update angeboten")
+
+
+def github():
+    """Tells whether GitHub refuses to answer (at most 60 requests an hour for each address)."""
+    url = "https://api.github.com/repos/TappinoApps/Findino/releases?per_page=1"
+    pc = subprocess.run(["curl", "-sI", "-m", "10", url], capture_output=True, text=True).stdout
+    print("  GitHub vom PC:", re.findall(r"(?i)^(?:HTTP.*|x-ratelimit-(?:remaining|reset).*)$", pc, re.M),
+          "| vom Emulator:", sh(f"curl -sI -m 10 '{url}' 2>&1 | head -1"), flush=True)
 
 
 def solve(ok=True):
@@ -581,6 +591,7 @@ def main():
     # A stylus hint and the keyboard's own hints would cover the sum.
     sh("settings put secure stylus_handwriting_enabled 0; settings put secure show_ime_with_hard_keyboard 0")
     sh("logcat -c; logcat -G 8M")
+    github()
     for t in GROUPS[sys.argv[1]]:
         began = time.time()
         try:
