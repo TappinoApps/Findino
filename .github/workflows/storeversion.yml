@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-    paths: [.github/workflows/storeversion.yml, app/src/main/AndroidManifest.xml, app/src/debug/**, app/build.gradle.kts]
+    paths: [.github/workflows/storeversion.yml, app/src/main/AndroidManifest.xml, app/src/debug/**, app/src/release/**, app/build.gradle.kts]
 
 permissions:
   contents: read

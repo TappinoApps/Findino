@@ -15,16 +15,13 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * Looks on GitHub for a newer test version of the app and downloads it. Only debug builds do this ([enabled]).
+ * Looks on GitHub for a newer test version of the app and downloads it. Only debug builds contain this file.
  * Each build in CI carries its run number as versionCode and publishes the APK as release "test-<number>".
  * The download is remembered, so it can be installed later when the app was left or closed meanwhile.
  */
 object Updater {
     private const val RELEASES = "https://api.github.com/repos/TappinoApps/Findino/releases?per_page=10"
     private const val APK = "application/vnd.android.package-archive"
-
-    /** Only test versions update themselves; the Play Store version also lacks the permissions (see src/debug). */
-    val enabled = BuildConfig.DEBUG
 
     class Release(val number: Int, val tag: String, val apk: String)
 

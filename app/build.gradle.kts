@@ -49,11 +49,6 @@ android {
         }
     }
 
-    // BuildConfig.DEBUG switches the updater on in test versions only.
-    buildFeatures {
-        buildConfig = true
-    }
-
     buildTypes {
         getByName("release") {
             signingConfig = signingConfigs.findByName("upload")

@@ -76,20 +76,16 @@ class MainActivity : Screen() {
     override fun onResume() {
         super.onResume()
         refresh()
-        Updater.onChange = { offerUpdate(it) }
-        offerUpdate()
+        updates.onResume()
     }
 
     override fun onPause() {
         super.onPause()
-        Updater.onChange = null
+        updates.onPause()
         Voice.hush()
     }
 
-    /** An update found while another box was open is offered now. */
-    override fun onBoxClosed() {
-        if (Updater.onChange != null) offerUpdate()
-    }
+    override fun onBoxClosed() = updates.onBoxClosed()
 
     private fun refresh() {
         val pairs = Rules.pairs(this)

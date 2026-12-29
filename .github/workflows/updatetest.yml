@@ -38,6 +38,9 @@ jobs:
           rel=$(ls app/build/outputs/apk/release/*.apk)
           $BT/aapt2 dump permissions "$rel"
           if $BT/aapt2 dump permissions "$rel" | grep uses-permission; then echo "FEHLER Rechte zu viel"; exit 1; fi
+          # Der Updater darf gar nicht erst drin sein.
+          mkdir dex && unzip -qo "$rel" 'classes*.dex' -d dex
+          if strings -a dex/*.dex | grep -iE "api.github.com|findino/app/Updater|HttpURLConnection|DownloadManager"; then echo "FEHLER Updater im Release-Build"; exit 1; fi
           $BT/zipalign -f -p 4 "$rel" apks/store.apk
           $BT/apksigner sign --ks app/debug.keystore --ks-pass pass:android apks/store.apk
           GITHUB_RUN_NUMBER=9000 ./gradlew assembleDebug --no-daemon
