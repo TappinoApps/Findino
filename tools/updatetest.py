@@ -468,24 +468,24 @@ def t_failed_download():
 
 
 def t_failed_while_away():
-    # Asked for without a connection, so Android has not reserved any room for it yet.
-    fresh()
-    offered()
-    tap("^Herunterladen$")
-    net(False)
+    for killed in (False, True):
+        fresh()
+        begin_paused()
+        home()
+        if killed:
+            kill()
+        # A full disk also breaks Android's own services here, so the failure (no room, 498) is entered by hand.
+        sh(f"content update --uri content://downloads/all_downloads/{downloads()[-1][0]} --bind status:i:498")
+        assert downloads()[-1][1] == 498, downloads()
+        net(True)
+        start()
+        wait("Hat nicht geklappt")
+        assert not find("Wird geladen"), "Alte Box noch da"
+    tap("^Nochmals versuchen$")
     solve()
     wait("Wird geladen")
-    home()
-    fill()
-    net(True)
-    end = time.time() + 90
-    while time.time() < end and not (downloads() and downloads()[-1][1] >= 400):
-        time.sleep(2)
-    print("  Downloads:", downloads())
-    sh("rm -f /data/local/tmp/voll")
-    start()
-    wait("Hat nicht geklappt")
-    wait("^Nochmals versuchen$")
+    downloaded()
+    wait(INSTALLER, 30)
 
 
 # ---------- Old files ----------

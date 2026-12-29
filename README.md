@@ -52,6 +52,8 @@ Bei jedem Push auf `master` baut GitHub Actions die APK (`.github/workflows/andr
 
 Danach aktualisiert sich die Test-Version selbst: Beim Start sucht sie auf GitHub nach einer neueren, lädt sie herunter und öffnet die Installation (`Updater.kt`; von Hand im Elternbereich unter «Version»). Das gibt es nur in Debug-Builds. Der Release-Build für Google Play sucht nicht und hat weder das Recht für das Internet noch das zum Installieren (`app/src/debug/AndroidManifest.xml`).
 
+Der Workflow «Update-Test» (`tools/updatetest.py`) prüft das im Emulator mit der echten neuesten Test-Version: herunterladen, installieren, abbrechen, drehen, App verlassen, ohne Netz. Er schaut auch, ob die Startseite in jede Grösse passt und ob der Release-Build keine Rechte hat. Fotos hängen am Lauf.
+
 ## Aufbau
 
 | Pfad | Inhalt |
