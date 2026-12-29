@@ -52,9 +52,17 @@ def game(name, pair, found):
     sh("input keyevent BACK")
 
 
+def tidy():
+    """The status bar for pictures: 9:30, full battery, no notifications."""
+    sh("settings put global sysui_demo_allowed 1")
+    for c in ("enter", "clock -e hhmm 0930", "battery -e level 100 -e plugged false", "network -e wifi show -e level 4", "notifications -e visible false"):
+        sh(f"am broadcast -a com.android.systemui.demo -e command {c}")
+
+
 def device(kind, size, density, games):
     sh(f"wm size {size}; wm density {density}")
-    time.sleep(6)
+    time.sleep(10)
+    tidy()
     state()
     start()
     wait("^Suchbilder$", 40)
@@ -82,9 +90,6 @@ print(adb("install", "-r", APK, timeout=240))
 sh("settings put system accelerometer_rotation 0; settings put secure immersive_mode_confirmations confirmed")
 for w in ("window_animation_scale", "transition_animation_scale"):
     sh(f"settings put global {w} 0")
-# A tidy status bar: 9:30, full battery, no notifications.
-sh("settings put global sysui_demo_allowed 1")
-for c in ("enter", "clock -e hhmm 0930", "battery -e level 100 -e plugged false", "network -e wifi show -e level 4", "notifications -e visible false"):
-    sh(f"am broadcast -a com.android.systemui.demo -e command {c}")
 device("handy", "1080x1920", 420, [("hof1", 3), ("meer1", 2), ("dsch1", 3)])
-device("tablet", "1920x1080", 240, [("hof1", 3), ("meer1", 2), ("dsch1", 3)])
+# Just under 600 dp high: from there on, Android shows a taskbar with the logos of other apps.
+device("tablet", "1920x1080", 300, [("hof1", 3), ("meer1", 2), ("dsch1", 3)])
