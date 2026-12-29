@@ -167,6 +167,7 @@ def files():
 def install(apk, *flags):
     out = adb("install", "-r", "-d", *flags, f"{APKS}/{apk}", timeout=240)
     assert "Success" in out, out
+    time.sleep(5)  # Android still ends the old version for a moment.
 
 
 def fresh(apk="alt.apk", allow=True):
@@ -435,9 +436,9 @@ def t_start_offline():
 
 
 def fill():
-    """Leaves too little room for the APK, so that Android really fails the download."""
+    """Leaves too little room for the APK (about 125 MB), but enough for Android itself, so that Android really fails the download."""
     free = int(sh("df -k /data | tail -1").split()[3])
-    sh(f"fallocate -l {free - 60 * 1024}K /data/local/tmp/voll", timeout=120)
+    sh(f"fallocate -l {free - 110 * 1024}K /data/local/tmp/voll", timeout=120)
 
 
 def failed():
@@ -517,7 +518,7 @@ def t_parent_area():
     tap("^Später$")
     tap("^Elternbereich$")
     solve()
-    wait("Elternbereich")
+    wait("^Sprechtempo$")
     for _ in range(12):
         if find("Nach Update suchen"):
             break
@@ -531,13 +532,14 @@ def t_parent_area():
 
 # ---------- Start page ----------
 
-SIZES = {  # size in pixels, density: the dp sizes of real devices
-    "handy_klein_320x568": ("640x1136", 320),
-    "handy_360x640": ("720x1280", 320),
-    "handy_360x780": ("1080x2340", 480),
-    "handy_411x914": ("1080x2400", 420),
-    "tablet_klein_600x960": ("1200x1920", 320),
-    "tablet_800x1280": ("1600x2560", 320),
+SIZES = {  # size in pixels, density, text size: the dp sizes of real devices
+    "handy_klein_320x568": ("640x1136", 320, 1.0),
+    "handy_360x640": ("720x1280", 320, 1.0),
+    "handy_360x780": ("1080x2340", 480, 1.0),
+    "handy_411x914": ("1080x2400", 420, 1.0),
+    "handy_360x780_schrift_1.3": ("1080x2340", 480, 1.3),
+    "tablet_klein_600x960": ("1200x1920", 320, 1.0),
+    "tablet_800x1280": ("1600x2560", 320, 1.0),
 }
 
 
@@ -550,21 +552,34 @@ def t_start_page():
     net(False)
     kill()
     start()
-    for name, (size, density) in SIZES.items():
+    bad = []
+    for name, (size, density, font) in SIZES.items():
         w, h = map(int, size.split("x"))
         for way in ("hoch", "quer"):
-            sh(f"wm size {size if way == 'hoch' else f'{h}x{w}'}; wm density {density}")
+            sw, shh = (w, h) if way == "hoch" else (h, w)
+            sh(f"wm size {sw}x{shh}; wm density {density}; settings put system font_scale {font}")
             time.sleep(4)
             start()
             time.sleep(3)
             foto(f"{name}_{way}")
-            seen = nodes()
-            sw, shh = (w, h) if way == "hoch" else (h, w)
-            for label in ("Fips' Geschichten", "Suchbilder", "Elternbereich"):
-                n = next((n for n in seen if n[0].startswith(label)), None)
-                note = "fehlt" if not n else f"{n[3]}" + ("" if n[3][3] <= shh and n[3][2] <= sw else " RAGT HINAUS")
-                print(f"  {name}_{way} {label}: {note}")
+            seen = [n for n in nodes() if n[1] == P]
+            # The lowest and the outermost things: all in view without scrolling, and nothing on top of each other.
+            boxes = {}
+            for label in ("Sticker-Album", "Elternbereich", "Was möchtest", "Fips' Geschichten", "10 Gesch|.* Geschichten zum", "0 von 90", "Suchbilder", ".* Welten,", "0 von 227"):
+                n = next((n for n in seen if re.match(label, n[0])), None)
+                if n:
+                    boxes[label] = n[3]
+                elif label != "Was möchtest" or way == "hoch":
+                    bad.append(f"{name}_{way}: {label} fehlt")
+            for a, x in boxes.items():
+                if x[3] - x[1] < 6 or x[2] > sw or x[3] > shh:
+                    bad.append(f"{name}_{way}: {a} abgeschnitten {x}")
+                for b, y in boxes.items():
+                    if a < b and min(x[2], y[2]) > max(x[0], y[0]) and min(x[3], y[3]) > max(x[1], y[1]):
+                        bad.append(f"{name}_{way}: {a} {x} überlappt {b} {y}")
+    sh("settings put system font_scale 1.0")
     sh("wm size reset; wm density reset")
+    assert not bad, "; ".join(bad)
 
 
 # ---------- Release build ----------
@@ -579,7 +594,7 @@ def t_release():
     absent("Neue Version", 6)
     tap("^Elternbereich$")
     solve()
-    wait("Elternbereich")
+    wait("^Sprechtempo$")
     seen = set()
     for i in range(14):
         seen |= set(texts())
@@ -627,6 +642,9 @@ def main():
     crashes = adb("logcat", "-d", "-s", "AndroidRuntime:E")
     with open("fotos/protokoll.txt", "w") as f:
         f.write(adb("logcat", "-d", "-v", "time", "-s", "AndroidRuntime:*", "DownloadManager:*", "ActivityTaskManager:I"))
+        # Every rebuild of a screen, for example because Android changed its colors just after booting.
+        f.write("\n" + adb("logcat", "-d", "-v", "time", "-b", "events", "-s", "wm_relaunch_activity", "wm_relaunch_resume_activity",
+                           "am_relaunch_activity", "am_relaunch_resume_activity", "am_proc_died", "configuration_changed"))
     mine = f"Process: {P}" in crashes
     if mine:
         print(crashes)

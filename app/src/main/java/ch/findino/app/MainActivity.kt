@@ -24,10 +24,16 @@ class MainActivity : Screen() {
     /** Each sets one size of the page for a compactness from 0 (as designed) to 1 (tightest). */
     private val compactors = mutableListOf<(Float) -> Unit>()
 
+    /** What the pictures of the doors give up in height (in pixels) when a compact page is still too tall. */
+    private var pictureCut = 0
+
     private val narrow get() = resources.configuration.screenWidthDp < 600
 
     /** A phone held sideways: only the doors and one slim row fit. */
     private val low get() = resources.configuration.screenHeightDp < 480
+
+    /** The doors stand one below the other; sideways even a small phone has no room for that. */
+    private val stacked get() = narrow && !low
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -130,7 +136,8 @@ class MainActivity : Screen() {
                 maxLines = 6
             }
             compactors += { f -> bubble.textSize = shrink(17f, f, 0.12f) }
-            right.addView(bubble, lp(dp(540), WRAP).apply { topMargin = dp(10) })
+            // Up to 540 dp wide, narrower on a small tablet held upright.
+            right.addView(MaxWidth(this, dp(540)).apply { addView(bubble, lp(MATCH, WRAP)) }, lp(MATCH, WRAP).apply { topMargin = dp(10) })
         }
         hero.addView(right, lp(0, WRAP, 1f))
         return hero
@@ -156,8 +163,9 @@ class MainActivity : Screen() {
     }
 
     /**
-     * Scrolls the page, but where it is only a little too tall (at most [MAX_OVERFLOW] of the screen),
-     * it first makes the spacing and the text a bit smaller, step by step, until the page fits.
+     * Scrolls the page, but where it is too tall, it first makes the spacing and the text a bit smaller, step by step,
+     * and then the pictures of the doors lower, until the page fits. Only where that is not enough
+     * (very large text on a small phone) it stays as designed and scrolls.
      */
     private inner class FitScrollView : ScrollView(this@MainActivity) {
         private var fittedFor = 0L
@@ -178,32 +186,42 @@ class MainActivity : Screen() {
             if (child != null && MeasureSpec.getMode(heightMeasureSpec) != MeasureSpec.UNSPECIFIED && viewport > 0 && width > 0 && key != fittedFor) {
                 fittedFor = key
                 val childWidth = MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY)
-                fun heightAt(f: Float): Int {
-                    compact(f)
+                fun heightAt(f: Float, cut: Int = 0): Int {
+                    compact(f, cut)
                     child.measure(childWidth, MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED))
                     return child.measuredHeight
                 }
                 val full = heightAt(0f)
-                if (full > viewport && full <= viewport * (1f + MAX_OVERFLOW)) {
+                if (full > viewport) {
+                    var height = full
                     for (step in 1..COMPACT_STEPS) {
-                        if (heightAt(step / COMPACT_STEPS.toFloat()) <= viewport) break
+                        height = heightAt(step / COMPACT_STEPS.toFloat())
+                        if (height <= viewport) break
+                    }
+                    if (height > viewport) {
+                        val rows = if (stacked) 2 else 1
+                        val cut = (height - viewport + rows - 1) / rows
+                        val fits = story.pictureHeight - cut >= dp(MIN_PICTURE) && heightAt(1f, cut) <= viewport
+                        if (!fits) heightAt(0f)
                     }
                 }
             }
             super.onMeasure(widthMeasureSpec, heightMeasureSpec)
         }
 
-        private fun compact(f: Float) {
-            if (f == compactness) return
+        private fun compact(f: Float, cut: Int) {
+            if (f == compactness && cut == pictureCut) return
             compactness = f
+            pictureCut = cut
             compactors.forEach { it(f) }
         }
     }
 
     private companion object {
-        /** How much taller than the screen the page may be and still be squeezed to fit. */
-        const val MAX_OVERFLOW = 0.10f
         const val COMPACT_STEPS = 4
+
+        /** The pictures of the doors never get lower than this (in dp). */
+        const val MIN_PICTURE = 56
     }
 
     // ---------- The two doors ----------
@@ -212,7 +230,7 @@ class MainActivity : Screen() {
     private fun buildDoors() {
         val h = resources.configuration.screenHeightDp
         val imageH = dp(when {
-            narrow -> ((h - 470) / 2).coerceIn(110, 230)
+            stacked -> ((h - 470) / 2).coerceIn(110, 230)
             low -> (h - 230).coerceIn(110, 230)
             else -> (h - 520).coerceIn(160, 340)
         })
@@ -222,8 +240,8 @@ class MainActivity : Screen() {
         pictures = Door("Suchbilder", "hof1", intArrayOf(rgb("#2fae62"), rgb("#1f8a4c")), imageH) {
             startActivity(Intent(this, PicturesActivity::class.java))
         }
-        val doors = LinearLayout(this).apply { orientation = if (narrow) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL }
-        if (narrow) {
+        val doors = LinearLayout(this).apply { orientation = if (stacked) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL }
+        if (stacked) {
             doors.addView(story, lp(MATCH, WRAP))
             doors.addView(pictures, lp(MATCH, WRAP).apply { topMargin = dp(14) })
             compactors += { f -> pictures.setMargins(dp(shrink(14, f, 0.5f)), 0) }
@@ -240,6 +258,10 @@ class MainActivity : Screen() {
         private val fill = View(context)
         private val rest = View(context)
         private val bar = LinearLayout(context)
+        private val img = ImageView(context)
+
+        /** The height of the picture as it is laid out now, in pixels. */
+        val pictureHeight get() = img.layoutParams.height
 
         init {
             orientation = VERTICAL
@@ -248,10 +270,8 @@ class MainActivity : Screen() {
                 setStroke(dp(3), Look.line)
             }, Look.line, dpf(4f)), 26f)
             setPadding(dp(8), dp(8), dp(12), dp(16))
-            val img = ImageView(context).apply {
-                scaleType = ImageView.ScaleType.CENTER_CROP
-                roundCornersOf(this, dpf(18f))
-            }
+            img.scaleType = ImageView.ScaleType.CENTER_CROP
+            roundCornersOf(img, dpf(18f))
             Rules.pairs(context).find { it.id == picture }?.let { p ->
                 Thread {
                     val bmp = assetBitmap(p.a, 2)
@@ -272,7 +292,7 @@ class MainActivity : Screen() {
             addView(bar, lp(MATCH, dp(12)).apply { topMargin = dp(8); leftMargin = dp(8); rightMargin = dp(8) })
             setOnClickListener { open() }
             compactors += { f ->
-                img.setHeight(Math.round(shrink(imageH.toFloat(), f, 0.15f)))
+                img.setHeight(Math.round(shrink(imageH.toFloat(), f, 0.15f)) - pictureCut)
                 label.textSize = shrink(if (narrow || low) 26f else 34f, f, 0.17f)
                 line.textSize = shrink(if (narrow || low) 14f else 17f, f, 0.12f)
                 setPadding(dp(8), dp(8), dp(12), dp(shrink(16, f, 0.4f)))
