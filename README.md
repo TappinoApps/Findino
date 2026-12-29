@@ -4,14 +4,16 @@ Suchbild-Spiel für Kinder und Eltern als Android-App: Zwei fast gleiche Bilder 
 
 Diese Version ist in Kotlin geschrieben, direkt auf dem Android-Framework und ohne fremde Bibliotheken (Aufbau wie bei [Pintino](https://github.com/TappinoApps/Pintino)). Sie ersetzt die frühere Web-Version mit Capacitor.
 
-![Gemaltes Suchbild «Bauernhof» mit zwei gefundenen Unterschieden](docs/screenshots/game.jpg)
+![Suchbild «Bauernhof» mit drei gefundenen Unterschieden](docs/store/tablet-2-hof1.png)
 
 | | |
 | --- | --- |
-| ![Menü mit Fips und den Altersstufen](docs/screenshots/menu.jpg) | ![Zusammengesetztes Bild in der Welt «Weltraum»](docs/screenshots/world.jpg) |
-| Menü: Altersstufe wählen, allein oder zu zweit | Eine Welt: jedes Bild wird neu zusammengesetzt |
-| ![Karte der Geschichte «Fips und die Zauberkamera»](docs/screenshots/story.jpg) | ![Suchbild «Unterwasser» im Nachtmodus](docs/screenshots/night.jpg) |
-| Die Geschichte in neun Kapiteln | Dunkler Look im Nachtmodus |
+| ![Startseite mit den Türen zu Geschichten und Suchbildern](docs/store/tablet-1-start.png) | ![Alle Suchbilder, nach Welten geordnet](docs/store/tablet-5-suchbilder.png) |
+| Startseite: zwei Türen | Suchbilder, nach Welten geordnet |
+| ![Karte der Geschichte «Fips im Wolkenland»](docs/store/tablet-6-geschichten.png) | ![Suchbild «Weltraum» im Nachtmodus](docs/store/tablet-8-nacht.png) |
+| Geschichten in Kapiteln | Dunkler Look im Nachtmodus |
+
+Alle Bilder für Google Play (Handy und Tablet) liegen in `docs/store`. Der Workflow «Store-Bilder» macht sie neu.
 
 ## Was drin ist
 
