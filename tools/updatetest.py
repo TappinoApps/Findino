@@ -201,6 +201,7 @@ def github():
     pc = subprocess.run(["curl", "-sI", "-m", "10", url], capture_output=True, text=True).stdout
     print("  GitHub vom PC:", re.findall(r"(?i)^(?:HTTP.*|x-ratelimit-(?:remaining|reset).*)$", pc, re.M),
           flush=True)
+    return "x-ratelimit-remaining: 0" not in pc.lower()
 
 
 def solve(ok=True):
@@ -490,10 +491,11 @@ def t_failed_while_away():
         print(sh("sqlite3 /data/data/com.android.providers.downloads/databases/downloads.db "
                  f"'update downloads set status={status} where _id={downloads()[-1][0]}' 2>&1"))
         assert downloads()[-1][1] == status, downloads()
-        net(True)
+        # Still offline: with a connection, Android would try the one without room again.
         start()
         wait("Hat nicht geklappt")
         assert not find("Wird geladen"), "Alte Box noch da"
+        net(True)
     tap("^Nochmals versuchen$")
     solve()
     wait("Wird geladen")
@@ -639,8 +641,17 @@ def main():
     sh("settings put system accelerometer_rotation 0; settings put secure immersive_mode_confirmations confirmed")
     # A stylus hint and the keyboard's own hints would cover the sum.
     sh("settings put secure stylus_handwriting_enabled 0; settings put secure show_ime_with_hard_keyboard 0")
+    # A new Android changes its look some time after booting, which rebuilds the screens: wait until that is over.
+    before, end = None, time.time() + 90
+    while time.time() < end:
+        now = sh("logcat -d -b events -s configuration_changed | grep -c configuration_changed")
+        if now == before:
+            break
+        before = now
+        time.sleep(20)
     sh("logcat -c; logcat -G 8M")
-    github()
+    if not github() and sys.argv[1] not in ("startseite", "release"):
+        sys.exit("GitHub antwortet dieser Adresse gerade nicht mehr (Grenze pro Stunde): Job nochmals starten.")
     for t in GROUPS[sys.argv[1]]:
         began = time.time()
         try:
