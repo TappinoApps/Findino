@@ -166,6 +166,7 @@ object Updater {
             context.startActivity(Intent(Intent.ACTION_VIEW)
                 .setDataAndType(uri, APK)
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK))
+            quiet = false // Whoever cancels there gets the offer again on the return to the menu.
             true
         } catch (_: Exception) {
             false
