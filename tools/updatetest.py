@@ -112,20 +112,30 @@ def kill():
 def net(on):
     sh(f"cmd connectivity airplane-mode {'disable' if on else 'enable'}")
     end = time.time() + 60
-    while on and time.time() < end:
+    while time.time() < end:
         # CI blocks ping, so open a connection instead.
-        if "da" in sh("nc -w 3 api.github.com 443 < /dev/null > /dev/null 2>&1 && echo da"):
+        if ("da" in sh("nc -w 3 api.github.com 443 < /dev/null > /dev/null 2>&1 && echo da")) == on:
             time.sleep(1)
             return
         time.sleep(1)
     if on:
+        print(sh("settings get global airplane_mode_on; nc -w 3 api.github.com 443 < /dev/null; dumpsys connectivity | grep -m3 NetworkAgentInfo"))
         raise RuntimeError("Der Emulator kommt nicht ins Netz")
-    time.sleep(1)
+    raise RuntimeError("Der Emulator ist trotz Flugmodus im Netz")
 
 
 def rotate(r):
-    sh(f"settings put system user_rotation {r}")
+    """0 is upright, 1 sideways (on a phone)."""
+    sh(f"settings put system accelerometer_rotation 0; settings put system user_rotation {r}")
+    sh(f"cmd window user-rotation lock {r} || cmd window set-user-rotation lock {r}")
     time.sleep(2.5)
+
+
+def turn(r):
+    """Turns the phone with the app in front and makes sure that the app really turned."""
+    rotate(r)
+    b = next(n[3] for n in nodes() if n[1] == P)
+    assert (b[2] - b[0] > b[3] - b[1]) == bool(r), f"Nicht gedreht: {b}"
 
 
 def version():
@@ -133,9 +143,10 @@ def version():
 
 
 def downloads():
-    """Android's list of downloads: (id, status, file); 200 is finished, 4xx is failed."""
-    out = sh("content query --uri content://downloads/all_downloads --projection _id:status:_data")
-    return [(int(i), int(s), d) for i, s, d in re.findall(r"_id=(\d+), status=(\d+), _data=(.*)", out)]
+    """Findino's downloads in Android's list: (id, status, file); 200 is finished, 4xx is failed."""
+    out = "\n".join(l for l in sh("content query --uri content://downloads/all_downloads --projection _id:status:_data:title").splitlines()
+                    if "title=Findino" in l)
+    return [(int(i), int(s), d) for i, s, d in re.findall(r"_id=(\d+), status=(\d+), _data=(.*?), title=", out)]
 
 
 def downloaded(secs=240):
@@ -180,7 +191,7 @@ def offered():
             github()
             home()
             start()
-    raise AssertionError("Kein Update angeboten")
+    raise AssertionError("Kein Update angeboten (hat GitHub mit 403 geantwortet?)")
 
 
 def github():
@@ -188,7 +199,7 @@ def github():
     url = "https://api.github.com/repos/TappinoApps/Findino/releases?per_page=1"
     pc = subprocess.run(["curl", "-sI", "-m", "10", url], capture_output=True, text=True).stdout
     print("  GitHub vom PC:", re.findall(r"(?i)^(?:HTTP.*|x-ratelimit-(?:remaining|reset).*)$", pc, re.M),
-          "| vom Emulator:", sh(f"curl -sI -m 10 '{url}' 2>&1 | head -1"), flush=True)
+          flush=True)
 
 
 def solve(ok=True):
@@ -324,7 +335,7 @@ def t_kill_while_loading():
 
 def turned(pattern, name):
     for r in (1, 0):
-        rotate(r)
+        turn(r)
         wait(pattern, 12)
         foto(f"{name}_{'quer' if r else 'hoch'}")
 
@@ -335,13 +346,15 @@ def t_rotate_offer_and_gate():
     turned("^Herunterladen$", "angebot")
     tap("^Herunterladen$")
     wait("Nur für Eltern")
-    rotate(1)
-    wait("^Herunterladen$|Nur für Eltern", 12)
+    turn(1)
+    wait("^Herunterladen$", 12)
     foto("aufgabe_quer")
-    rotate(0)
-    wait("^Herunterladen$|Nur für Eltern", 12)
-    # Turned away on another page: still not lost.
+    turn(0)
+    wait("^Herunterladen$", 12)
+    # Declined: it does not come back by turning.
     tap("^Später$")
+    absent("^Herunterladen$")
+    turn(1)
     absent("^Herunterladen$")
 
 
@@ -357,14 +370,14 @@ def t_rotate_loading_and_ready():
     turned("^Jetzt installieren$", "bereit")
     tap("^Jetzt installieren$")
     wait("Nur für Eltern")
-    rotate(1)
-    wait("^Jetzt installieren$|Nur für Eltern", 12)
+    turn(1)
+    wait("^Jetzt installieren$", 12)
 
 
 def t_rotate_failed():
     failed()
     for r in (1, 0):
-        rotate(r)
+        turn(r)
         wait("^Nochmals versuchen$|^Herunterladen$", 20)
         foto(f"fehler_{r}")
 
@@ -454,8 +467,13 @@ def t_failed_download():
 
 
 def t_failed_while_away():
+    # Asked for without a connection, so Android has not reserved any room for it yet.
     fresh()
-    begin_paused()
+    offered()
+    tap("^Herunterladen$")
+    net(False)
+    solve()
+    wait("Wird geladen")
     home()
     fill()
     net(True)
@@ -527,8 +545,11 @@ def t_start_page():
     fresh()
     for w in ("window_animation_scale", "transition_animation_scale", "animator_duration_scale"):
         sh(f"settings put global {w} 0")
-    offered()
-    tap("^Später$")
+    # Without a connection no box about an update covers the page.
+    home()
+    net(False)
+    kill()
+    start()
     for name, (size, density) in SIZES.items():
         w, h = map(int, size.split("x"))
         for way in ("hoch", "quer"):

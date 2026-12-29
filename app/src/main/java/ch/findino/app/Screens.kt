@@ -184,8 +184,9 @@ abstract class Screen : Activity() {
     // ---------- Building blocks of boxes ----------
 
     fun LinearLayout.title(value: String) {
-        addView(heading(value, 30f).apply { gravity = Gravity.CENTER }, lp(WRAP, WRAP).apply {
-            topMargin = dp(4); bottomMargin = dp(8); gravity = Gravity.CENTER_HORIZONTAL
+        // As wide as the box: in a view of just the text's width, the last slanted letter would be cut off.
+        addView(heading(value, 30f).apply { gravity = Gravity.CENTER }, lp(MATCH, WRAP).apply {
+            topMargin = dp(4); bottomMargin = dp(8)
         })
     }
 
