@@ -48,6 +48,10 @@ object Updater {
     private var checked = false
     private var checking = false
     private var listening = false
+    private var watching = false
+
+    /** The download whose end the menu already knows, so that it is not reported twice. */
+    private var reported = -1L
 
     fun current(context: Context): Long =
         context.packageManager.getPackageInfo(context.packageName, 0).longVersionCode
@@ -116,7 +120,10 @@ object Updater {
         val release = Release(p.getInt("number", 0), p.getString("tag", "")!!, p.getString("apk", "")!!)
         val state = if (release.number <= current(context)) State.None else query(context, id, release)
         if (state === State.None) forget(context)
-        if (state is State.Loading) listen(context)
+        if (state is State.Loading) {
+            listen(context)
+            watch(context)
+        }
         return state
     }
 
@@ -191,6 +198,11 @@ object Updater {
         if (old.isNotEmpty()) manager(context).remove(*old.toLongArray())
     }
 
+    /** The menu has just offered the finished download: a late message about its end must not open the installer as well. */
+    fun offered(context: Context) {
+        reported = downloadId(context)
+    }
+
     /** Android lets only the app in front open the installer: otherwise the menu offers it on the next return. */
     private fun listen(context: Context) {
         if (listening) return
@@ -198,12 +210,44 @@ object Updater {
         val app = context.applicationContext
         app.registerReceiver(object : BroadcastReceiver() {
             override fun onReceive(c: Context, intent: Intent) {
-                if (intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1) != downloadId(app)) return
-                val state = state(app)
-                if (state !is State.Ready && state !is State.Failed) return
+                if (intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1) == downloadId(app)) report(app)
+            }
+        }, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE), Context.RECEIVER_EXPORTED)
+    }
+
+    /**
+     * Looks after the download while the menu is in front: Android sends no message when it gives up
+     * for lack of space, or when the download is cancelled in the notifications.
+     */
+    private fun watch(context: Context) {
+        if (watching) return
+        watching = true
+        val app = context.applicationContext
+        val main = Handler(Looper.getMainLooper())
+        main.postDelayed(object : Runnable {
+            override fun run() {
+                if (onChange != null && state(app) is State.Loading) {
+                    main.postDelayed(this, 2000)
+                    return
+                }
+                watching = false
+                if (onChange != null) report(app)
+            }
+        }, 2000)
+    }
+
+    /** Tells the menu once that the download has ended, or that it is gone. */
+    private fun report(app: Context) {
+        val id = downloadId(app)
+        if (id >= 0 && id == reported) return
+        when (state(app)) {
+            is State.Ready, is State.Failed -> {
+                reported = id
                 quiet = false
                 onChange?.invoke(true)
             }
-        }, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE), Context.RECEIVER_EXPORTED)
+            State.None -> onChange?.invoke(false)
+            is State.Loading -> {}
+        }
     }
 }

@@ -543,6 +543,7 @@ abstract class Screen : Activity() {
 
     /** The new version was downloaded while the app was not in front, or its installation was cancelled. */
     private fun readyBox(r: Updater.Release, gate: Boolean = true) = updateDialog {
+        Updater.offered(this@Screen)
         title("Neue Version")
         para("Findino ${r.tag} ist geladen und kann installiert werden.")
         buttons(

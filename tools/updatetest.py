@@ -459,6 +459,7 @@ def failed():
 def t_failed_download():
     failed()
     foto("fehler")
+    print("  Downloads:", downloads())
     tap("^Nochmals versuchen$")
     wait("Nur für Eltern")
     solve()
@@ -467,16 +468,28 @@ def t_failed_download():
     wait(INSTALLER, 30)
 
 
+def t_cancelled_in_front():
+    """The download disappears, as when it is cancelled in the notifications."""
+    fresh()
+    begin_paused()
+    sh(f"content delete --uri content://downloads/all_downloads/{downloads()[-1][0]}")
+    net(True)
+    wait("^Herunterladen$", 15)
+    assert not find("Wird geladen"), "Alte Box noch da"
+
+
 def t_failed_while_away():
-    for killed in (False, True):
+    # 198: no room, which Android ends without a message; 498: failed for good.
+    for killed, status in ((False, 198), (True, 498)):
         fresh()
         begin_paused()
         home()
         if killed:
             kill()
-        # A full disk also breaks Android's own services here, so the failure (no room, 498) is entered by hand.
-        sh(f"content update --uri content://downloads/all_downloads/{downloads()[-1][0]} --bind status:i:498")
-        assert downloads()[-1][1] == 498, downloads()
+        # A full disk also breaks Android's own services here, so the failure is entered by hand.
+        print(sh("sqlite3 /data/data/com.android.providers.downloads/databases/downloads.db "
+                 f"'update downloads set status={status} where _id={downloads()[-1][0]}' 2>&1"))
+        assert downloads()[-1][1] == status, downloads()
         net(True)
         start()
         wait("Hat nicht geklappt")
@@ -612,7 +625,7 @@ GROUPS = {
     "beenden": [t_leave_and_kill, t_kill_while_loading, t_delete_old],
     "drehen": [t_rotate_offer_and_gate, t_rotate_loading_and_ready, t_rotate_failed],
     "abbruch": [t_cancel_installer, t_cancel_automatic_installer, t_parent_area],
-    "netz": [t_start_offline, t_failed_download, t_failed_while_away],
+    "netz": [t_start_offline, t_failed_download, t_cancelled_in_front, t_failed_while_away],
     "startseite": [t_start_page],
     "release": [t_release],
 }
