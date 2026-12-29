@@ -19,6 +19,10 @@ class MainActivity : Screen() {
     private lateinit var albumButton: TextView
     private lateinit var story: Door
     private lateinit var pictures: Door
+    private lateinit var page: FitScrollView
+
+    /** Each sets one size of the page for a compactness from 0 (as designed) to 1 (tightest). */
+    private val compactors = mutableListOf<(Float) -> Unit>()
 
     private val narrow get() = resources.configuration.screenWidthDp < 600
 
@@ -30,6 +34,7 @@ class MainActivity : Screen() {
         column = MaxWidth(this, dp(1120)).apply {
             setPadding(dp(if (narrow) 12 else 24), dp(12), dp(if (narrow) 12 else 24), dp(if (low) 12 else 24))
         }
+        compactors += { f -> column.setPadding(column.paddingLeft, dp(shrink(12, f, 0.6f)), column.paddingRight, dp(shrink(if (low) 12 else 24, f, 0.65f))) }
         if (low) {
             column.addView(LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
@@ -42,31 +47,42 @@ class MainActivity : Screen() {
                 gravity = Gravity.END
                 addView(topButtons())
             }, lp(MATCH, WRAP))
-            column.addView(hero(), lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
-            column.addView(heading("Was möchtest du spielen?", if (narrow) 21f else 24f), lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
+            val hero = hero()
+            column.addView(hero, lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
+            val question = heading("Was möchtest du spielen?", if (narrow) 21f else 24f)
+            column.addView(question, lp(MATCH, WRAP).apply { topMargin = dp(6); bottomMargin = dp(10) })
+            compactors += { f ->
+                question.textSize = shrink(if (narrow) 21f else 24f, f, 0.12f)
+                for (v in listOf(hero, question)) v.setMargins(dp(shrink(6, f, 0.55f)), dp(shrink(10, f, 0.5f)))
+            }
         }
         buildDoors()
-        setContentView(ScrollView(this).apply {
+        page = FitScrollView().apply {
             fitsSystemWindows = true
             isFillViewport = true
             addView(FrameLayout(context).apply {
                 addView(column, FrameLayout.LayoutParams(MATCH, WRAP, Gravity.CENTER_HORIZONTAL))
             })
-        })
+        }
+        setContentView(page)
     }
 
     override fun onResume() {
         super.onResume()
         refresh()
-        if (!Updater.checkedThisRun && Updater.enabled(this)) {
-            Updater.checkedThisRun = true
-            Updater.check(this, { r -> if (r != null && !isFinishing && !boxOpen) updateBox(r) })
-        }
+        Updater.onChange = { offerUpdate(it) }
+        offerUpdate()
     }
 
     override fun onPause() {
         super.onPause()
+        Updater.onChange = null
         Voice.hush()
+    }
+
+    /** An update found while another box was open is offered now. */
+    override fun onBoxClosed() {
+        if (Updater.onChange != null) offerUpdate()
     }
 
     private fun refresh() {
@@ -83,6 +99,7 @@ class MainActivity : Screen() {
         pictures.show(if (solved > 0) "$solved von ${pairs.size} Bildern gelöst"
             else "${pairs.map { Rules.pairWorld(it.id) }.distinct().size} Welten, ${pairs.size} Bilder",
             solved, pairs.size, "$solved von ${pairs.size} Bildern")
+        page.fitAgain()
     }
 
     private fun topButtons() = Flow(this, dp(10), center = false).apply {
@@ -99,18 +116,94 @@ class MainActivity : Screen() {
             gravity = Gravity.CENTER_VERTICAL
         }
         val foxSize = if (small) 64 else 170
-        hero.addView(foxView(), lp(dp(foxSize), dp(foxSize)).apply { rightMargin = dp(if (small) 10 else 24) })
+        val fox = foxView()
+        hero.addView(fox, lp(dp(foxSize), dp(foxSize)).apply { rightMargin = dp(if (small) 10 else 24) })
+        compactors += { f -> fox.resize(dp(shrink(foxSize, f, 0.2f))) }
         val right = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        right.addView(ComicTitle(this, "Findino", if (small) 46f else 68f))
+        val title = ComicTitle(this, "Findino", if (small) 46f else 68f)
+        right.addView(title)
+        compactors += { f -> title.size = shrink(if (small) 46f else 68f, f, 0.16f) }
         if (!small) {
-            right.addView(Bubble(this).apply {
+            val bubble = Bubble(this).apply {
                 text = "Hallo, ich bin Fips, der Detektiv-Fuchs. Willkommen bei Findino! In meinen Bildern hat sich etwas verändert. Hilfst du mir, die Unterschiede zu finden?"
                 typeface = Look.BODY
                 maxLines = 6
-            }, lp(dp(540), WRAP).apply { topMargin = dp(10) })
+            }
+            compactors += { f -> bubble.textSize = shrink(17f, f, 0.12f) }
+            right.addView(bubble, lp(dp(540), WRAP).apply { topMargin = dp(10) })
         }
         hero.addView(right, lp(0, WRAP, 1f))
         return hero
+    }
+
+    // ---------- Fitting the page to the screen ----------
+
+    /** [value] made smaller by up to [by] (a share of it) at compactness [f]. */
+    private fun shrink(value: Int, f: Float, by: Float) = Math.round(value * (1f - by * f))
+    private fun shrink(value: Float, f: Float, by: Float) = value * (1f - by * f)
+
+    private fun View.resize(size: Int) {
+        layoutParams.width = size
+        setHeight(size)
+    }
+
+    private fun View.setHeight(height: Int) {
+        layoutParams = layoutParams.apply { this.height = height }
+    }
+
+    private fun View.setMargins(top: Int, bottom: Int) {
+        layoutParams = (layoutParams as LinearLayout.LayoutParams).apply { topMargin = top; bottomMargin = bottom }
+    }
+
+    /**
+     * Scrolls the page, but where it is only a little too tall (at most [MAX_OVERFLOW] of the screen),
+     * it first makes the spacing and the text a bit smaller, step by step, until the page fits.
+     */
+    private inner class FitScrollView : ScrollView(this@MainActivity) {
+        private var fittedFor = 0L
+        private var compactness = 0f
+
+        /** The texts have changed, so the page may need another size. */
+        fun fitAgain() {
+            fittedFor = 0L
+            requestLayout()
+        }
+
+        override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+            val child = if (childCount > 0) getChildAt(0) else null
+            val viewport = MeasureSpec.getSize(heightMeasureSpec) - paddingTop - paddingBottom
+            val width = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight
+            val key = (width.toLong() shl 32) or viewport.toLong()
+            // Only fit again when the room changes: the compactors ask for a new layout themselves.
+            if (child != null && MeasureSpec.getMode(heightMeasureSpec) != MeasureSpec.UNSPECIFIED && viewport > 0 && width > 0 && key != fittedFor) {
+                fittedFor = key
+                val childWidth = MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY)
+                fun heightAt(f: Float): Int {
+                    compact(f)
+                    child.measure(childWidth, MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED))
+                    return child.measuredHeight
+                }
+                val full = heightAt(0f)
+                if (full > viewport && full <= viewport * (1f + MAX_OVERFLOW)) {
+                    for (step in 1..COMPACT_STEPS) {
+                        if (heightAt(step / COMPACT_STEPS.toFloat()) <= viewport) break
+                    }
+                }
+            }
+            super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        }
+
+        private fun compact(f: Float) {
+            if (f == compactness) return
+            compactness = f
+            compactors.forEach { it(f) }
+        }
+    }
+
+    private companion object {
+        /** How much taller than the screen the page may be and still be squeezed to fit. */
+        const val MAX_OVERFLOW = 0.10f
+        const val COMPACT_STEPS = 4
     }
 
     // ---------- The two doors ----------
@@ -133,6 +226,7 @@ class MainActivity : Screen() {
         if (narrow) {
             doors.addView(story, lp(MATCH, WRAP))
             doors.addView(pictures, lp(MATCH, WRAP).apply { topMargin = dp(14) })
+            compactors += { f -> pictures.setMargins(dp(shrink(14, f, 0.5f)), 0) }
         } else {
             doors.addView(story, lp(0, MATCH, 1f))
             doors.addView(pictures, lp(0, MATCH, 1f).apply { leftMargin = dp(18) })
@@ -165,7 +259,8 @@ class MainActivity : Screen() {
                 }.start()
             }
             addView(img, lp(MATCH, imageH))
-            addView(heading(name, if (narrow || low) 26f else 34f).apply { setTextColor(Color.WHITE) }, lp(MATCH, WRAP).apply { topMargin = dp(6); leftMargin = dp(8) })
+            val label = heading(name, if (narrow || low) 26f else 34f).apply { setTextColor(Color.WHITE) }
+            addView(label, lp(MATCH, WRAP).apply { topMargin = dp(6); leftMargin = dp(8) })
             addView(line, lp(MATCH, WRAP).apply { leftMargin = dp(8); rightMargin = dp(8) })
             bar.apply {
                 background = GradientDrawable().apply { setColor(0x4DFFFFFF); cornerRadius = dpf(6f) }
@@ -176,6 +271,12 @@ class MainActivity : Screen() {
             }
             addView(bar, lp(MATCH, dp(12)).apply { topMargin = dp(8); leftMargin = dp(8); rightMargin = dp(8) })
             setOnClickListener { open() }
+            compactors += { f ->
+                img.setHeight(Math.round(shrink(imageH.toFloat(), f, 0.15f)))
+                label.textSize = shrink(if (narrow || low) 26f else 34f, f, 0.17f)
+                line.textSize = shrink(if (narrow || low) 14f else 17f, f, 0.12f)
+                setPadding(dp(8), dp(8), dp(12), dp(shrink(16, f, 0.4f)))
+            }
         }
 
         fun show(value: String, done: Int, total: Int, spoken: String) {

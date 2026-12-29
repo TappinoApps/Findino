@@ -48,7 +48,9 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ## Test-APK aufs Handy
 
-Bei jedem Push auf `main` baut GitHub Actions die APK (`.github/workflows/android.yml`) und veröffentlicht sie als «Findino Test»-Version unter **Releases**. `Findino.apk` auf dem Handy herunterladen, das Installieren aus dem Browser erlauben und installieren.
+Bei jedem Push auf `master` baut GitHub Actions die APK (`.github/workflows/android.yml`) und veröffentlicht sie als «Findino Test»-Version unter **Releases**. `Findino.apk` auf dem Handy herunterladen, das Installieren aus dem Browser erlauben und installieren.
+
+Danach aktualisiert sich die Test-Version selbst: Beim Start sucht sie auf GitHub nach einer neueren, lädt sie herunter und öffnet die Installation (`Updater.kt`; von Hand im Elternbereich unter «Version»). Das gibt es nur in Debug-Builds. Der Release-Build für Google Play sucht nicht und hat weder das Recht für das Internet noch das zum Installieren (`app/src/debug/AndroidManifest.xml`).
 
 ## Aufbau
 
@@ -67,6 +69,7 @@ Bei jedem Push auf `main` baut GitHub Actions die APK (`.github/workflows/androi
 | `app/src/main/java/ch/findino/app/Art.kt` | Fips, Wusel, Sticker, Sterne und Symbole |
 | `app/src/main/java/ch/findino/app/Comic.kt` | Comic-Look: Farben, Schriften, Rahmen mit hartem Schatten, Sprechblase |
 | `app/src/main/java/ch/findino/app/Voice.kt` | Stimme (Aufnahmen, sonst Sprachausgabe) und die kleinen Töne |
+| `app/src/main/java/ch/findino/app/Updater.kt` | Update der Test-Version aus den GitHub-Releases (nur Debug-Builds) |
 | `app/src/main/java/ch/findino/app/Store.kt` | Was das Spiel sich merkt: Sticker, Bestzeiten, Fortschritt, Einstellungen |
 | `app/src/main/assets/levels/` | Gemalte Bildpaare und `levels.json` mit den Trefferflächen |
 | `app/src/main/assets/audio/` | Aufnahmen der Sätze und `clips.json` |

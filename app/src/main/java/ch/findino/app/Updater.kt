@@ -5,37 +5,63 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
-import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Environment
 import android.os.Handler
 import android.os.Looper
 import org.json.JSONArray
+import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * Looks on GitHub for a newer test version of the app and downloads it.
+ * Looks on GitHub for a newer test version of the app and downloads it. Only debug builds do this ([enabled]).
  * Each build in CI carries its run number as versionCode and publishes the APK as release "test-<number>".
+ * The download is remembered, so it can be installed later when the app was left or closed meanwhile.
  */
 object Updater {
     private const val RELEASES = "https://api.github.com/repos/TappinoApps/Findino/releases?per_page=10"
+    private const val APK = "application/vnd.android.package-archive"
+
+    /** Only test versions update themselves; the Play Store version also lacks the permissions (see src/debug). */
+    val enabled = BuildConfig.DEBUG
 
     class Release(val number: Int, val tag: String, val apk: String)
 
-    /** Checked once per app start, so the box does not come back on every return to the menu. */
-    var checkedThisRun = false
+    sealed interface State {
+        object None : State
+        class Loading(val release: Release, val percent: Int) : State
+        class Ready(val release: Release) : State
+        class Failed(val release: Release) : State
+    }
 
-    /** Only test versions update themselves; the Play Store version does not ask for the right to install apps (see src/release). */
-    fun enabled(context: Context): Boolean =
-        context.packageManager.getPackageInfo(context.packageName, PackageManager.GET_PERMISSIONS)
-            .requestedPermissions?.contains(android.Manifest.permission.REQUEST_INSTALL_PACKAGES) == true
+    /** The newest release above the installed version, once a check has found one. */
+    var found: Release? = null
+        private set
+
+    /** An update box was already shown, so it does not come back on every return to the menu. */
+    var quiet = false
+
+    /** Set by the menu while it is in front; called with true when a download has ended, with false after a check. */
+    var onChange: ((Boolean) -> Unit)? = null
+
+    private var checked = false
+    private var checking = false
+    private var listening = false
 
     fun current(context: Context): Long =
         context.packageManager.getPackageInfo(context.packageName, 0).longVersionCode
 
+    /** Checks once per app start; a check that failed (no connection) is made again the next time. */
+    fun autoCheck(context: Context) {
+        if (checked || checking) return
+        checking = true
+        tidy(context)
+        check(context, { checking = false; checked = true; onChange?.invoke(false) }, { checking = false })
+    }
+
     /** Calls [done] on the main thread with the newest release above the installed version, or null; [error] when GitHub cannot be reached. */
-    fun check(context: Context, done: (Release?) -> Unit, error: () -> Unit = {}) {
+    fun check(context: Context, done: (Release?) -> Unit, error: () -> Unit) {
         val mine = current(context)
         val main = Handler(Looper.getMainLooper())
         Thread {
@@ -51,7 +77,10 @@ object Updater {
                 main.post(error)
                 return@Thread
             }
-            main.post { done(result?.takeIf { it.number > mine }) }
+            main.post {
+                found = result?.takeIf { it.number > mine }
+                done(found)
+            }
         }.start()
     }
 
@@ -73,32 +102,107 @@ object Updater {
         return best
     }
 
-    /** Downloads the APK into Downloads and opens Android's installer when it is complete. */
-    fun download(context: Context, release: Release) {
-        val app = context.applicationContext
-        val dm = app.getSystemService(DownloadManager::class.java)
-        val name = "Findino-${release.tag}.apk"
-        val req = DownloadManager.Request(Uri.parse(release.apk))
-            .setTitle("Findino ${release.tag}")
-            .setDescription("Neue Version wird geladen")
-            .setMimeType("application/vnd.android.package-archive")
-            .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
-            .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, name)
-        val id = dm.enqueue(req)
-        val receiver = object : BroadcastReceiver() {
-            override fun onReceive(c: Context, intent: Intent) {
-                if (intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1) != id) return
-                app.unregisterReceiver(this)
-                val uri = dm.getUriForDownloadedFile(id) ?: return
-                val install = Intent(Intent.ACTION_VIEW)
-                    .setDataAndType(uri, "application/vnd.android.package-archive")
-                    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
-                try {
-                    app.startActivity(install)
-                } catch (_: Exception) {
+    // ---------- The download ----------
+
+    private fun prefs(context: Context) = context.getSharedPreferences("updater", Context.MODE_PRIVATE)
+    private fun manager(context: Context) = context.getSystemService(DownloadManager::class.java)
+    private fun downloadId(context: Context) = prefs(context).getLong("id", -1)
+
+    /** How far the remembered download is. */
+    fun state(context: Context): State {
+        val p = prefs(context)
+        val id = downloadId(context)
+        if (id < 0) return State.None
+        val release = Release(p.getInt("number", 0), p.getString("tag", "")!!, p.getString("apk", "")!!)
+        val state = if (release.number <= current(context)) State.None else query(context, id, release)
+        if (state === State.None) forget(context)
+        if (state is State.Loading) listen(context)
+        return state
+    }
+
+    private fun query(context: Context, id: Long, release: Release): State {
+        manager(context).query(DownloadManager.Query().setFilterById(id))?.use { c ->
+            if (!c.moveToFirst()) return State.None
+            fun long(column: String) = c.getLong(c.getColumnIndexOrThrow(column))
+            return when (long(DownloadManager.COLUMN_STATUS).toInt()) {
+                DownloadManager.STATUS_SUCCESSFUL -> {
+                    val path = c.getString(c.getColumnIndexOrThrow(DownloadManager.COLUMN_LOCAL_URI))?.let { Uri.parse(it).path }
+                    if (path != null && File(path).exists()) State.Ready(release) else State.None
+                }
+                DownloadManager.STATUS_FAILED -> State.Failed(release)
+                else -> {
+                    val total = long(DownloadManager.COLUMN_TOTAL_SIZE_BYTES)
+                    val sofar = long(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR)
+                    State.Loading(release, if (total > 0) (sofar * 100 / total).toInt() else 0)
                 }
             }
         }
-        app.registerReceiver(receiver, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE), Context.RECEIVER_EXPORTED)
+        return State.None
+    }
+
+    /** Starts the download into the app's own folder, replacing an earlier one; false when Android refuses it. */
+    fun download(context: Context, release: Release): Boolean {
+        forget(context)
+        val id = try {
+            manager(context).enqueue(DownloadManager.Request(Uri.parse(release.apk))
+                .setTitle("Findino ${release.tag}")
+                .setDescription("Neue Version wird geladen")
+                .setMimeType(APK)
+                .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
+                .setDestinationInExternalFilesDir(context, Environment.DIRECTORY_DOWNLOADS, "Findino-${release.tag}.apk"))
+        } catch (_: Exception) {
+            return false
+        }
+        prefs(context).edit().putLong("id", id).putInt("number", release.number)
+            .putString("tag", release.tag).putString("apk", release.apk).apply()
+        listen(context)
+        return true
+    }
+
+    /** Opens Android's installer with the finished download; false when that is not possible. */
+    fun install(context: Context): Boolean {
+        val uri = manager(context).getUriForDownloadedFile(downloadId(context)) ?: return false
+        return try {
+            context.startActivity(Intent(Intent.ACTION_VIEW)
+                .setDataAndType(uri, APK)
+                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK))
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    /** Drops the remembered download together with its file. */
+    fun forget(context: Context) {
+        val id = downloadId(context)
+        if (id >= 0) manager(context).remove(id)
+        prefs(context).edit().clear().apply()
+    }
+
+    /** Deletes APKs of earlier updates; Android only lists the downloads this app has started. */
+    private fun tidy(context: Context) {
+        val keep = downloadId(context)
+        val old = ArrayList<Long>()
+        manager(context).query(DownloadManager.Query())?.use { c ->
+            val column = c.getColumnIndexOrThrow(DownloadManager.COLUMN_ID)
+            while (c.moveToNext()) c.getLong(column).let { if (it != keep) old.add(it) }
+        }
+        if (old.isNotEmpty()) manager(context).remove(*old.toLongArray())
+    }
+
+    /** Android lets only the app in front open the installer: otherwise the menu offers it on the next return. */
+    private fun listen(context: Context) {
+        if (listening) return
+        listening = true
+        val app = context.applicationContext
+        app.registerReceiver(object : BroadcastReceiver() {
+            override fun onReceive(c: Context, intent: Intent) {
+                if (intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1) != downloadId(app)) return
+                val state = state(app)
+                if (state !is State.Ready && state !is State.Failed) return
+                quiet = false
+                onChange?.invoke(true)
+            }
+        }, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE), Context.RECEIVER_EXPORTED)
     }
 }
