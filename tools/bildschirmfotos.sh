@@ -24,12 +24,18 @@ adb shell wm density 480; adb shell am force-stop $P; adb shell am start -W -n $
 adb shell wm density reset
 adb shell am start -W -n $P/.StoryActivity; foto geschichte
 for i in 1 2 3 4 5 6 7 8 9 10 11 12; do adb shell input swipe 540 2000 540 200 200; done; foto geschichte2 3
+sucht() { adb shell am force-stop $P; adb shell am start -W -n $P/.SeekActivity --es picture "$2"; foto "$1" 7; }
+sucht sucht_hof1 hof1
+adb shell input tap 60 1100; foto sucht_daneben 1
+foto sucht_tipp 27
+sucht sucht_hof6 hof6
 spiel hoch_zug1 pair zug1
 adb shell settings put system user_rotation 1
 spiel zug3 pair zug3
 spiel zug6 pair zug6
 spiel zug12 pair zug12
 spiel zug9 pair zug9
+sucht sucht_quer stadt11
 spiel kapitel82 story zug1 81
 adb shell settings put system user_rotation 0
 
