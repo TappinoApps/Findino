@@ -580,7 +580,7 @@ def t_start_page():
             seen = [n for n in nodes() if n[1] == P]
             # The lowest and the outermost things: all in view without scrolling, and nothing on top of each other.
             boxes = {}
-            for label in ("Sticker-Album", "Elternbereich", "Was möchtest", "Fips' Geschichten", "10 Gesch|.* Geschichten zum", "0 von 90", "Suchbilder", ".* Welten,", "0 von 227"):
+            for label in ("Sticker-Album", "Elternbereich", "Was möchtest", "Fips' Geschichten", "10 Gesch|.* Geschichten zum", "0 von 90", "Suchbilder", ".* Welten,", "0 von 227", "Fips sucht", "Hör zu"):
                 n = next((n for n in seen if re.match(label, n[0])), None)
                 if n:
                     boxes[label] = n[3]

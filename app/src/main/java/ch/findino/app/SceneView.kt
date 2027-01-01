@@ -426,7 +426,8 @@ class SceneView(context: Context, private val framed: Boolean = true, compact: B
                     zm.clamp(sceneHeight)
                     zm.changed()
                 }
-                Gesture.TAP -> if (kotlin.math.hypot(event.x - downX, event.y - downY) > slop) {
+                // Without zoom nothing else can be meant, so a small child's finger may slide a little.
+                Gesture.TAP -> if (kotlin.math.hypot(event.x - downX, event.y - downY) > (if (zm == null) 4 * slop else slop)) {
                     removeCallbacks(longPress)
                     gesture = if (zm != null && zm.z > 1.001f) Gesture.PAN else Gesture.NONE
                     lastX = event.x; lastY = event.y

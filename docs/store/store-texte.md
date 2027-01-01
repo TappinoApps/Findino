@@ -16,8 +16,9 @@ Fips, der Detektiv-Fuchs, braucht Hilfe: In seinen Bildern hat sich etwas verän
 
 DAS STECKT DRIN
 • 239 liebevoll gestaltete Suchbilder in 14 Welten: vom Bauernhof übers Meer und den Dschungel bis zu Dinoland, Pirateninsel und Weltraum
-• 125 leichte Bilder für die Kleinen und 102 knifflige für geübte Augen
+• 131 leichte Bilder für die Kleinen und 108 knifflige für geübte Augen
 • 11 Geschichten mit 99 Kapiteln zum Miträtseln
+• Fips sucht: das Spiel für die Kleinsten. Fips fragt «Wo ist die Ziege?», und das Kind tippt sie im Bild an (38 Bilder)
 • Sticker-Album: Für jedes gelöste Bild gibt es einen Sticker
 
 FÜR KINDER GEMACHT
