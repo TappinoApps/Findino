@@ -1,11 +1,14 @@
 package ch.findino.app
 
 import android.content.Context
+import android.content.res.Configuration
+import android.graphics.Bitmap
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.view.Gravity
+import android.view.View
 import android.view.ViewGroup
 import android.widget.LinearLayout
 import kotlin.math.max
@@ -18,6 +21,7 @@ import kotlin.random.Random
  */
 class SeekActivity : Screen() {
     private lateinit var picture: SeekPicture
+    private var image: Bitmap? = null
     private var things: List<SeekThing> = emptyList()
     private var index = 0
     private val marks = ArrayList<Triple<Diff, Int, Boolean>>()
@@ -93,16 +97,22 @@ class SeekActivity : Screen() {
         if (hasFocus) fullscreen()
     }
 
+    /** Turning the phone moves Fips to the side or below; the question stays. */
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        val text = bubble.text
+        buildViews()
+        bubble.text = text
+        showPicture()
+    }
+
     private fun buildViews() {
-        val narrow = resources.configuration.screenWidthDp < 560
-        val bar = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-            if (narrow) setPadding(dp(8), dp(6), dp(8), dp(2)) else setPadding(dp(12), dp(10), dp(12), dp(6))
-        }
-        bar.addView(IconButton.back(this) { finish() })
+        val conf = resources.configuration
+        val narrow = conf.screenWidthDp < 560
+        // A phone held sideways: everything stands beside the picture, which gets the whole height.
+        val beside = conf.screenHeightDp < 480 && !narrow
+        val back = IconButton.back(this) { finish() }
         dots = DotsView(this)
-        bar.addView(dots, lp(0, dp(30), 1f).apply { leftMargin = dp(6); rightMargin = dp(6) })
         val mute = IconButton(this, "Ton an oder aus", Icons.sound(Store.mute))
         mute.setOnClickListener {
             Store.mute = !Store.mute
@@ -111,32 +121,65 @@ class SeekActivity : Screen() {
             mute.invalidate()
             if (Store.mute) Voice.hush() else if (asking) sayQuestion()
         }
-        bar.addView(mute)
-
-        scene = SceneView(this, compact = narrow).apply { onTap = { x, y -> tap(x, y) } }
-        val frame = SceneFrame(this, scene).apply { if (narrow) setPadding(dp(4), dp(2), dp(4), dp(2)) else setPadding(dp(12), dp(4), dp(12), dp(4)) }
-
-        // The whole row with Fips repeats the question.
-        val foxbar = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-            if (narrow) setPadding(dp(8), dp(4), dp(8), dp(10)) else setPadding(dp(12), dp(6), dp(12), dp(12))
-        }
-        foxbar.addView(foxView().apply { setOnClickListener { repeat() } }, lp(dp(if (narrow) 64 else 72), dp(if (narrow) 64 else 72)))
+        scene = SceneView(this, compact = narrow || beside).apply { onTap = { x, y -> tap(x, y) } }
+        val frame = SceneFrame(this, scene).apply { if (narrow || beside) setPadding(dp(4), dp(2), dp(4), dp(2)) else setPadding(dp(12), dp(4), dp(12), dp(4)) }
+        // Fips and his bubble repeat the question too.
+        val fox = foxView().apply { setOnClickListener { repeat() } }
         bubble = Bubble(this).apply {
-            textSize = if (narrow) 20f else 24f
+            textSize = if (beside) 17f else if (narrow) 20f else 24f
             setOnClickListener { repeat() }
         }
-        foxbar.addView(bubble, lp(0, WRAP, 1f).apply { leftMargin = dp(4); rightMargin = dp(10) })
-        foxbar.addView(IconButton(this, "Nochmals hören", Icons.again).apply { setOnClickListener { repeat() } })
+        val again = IconButton(this, "Nochmals hören", Icons.again).apply { setOnClickListener { repeat() } }
 
         setContentView(LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
             keepClearOfBars()
-            addView(bar, lp(MATCH, WRAP))
+            if (beside) {
+                orientation = LinearLayout.HORIZONTAL
+                addView(LinearLayout(context).apply {
+                    orientation = LinearLayout.VERTICAL
+                    setPadding(dp(10), dp(10), dp(2), dp(10))
+                    addView(LinearLayout(context).apply {
+                        gravity = Gravity.CENTER_VERTICAL
+                        addView(back)
+                        addView(dots, lp(0, dp(30), 1f).apply { leftMargin = dp(8) })
+                    }, lp(MATCH, WRAP))
+                    addView(View(context), lp(MATCH, 0, 1f))
+                    addView(bubble, lp(MATCH, WRAP))
+                    addView(fox, lp(dp(84), dp(84)).apply { topMargin = dp(6) })
+                }, lp(dp(190), MATCH))
+                addView(frame, lp(0, MATCH, 1f))
+                addView(LinearLayout(context).apply {
+                    orientation = LinearLayout.VERTICAL
+                    setPadding(dp(2), dp(10), dp(10), dp(10))
+                    addView(mute)
+                    addView(View(context), lp(WRAP, 0, 1f))
+                    addView(again)
+                }, lp(WRAP, MATCH))
+                return@apply
+            }
+            orientation = LinearLayout.VERTICAL
+            addView(LinearLayout(context).apply {
+                gravity = Gravity.CENTER_VERTICAL
+                if (narrow) setPadding(dp(8), dp(6), dp(8), dp(2)) else setPadding(dp(12), dp(10), dp(12), dp(6))
+                addView(back)
+                addView(dots, lp(0, dp(30), 1f).apply { leftMargin = dp(6); rightMargin = dp(6) })
+                addView(mute)
+            }, lp(MATCH, WRAP))
             addView(frame, lp(MATCH, 0, 1f))
-            addView(foxbar, lp(MATCH, WRAP))
+            addView(LinearLayout(context).apply {
+                gravity = Gravity.CENTER_VERTICAL
+                if (narrow) setPadding(dp(8), dp(4), dp(8), dp(10)) else setPadding(dp(12), dp(6), dp(12), dp(12))
+                addView(fox, lp(dp(80), dp(80)))
+                addView(bubble, lp(0, WRAP, 1f).apply { leftMargin = dp(4); rightMargin = dp(10) })
+                addView(again)
+            }, lp(MATCH, WRAP))
         })
+    }
+
+    private fun showPicture() {
+        scene.showImage(image, picture.height)
+        scene.setMarks(marks)
+        dots.set(things.size, index, null)
     }
 
     // ---------- Playing ----------
@@ -149,13 +192,14 @@ class SeekActivity : Screen() {
         things = p.things.shuffled().take(Seek.QUESTIONS)
         index = 0
         marks.clear()
-        scene.showImage(null, p.height)
+        image = null
+        showPicture()
         Thread {
             val b = assetBitmap(p.img)
             runOnUiThread {
                 if (picture === p && !isDestroyed) {
-                    scene.showImage(b, p.height)
-                    scene.setMarks(marks)
+                    image = b
+                    showPicture()
                 }
             }
         }.start()

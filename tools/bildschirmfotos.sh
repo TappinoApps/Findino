@@ -27,7 +27,7 @@ for i in 1 2 3 4 5 6 7 8 9 10 11 12; do adb shell input swipe 540 2000 540 200 2
 sucht() { adb shell am force-stop $P; adb shell am start -W -n $P/.SeekActivity --es picture "$2"; foto "$1" 7; }
 sucht sucht_hof1 hof1
 adb shell input tap 60 1100; foto sucht_daneben 1
-foto sucht_tipp 27
+foto sucht_tipp 23
 sucht sucht_hof6 hof6
 spiel hoch_zug1 pair zug1
 adb shell settings put system user_rotation 1
