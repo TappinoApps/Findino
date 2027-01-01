@@ -28,6 +28,8 @@ object Store {
     val seen = HashSet<String>()
     /** Painted pictures solved in any mode, for the album. */
     val solved = HashSet<String>()
+    /** Pictures of «Fips sucht» in which everything was found. */
+    val sought = HashSet<String>()
     /** Finished story chapters (indices in Rules.STORY) and the part played last. */
     val chapters = HashSet<Int>()
     var part = 1
@@ -82,6 +84,8 @@ object Store {
             j.optJSONArray("seen")?.let { a -> for (i in 0 until a.length()) seen.add(a.getString(i)) }
             solved.clear()
             j.optJSONArray("solved")?.let { a -> for (i in 0 until a.length()) solved.add(a.getString(i)) }
+            sought.clear()
+            j.optJSONArray("sought")?.let { a -> for (i in 0 until a.length()) sought.add(a.getString(i)) }
             best.clear()
             j.optJSONObject("best")?.let { b -> b.keys().forEach { best[it] = b.getLong(it) } }
             chapters.clear()
@@ -115,6 +119,7 @@ object Store {
             .put("stars", JSONObject().apply { stars.forEach { (k, v) -> put(k, v) } })
             .put("seen", JSONArray().apply { seen.forEach { put(it) } })
             .put("solved", JSONArray().apply { solved.forEach { put(it) } })
+            .put("sought", JSONArray().apply { sought.forEach { put(it) } })
             .put("chapters", JSONArray().apply { chapters.forEach { put(it) } })
             .put("part", part)
             .put("set", JSONObject().put("voice", voice).put("hintDelay", hintDelay).put("limit", limit).put("mute", mute).put("rate", rate.toDouble()).put("learn", learn).put("theme", theme))

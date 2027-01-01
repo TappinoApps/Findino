@@ -129,6 +129,41 @@ abstract class Screen : Activity() {
         super.onDestroy()
     }
 
+    /** Hides the status and navigation bars while playing; a swipe from the edge brings them back for a moment. */
+    @Suppress("DEPRECATION")
+    protected fun fullscreen() {
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            window.setDecorFitsSystemWindows(false)
+            // The yellow page also fills the strip beside the camera, which would otherwise stay black.
+            if (window.attributes.layoutInDisplayCutoutMode != android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS) {
+                window.attributes = window.attributes.apply {
+                    layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                }
+            }
+            window.insetsController?.let {
+                it.hide(android.view.WindowInsets.Type.systemBars())
+                it.systemBarsBehavior = android.view.WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            }
+        } else {
+            window.decorView.systemUiVisibility = (View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN
+                or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                or View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION)
+        }
+    }
+
+    /** Pads this view of a fullscreen page, so that nothing to tap lies under the camera or the bars. */
+    protected fun View.keepClearOfBars() {
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            setOnApplyWindowInsetsListener { v, insets ->
+                val i = insets.getInsets(android.view.WindowInsets.Type.systemBars() or android.view.WindowInsets.Type.displayCutout())
+                v.setPadding(i.left, i.top, i.right, i.bottom)
+                insets
+            }
+        } else {
+            fitsSystemWindows = true
+        }
+    }
+
     val boxOpen get() = dialog?.isShowing == true
 
     open fun onBoxClosed() {}
@@ -258,7 +293,19 @@ abstract class Screen : Activity() {
                 }
                 addView(g, lp(MATCH, WRAP).apply { topMargin = dp(6) })
             }
+            val seek = Seek.pictures(context)
+            section("Fips sucht  ·  ${seek.count { it.id in Store.sought }} von ${seek.size}")
+            val sg = grid()
+            val seekJobs = ArrayList<Pair<PictureSticker, SeekPicture>>()
+            for (p in seek.sortedBy { it.id !in Store.sought }) {
+                val ps = PictureSticker(context)
+                ps.contentDescription = if (p.id in Store.sought) p.name else "Noch nicht gelöst"
+                if (p.id in Store.sought) seekJobs.add(ps to p)
+                sg.addView(ps)
+            }
+            addView(sg, lp(MATCH, WRAP).apply { topMargin = dp(6) })
             context.loadStickers(jobs)
+            context.loadSeekStickers(seekJobs)
             buttons(pill("Schliessen", go = true) { closeBox() })
         }
     }

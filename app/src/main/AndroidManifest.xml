@@ -28,6 +28,10 @@
         <activity android:name=".PicturesActivity" />
 
         <activity
+            android:name=".SeekActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|density" />
+
+        <activity
             android:name=".StoryActivity"
             android:launchMode="singleTop" />
 

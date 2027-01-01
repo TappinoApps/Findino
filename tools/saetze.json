@@ -264,5 +264,10 @@
  "story_i88": "Oben auf dem Berg hört Fips den Kuckuck. Er hat die goldene Pfeife! Was ist hier anders?",
  "story_o88": "Der Kuckuck kommt aus dem Baum und sagt leise: Ich habe keine Uhr zum Wohnen. Ich wollte nur auch einmal laut rufen.",
  "story_i89": "Lotti hat eine Idee: Der Kuckuck darf in der Bahnhofsuhr wohnen! Alle feiern ein Fest. Findest du die letzten Unterschiede?",
- "story_o89": "Jede Stunde ruft jetzt der Kuckuck, und Lotti macht Tut dazu. Und du bekommst einen ganz besonderen Sticker!"
+ "story_o89": "Jede Stunde ruft jetzt der Kuckuck, und Lotti macht Tut dazu. Und du bekommst einen ganz besonderen Sticker!",
+ "seek_go": "Hör gut zu und tippe an, was ich suche!",
+ "seek_miss0": "Das ist es nicht. Schau noch einmal!",
+ "seek_miss1": "Hmm, such weiter!",
+ "seek_hint": "Schau mal, hier!",
+ "seek_win": "Super gemacht! Du hast alles gefunden."
 }

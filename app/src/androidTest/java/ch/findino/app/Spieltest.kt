@@ -46,6 +46,9 @@ class Spieltest : Instrumentation() {
             Rules.pairs(targetContext).forEachIndexed { i, p ->
                 if (i % shards == shard) step("Bild ${p.id}") { picture(p) }
             }
+            Seek.pictures(targetContext).forEachIndexed { i, p ->
+                if (i % shards == shard) step("Fips sucht ${p.id}") { seek(p) }
+            }
             Rules.STORY.indices.filter { it % shards == shard }.forEach { i -> step("Kapitel $i ${Rules.STORY[i].pair}") { chapter(i) } }
             if (field(Voice, "tts") != null) errors.add("Die Gerätestimme wurde gebraucht, also fehlte irgendwo eine Aufnahme")
         } catch (e: Throwable) {
@@ -78,8 +81,48 @@ class Spieltest : Instrumentation() {
             mp.release()
         }
         for (i in Rules.STORY.indices) for (k in listOf("story_i$i", "story_o$i")) if (!Voice.has(k)) errors.add("Aufnahme $k fehlt")
+        for (k in listOf("seek_go", "seek_miss0", "seek_miss1", "seek_hint", "seek_win")) if (!Voice.has(k)) errors.add("Aufnahme $k fehlt")
+        for (p in Seek.pictures(targetContext)) for (t in p.things) {
+            if (!Voice.has(Rules.diffClip(t.question))) errors.add("Aufnahme fehlt: ${p.id} «${t.question}»")
+        }
         for (p in Rules.pairs(targetContext)) for (d in p.diffs) {
             if (d.text == null || !Voice.has(Rules.diffClip(d.text))) errors.add("Aufnahme fehlt: ${p.id} «${d.text}»")
+        }
+    }
+
+    /** Plays a picture of «Fips sucht»: a wrong tap first, then every thing he asks for. */
+    private fun seek(p: SeekPicture) {
+        heard = false
+        val a = startActivitySync(Intent(targetContext, SeekActivity::class.java).putExtra(SeekActivity.PICTURE, p.id).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) as SeekActivity
+        try {
+            val v = field(a, "scene") as SceneView
+            waitFor("Bild geladen", 10_000) { field(v, "image") != null && v.width > 0 && v.isShown && !v.isLayoutRequested && a.hasWindowFocus() }
+            speaking("Frage")
+            val things = field(a, "things") as List<*>
+            check(things.size == Seek.QUESTIONS) { "${things.size} Fragen" }
+            for ((i, t) in things.withIndex()) {
+                val thing = t as SeekThing
+                waitFor("Frage ${i + 1}", 6000) { field(a, "asking") == true && field(a, "index") == i }
+                if (i == 0) {
+                    val (x, y) = (5 until 395 step 10).flatMap { x -> (5 until v.sceneHeight.toInt() - 5 step 10).map { x.toDouble() to it.toDouble() } }
+                        .first { (x, y) -> thing.hit(x, y) == null }
+                    tap(screen(v, x, y))
+                    check(field(a, "index") == 0 && field(a, "wrong") == 1) { "Falsches Tippen wird nicht erkannt" }
+                }
+                val at = thing.at.last()
+                tap(screen(v, at.x, at.y))
+                check(field(a, "index") == i + 1) { "«${thing.question}» ist nicht antippbar" }
+            }
+            waitFor("Gewonnen-Fenster", 6000) { boxText(a) != null }
+            check("Alles gefunden!" in boxText(a)!!) { "falsches Fenster: ${boxText(a)}" }
+            check(p.id in Store.sought) { "nicht gespeichert" }
+            heard = false
+            speaking("Lob")
+            press(a, "Nächstes Bild")
+            waitFor("nächstes Bild", 5000) { (field(a, "picture") as SeekPicture).id != p.id && field(a, "asking") == true }
+            played++
+        } finally {
+            close(a)
         }
     }
 

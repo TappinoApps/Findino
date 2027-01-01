@@ -13,12 +13,13 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 
-/** The start: two big doors, one to Fips' stories and one to the painted pictures. */
+/** The start: two big doors, one to Fips' stories and one to the painted pictures, and a smaller one to «Fips sucht». */
 class MainActivity : Screen() {
     private lateinit var column: LinearLayout
     private lateinit var albumButton: TextView
     private lateinit var story: Door
     private lateinit var pictures: Door
+    private lateinit var seek: SeekDoor
     private lateinit var page: FitScrollView
 
     /** Each sets one size of the page for a compactness from 0 (as designed) to 1 (tightest). */
@@ -89,7 +90,7 @@ class MainActivity : Screen() {
 
     private fun refresh() {
         val pairs = Rules.pairs(this)
-        albumButton.text = "Sticker-Album (${pairs.count { Store.isSolved(it.id) }})"
+        albumButton.text = "Sticker-Album (${pairs.count { Store.isSolved(it.id) } + Store.sought.size})"
         val done = Store.chapters.size
         val next = Store.nextChapter()
         story.show(when {
@@ -101,6 +102,9 @@ class MainActivity : Screen() {
         pictures.show(if (solved > 0) "$solved von ${pairs.size} Bildern gelöst"
             else "${pairs.map { Rules.pairWorld(it.id) }.distinct().size} Welten, ${pairs.size} Bilder",
             solved, pairs.size, "$solved von ${pairs.size} Bildern")
+        val all = Seek.pictures(this)
+        val sought = all.count { it.id in Store.sought }
+        seek.show(if (sought > 0) "$sought von ${all.size} Bildern geschafft" else "Hör zu und tippe! Für die Kleinsten")
         page.fitAgain()
     }
 
@@ -226,9 +230,9 @@ class MainActivity : Screen() {
     private fun buildDoors() {
         val h = resources.configuration.screenHeightDp
         val imageH = dp(when {
-            stacked -> ((h - 470) / 2).coerceIn(110, 230)
+            stacked -> ((h - 550) / 2).coerceIn(110, 230)
             low -> (h - 230).coerceIn(110, 230)
-            else -> (h - 520).coerceIn(160, 340)
+            else -> (h - 610).coerceIn(160, 340)
         })
         story = Door("Fips' Geschichten", "wolk1", intArrayOf(rgb("#2f7de1"), rgb("#6d4bd8")), imageH) {
             startActivity(Intent(this, StoryActivity::class.java).putExtra(StoryActivity.INTRO, Store.nextChapter() ?: -1))
@@ -246,6 +250,53 @@ class MainActivity : Screen() {
             doors.addView(pictures, lp(0, MATCH, 1f).apply { leftMargin = dp(18) })
         }
         column.addView(doors, lp(MATCH, WRAP))
+        seek = SeekDoor()
+        if (low) {
+            // Sideways on a phone there is no room below the doors.
+            doors.addView(seek, lp(0, MATCH, 0.62f).apply { leftMargin = dp(18) })
+        } else {
+            column.addView(seek, lp(MATCH, WRAP).apply { topMargin = dp(14) })
+            compactors += { f -> seek.setMargins(dp(shrink(14, f, 0.5f)), 0) }
+        }
+    }
+
+    /** The smaller door to «Fips sucht»: a slim row below the two big doors, or a narrow card beside them on a phone held sideways. */
+    private inner class SeekDoor : LinearLayout(this@MainActivity) {
+        private val line = text("", if (narrow || low) 14f else 17f, Look.BODY, Color.WHITE)
+
+        init {
+            orientation = if (low) VERTICAL else HORIZONTAL
+            gravity = if (low) Gravity.CENTER else Gravity.CENTER_VERTICAL
+            background = ripple(ShadowWrap(GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, intArrayOf(rgb("#d9661a"), rgb("#c2431f"))).apply {
+                cornerRadius = dpf(26f)
+                setStroke(dp(3), Look.line)
+            }, Look.line, dpf(4f)), 26f)
+            val size = if (narrow || low) 52 else 76
+            val sticker = PictureSticker(context)
+            Seek.pictures(context).firstOrNull()?.let { loadSeekStickers(listOf(sticker to it)) }
+            addView(sticker, lp(dp(size), dp(size)).apply { if (!low) { leftMargin = dp(8); rightMargin = dp(10) } })
+            val label = heading("Fips sucht", if (narrow || low) 24f else 32f).apply { setTextColor(Color.WHITE) }
+            val words = LinearLayout(context).apply {
+                orientation = VERTICAL
+                addView(label, lp(MATCH, WRAP))
+                addView(line, lp(MATCH, WRAP))
+            }
+            if (low) for (v in listOf(label, line)) v.gravity = Gravity.CENTER
+            addView(words, if (low) lp(MATCH, WRAP) else lp(0, WRAP, 1f))
+            setOnClickListener { play(Intent(context, SeekActivity::class.java)) }
+            compactors += { f ->
+                sticker.resize(dp(shrink(size, f, 0.25f)))
+                label.textSize = shrink(if (narrow || low) 24f else 32f, f, 0.17f)
+                line.textSize = shrink(if (narrow || low) 14f else 17f, f, 0.12f)
+                val v = dp(shrink(10, f, 0.6f))
+                setPadding(dp(8), v, dp(12), v + dp(4))
+            }
+            setPadding(dp(8), dp(10), dp(12), dp(14))
+        }
+
+        fun show(value: String) {
+            line.text = value
+        }
     }
 
     /** A big picture card with a name, a line of text and a progress bar. */
