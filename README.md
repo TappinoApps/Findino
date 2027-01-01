@@ -22,6 +22,7 @@ Alle Bilder für Google Play (Handy und Tablet) liegen in `docs/store`. Der Work
 - Gemalte Suchbilder, passend zur Altersstufe
 - Geschichte «Fips und die Zauberkamera» in neun Kapiteln
 - Spielen zu zweit mit Namen, abwechselnd und in zwei Farben
+- «Fips sucht» für die Kleinsten: ein Bild, Fips fragt «Wo ist die Ziege?», das Kind tippt darauf
 - Aufgenommene Stimme von Fips; wo eine Aufnahme fehlt, liest die Sprachausgabe von Android vor
 - Wörter auf Französisch oder Englisch, Sticker-Album
 - Elternbereich hinter einer Rechenaufgabe: Vorlesen, Sprechtempo, Fremdsprache, automatische Tipps, Spielzeit-Grenze pro Tag, Farben (wie das Handy, hell oder dunkel)
@@ -64,6 +65,7 @@ Der Workflow «Update-Test» (`tools/updatetest.py`) prüft das im Emulator mit 
 | `app/src/main/java/ch/findino/app/PicturesActivity.kt` | Alle gemalten Suchbilder, nach Welten geordnet |
 | `app/src/main/java/ch/findino/app/StoryActivity.kt` | Karte der Geschichte mit den neun Kapiteln |
 | `app/src/main/java/ch/findino/app/GameActivity.kt` | Das Spiel: Leiste, zwei Bilder, Fips mit Sprechblase, Tipps, Stoppuhr, Gewonnen-Fenster |
+| `app/src/main/java/ch/findino/app/SeekActivity.kt`, `Seek.kt` | Das Spiel «Fips sucht» und seine Bilder (`assets/levels/sucht.json`, geprüft mit `tools/sucht_pruefen.py`) |
 | `app/src/main/java/ch/findino/app/Screens.kt` | Gemeinsame Fenster: Sticker-Album, Eltern-Rechenaufgabe, Elternbereich, Pause |
 | `app/src/main/java/ch/findino/app/Rules.kt` | Altersstufen, Geschichte, feste Sätze, Bilder zusammensetzen, Unterschiede beschreiben |
 | `app/src/main/java/ch/findino/app/Figures.kt` | Die 22 Figuren (Huhn, Schwein, Fisch, Rakete, Wusel …) |
