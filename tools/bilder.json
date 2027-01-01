@@ -21117,14 +21117,15 @@
   "diffs": [
    {
     "box": [
-     225,
-     568,
-     348,
-     644
+     205,
+     548,
+     368,
+     664
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21195,14 +21196,15 @@
   "diffs": [
    {
     "box": [
-     221,
-     567,
-     366,
-     654
+     201,
+     547,
+     386,
+     674
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21290,14 +21292,15 @@
   "diffs": [
    {
     "box": [
-     234,
-     508,
-     371,
-     592
+     214,
+     488,
+     391,
+     612
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21360,14 +21363,15 @@
   "diffs": [
    {
     "box": [
-     264,
-     549,
-     381,
-     626
+     244,
+     529,
+     401,
+     646
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21441,14 +21445,15 @@
   "diffs": [
    {
     "box": [
-     231,
-     509,
-     363,
-     592
+     211,
+     489,
+     383,
+     612
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21511,14 +21516,15 @@
   "diffs": [
    {
     "box": [
-     215,
-     526,
-     356,
-     609
+     195,
+     506,
+     376,
+     629
     ],
     "patch": true,
     "text": "Fips' Mütze ist grün.",
-    "op": "color"
+    "op": "color",
+    "thr": 0.08
    },
    {
     "box": [
@@ -21589,5 +21595,544 @@
   ],
   "file": "tools/quelle/gart6.png",
   "edit": "tools/quelle/gart6_edit.png"
+ },
+ {
+  "id": "gart7",
+  "name": "Bei den Glühwürmchen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     219,
+     497,
+     391,
+     626
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color",
+    "thr": 0.08
+   },
+   {
+    "box": [
+     195,
+     15,
+     505,
+     335
+    ],
+    "patch": true,
+    "text": "Der Mond fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     835,
+     120,
+     1150,
+     388
+    ],
+    "patch": true,
+    "text": "Die Glühwürmchen fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     700,
+     585,
+     905,
+     900
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     986,
+     389,
+     1238,
+     610
+    ],
+    "patch": true,
+    "text": "Die Pilze sind rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart7.png",
+  "edit": "tools/quelle/gart7_edit.png"
+ },
+ {
+  "id": "gart8",
+  "name": "Im Gemüsebeet",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     238,
+     582,
+     379,
+     690
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color",
+    "thr": 0.08
+   },
+   {
+    "box": [
+     0,
+     235,
+     283,
+     535
+    ],
+    "patch": true,
+    "text": "Die Tomaten fehlen.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     284,
+     60,
+     490,
+     345
+    ],
+    "patch": true,
+    "text": "Die Vogelscheuche fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     957,
+     660,
+     1165,
+     872
+    ],
+    "patch": true,
+    "text": "Ein Hase statt dem Maulwurf.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     714,
+     370,
+     1035,
+     835
+    ],
+    "patch": true,
+    "text": "Die Karotte fehlt.",
+    "op": "remove",
+    "open": false,
+    "ohne": [
+     [
+      957,
+      672,
+      1165,
+      872
+     ]
+    ]
+   },
+   {
+    "box": [
+     785,
+     15,
+     1010,
+     227
+    ],
+    "patch": true,
+    "text": "Der Spatz fehlt.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/gart8.png",
+  "edit": "tools/quelle/gart8_edit.png"
+ },
+ {
+  "id": "gart9",
+  "name": "Das Picknick",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     268,
+     522,
+     408,
+     606
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     50,
+     330,
+     490,
+     660
+    ],
+    "patch": true,
+    "text": "Die Melone fehlt.",
+    "op": "remove",
+    "open": false,
+    "ohne": [
+     [
+      268,
+      522,
+      408,
+      606
+     ]
+    ]
+   },
+   {
+    "box": [
+     822,
+     655,
+     1215,
+     915
+    ],
+    "patch": true,
+    "text": "Der Keks fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     974,
+     25,
+     1170,
+     370
+    ],
+    "patch": true,
+    "text": "Der Ballon fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     907,
+     387,
+     1212,
+     646
+    ],
+    "patch": true,
+    "text": "Die Tasse ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart9.png",
+  "edit": "tools/quelle/gart9_edit.png"
+ },
+ {
+  "id": "gart10",
+  "name": "Der Schmetterling",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     245,
+     459,
+     421,
+     576
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color",
+    "thr": 0.08
+   },
+   {
+    "box": [
+     150,
+     30,
+     402,
+     395
+    ],
+    "patch": true,
+    "text": "Die Glockenblume ist gelb.",
+    "op": "color",
+    "ohne": [
+     [
+      300,
+      20,
+      500,
+      160
+     ],
+     [
+      322,
+      160,
+      500,
+      215
+     ],
+     [
+      355,
+      215,
+      500,
+      250
+     ]
+    ]
+   },
+   {
+    "box": [
+     180,
+     0,
+     660,
+     360
+    ],
+    "patch": true,
+    "text": "Die Sonne fehlt.",
+    "op": "remove",
+    "open": false,
+    "thr": 0.03,
+    "ohne": [
+     [
+      525,
+      145,
+      700,
+      420
+     ],
+     [
+      482,
+      172,
+      700,
+      420
+     ],
+     [
+      100,
+      0,
+      232,
+      200
+     ],
+     [
+      150,
+      130,
+      300,
+      400
+     ],
+     [
+      150,
+      160,
+      322,
+      400
+     ],
+     [
+      150,
+      215,
+      355,
+      400
+     ],
+     [
+      150,
+      250,
+      400,
+      400
+     ]
+    ]
+   },
+   {
+    "box": [
+     850,
+     30,
+     1280,
+     395
+    ],
+    "patch": true,
+    "text": "Das Spinnennetz fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     764,
+     705,
+     918,
+     895
+    ],
+    "patch": true,
+    "text": "Eine Ameise statt dem Marienkäfer.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     922,
+     665,
+     1240,
+     910
+    ],
+    "patch": true,
+    "text": "Die Himbeeren fehlen.",
+    "op": "remove",
+    "open": false
+   }
+  ],
+  "file": "tools/quelle/gart10.png",
+  "edit": "tools/quelle/gart10_edit.png"
+ },
+ {
+  "id": "gart11",
+  "name": "Im Vogelnest",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     202,
+     480,
+     404,
+     614
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color",
+    "thr": 0.08
+   },
+   {
+    "box": [
+     129,
+     192,
+     360,
+     410
+    ],
+    "patch": true,
+    "text": "Der Apfel ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     800,
+     0,
+     1280,
+     345
+    ],
+    "patch": true,
+    "text": "Der Drachen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     595,
+     585,
+     928,
+     810
+    ],
+    "patch": true,
+    "text": "Die Feder fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     929,
+     566,
+     1131,
+     779
+    ],
+    "patch": true,
+    "text": "Das Ei ist gelb.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart11.png",
+  "edit": "tools/quelle/gart11_edit.png"
+ },
+ {
+  "id": "gart12",
+  "name": "Das Blütenfest",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     250,
+     486,
+     415,
+     603
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color",
+    "thr": 0.08
+   },
+   {
+    "box": [
+     215,
+     200,
+     385,
+     350
+    ],
+    "patch": true,
+    "text": "Die Trompete fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     980,
+     0,
+     1180,
+     205
+    ],
+    "patch": true,
+    "text": "Der Mond fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     755,
+     545,
+     932,
+     810
+    ],
+    "patch": true,
+    "text": "Eine Maus statt der Ameise.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     940,
+     605,
+     1124,
+     800
+    ],
+    "patch": true,
+    "text": "Die Torte fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1055,
+     222,
+     1125,
+     306
+    ],
+    "patch": true,
+    "text": "Der Partyhut ist gelb.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart12.png",
+  "edit": "tools/quelle/gart12_edit.png"
  }
 ]
