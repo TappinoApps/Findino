@@ -35,6 +35,7 @@ spiel zug3 pair zug3
 spiel zug6 pair zug6
 spiel zug12 pair zug12
 spiel zug9 pair zug9
+adb shell cmd window user-rotation lock 1; sleep 2
 sucht sucht_quer stadt11
 spiel kapitel82 story zug1 81
 adb shell settings put system user_rotation 0
