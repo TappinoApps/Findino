@@ -151,9 +151,9 @@ class SeekActivity : Screen() {
                 addView(LinearLayout(context).apply {
                     orientation = LinearLayout.VERTICAL
                     setPadding(dp(2), dp(10), dp(10), dp(10))
-                    addView(mute)
+                    addView(mute, lp(WRAP, WRAP))
                     addView(View(context), lp(0, 0, 1f))
-                    addView(again)
+                    addView(again, lp(WRAP, WRAP))
                 }, lp(WRAP, MATCH))
                 return@apply
             }
