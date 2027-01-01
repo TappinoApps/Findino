@@ -21106,5 +21106,488 @@
   ],
   "file": "tools/quelle/zug12.png",
   "edit": "tools/quelle/zug12_edit.png"
+ },
+ {
+  "id": "gart1",
+  "name": "Die Zauberblume",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     225,
+     568,
+     348,
+     644
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     135,
+     45,
+     350,
+     270
+    ],
+    "patch": true,
+    "text": "Der Schmetterling fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     955,
+     60,
+     1190,
+     245
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     930,
+     615,
+     1245,
+     925
+    ],
+    "patch": true,
+    "text": "Der Ball ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     725,
+     270,
+     1200,
+     660
+    ],
+    "patch": true,
+    "text": "Die Giesskanne fehlt.",
+    "op": "remove",
+    "open": false,
+    "ohne": [
+     [
+      930,
+      625,
+      1280,
+      960
+     ]
+    ]
+   }
+  ],
+  "file": "tools/quelle/gart1.png",
+  "edit": "tools/quelle/gart1_edit.png"
+ },
+ {
+  "id": "gart2",
+  "name": "Bei den Ameisen",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     221,
+     567,
+     366,
+     654
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     275,
+     460,
+     410,
+     575
+    ],
+    "patch": true,
+    "text": "Die Schubkarre fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     900,
+     84,
+     1077,
+     242
+    ],
+    "patch": true,
+    "text": "Der Marienkäfer fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1067,
+     278,
+     1158,
+     336
+    ],
+    "patch": true,
+    "text": "Die Fahne ist blau.",
+    "op": "color"
+   },
+   {
+    "box": [
+     919,
+     655,
+     1175,
+     897
+    ],
+    "patch": true,
+    "text": "Eine Himbeere statt der Erdbeere.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     95,
+     45,
+     620,
+     680
+    ],
+    "patch": true,
+    "text": "Der Löwenzahn fehlt.",
+    "op": "remove",
+    "open": false,
+    "ohne": [
+     [
+      233,
+      420,
+      640,
+      700
+     ],
+     [
+      330,
+      290,
+      640,
+      700
+     ]
+    ]
+   }
+  ],
+  "file": "tools/quelle/gart2.png",
+  "edit": "tools/quelle/gart2_edit.png"
+ },
+ {
+  "id": "gart3",
+  "name": "Im Pilzdorf",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     234,
+     508,
+     371,
+     592
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     190,
+     230,
+     370,
+     450
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     900,
+     750,
+     1105,
+     927
+    ],
+    "patch": true,
+    "text": "Das Papierschiffchen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     760,
+     10,
+     1280,
+     300
+    ],
+    "patch": true,
+    "text": "Der Regenbogen fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     1009,
+     405,
+     1201,
+     572
+    ],
+    "patch": true,
+    "text": "Das Schneckenhaus ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart3.png",
+  "edit": "tools/quelle/gart3_edit.png"
+ },
+ {
+  "id": "gart4",
+  "name": "Am grossen Teich",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     264,
+     549,
+     381,
+     626
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     861,
+     249,
+     1253,
+     593
+    ],
+    "patch": true,
+    "text": "Die Seerose fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     200,
+     85,
+     488,
+     330
+    ],
+    "patch": true,
+    "text": "Die Libelle fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     751,
+     25,
+     1020,
+     310
+    ],
+    "patch": true,
+    "text": "Die Schwalbe fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     985,
+     683,
+     1193,
+     850
+    ],
+    "patch": true,
+    "text": "Eine Krabbe statt der Schnecke.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     526,
+     267,
+     754,
+     609
+    ],
+    "patch": true,
+    "text": "Eine Ente statt dem Frosch.",
+    "op": "swap"
+   }
+  ],
+  "file": "tools/quelle/gart4.png",
+  "edit": "tools/quelle/gart4_edit.png"
+ },
+ {
+  "id": "gart5",
+  "name": "Bei den Bienen",
+  "ages": [
+   "mini",
+   "kids"
+  ],
+  "diffs": [
+   {
+    "box": [
+     231,
+     509,
+     363,
+     592
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     690,
+     240,
+     790,
+     315
+    ],
+    "patch": true,
+    "text": "Die Krone fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     750,
+     532,
+     965,
+     943
+    ],
+    "patch": true,
+    "text": "Die Blume fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     890,
+     45,
+     1173,
+     340
+    ],
+    "patch": true,
+    "text": "Die Laterne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     906,
+     470,
+     990,
+     574
+    ],
+    "patch": true,
+    "text": "Der Eimer ist rot.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart5.png",
+  "edit": "tools/quelle/gart5_edit.png"
+ },
+ {
+  "id": "gart6",
+  "name": "Im Blumentopf",
+  "ages": [
+   "pro",
+   "expert"
+  ],
+  "diffs": [
+   {
+    "box": [
+     215,
+     526,
+     356,
+     609
+    ],
+    "patch": true,
+    "text": "Fips' Mütze ist grün.",
+    "op": "color"
+   },
+   {
+    "box": [
+     495,
+     290,
+     595,
+     384
+    ],
+    "patch": true,
+    "text": "Die Uhr fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     800,
+     0,
+     1012,
+     390
+    ],
+    "patch": true,
+    "text": "Die Spinne fehlt.",
+    "op": "remove",
+    "open": false
+   },
+   {
+    "box": [
+     765,
+     665,
+     925,
+     880
+    ],
+    "patch": true,
+    "text": "Eine Biene statt dem Marienkäfer.",
+    "op": "swap"
+   },
+   {
+    "box": [
+     880,
+     235,
+     1280,
+     940
+    ],
+    "patch": true,
+    "text": "Die Schaufel fehlt.",
+    "op": "remove",
+    "open": false,
+    "ohne": [
+     [
+      765,
+      665,
+      925,
+      862
+     ]
+    ]
+   },
+   {
+    "box": [
+     248,
+     131,
+     395,
+     374
+    ],
+    "patch": true,
+    "text": "Der Vorhang ist blau.",
+    "op": "color"
+   }
+  ],
+  "file": "tools/quelle/gart6.png",
+  "edit": "tools/quelle/gart6_edit.png"
  }
 ]

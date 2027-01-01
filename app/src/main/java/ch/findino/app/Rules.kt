@@ -101,6 +101,7 @@ object Rules {
         StoryPart("Fips und die zerrissene Schatzkarte", "Wer hat die Karte zerrissen?"),
         StoryPart("Fips und der fliegende Zauberhut", "Wer versteckt sich unter dem Hut?"),
         StoryPart("Fips und die goldene Pfeife", "Wer hat die Pfeife der kleinen Lok?"),
+        StoryPart("Fips im Riesengarten", "Wie wird der winzige Fips wieder gross?"),
     )
 
     /** The place names and colours of the story map. */
@@ -110,9 +111,10 @@ object Rules {
         "winter" to ("Winterwelt" to rgb("#3f86b8")), "city" to ("Stadt" to rgb("#c2570c")),
         "castle" to ("Märchenland" to rgb("#a03a8f")), "dino" to ("Dinoland" to rgb("#5c7a1f")),
         "pirates" to ("Pirateninsel" to rgb("#0f7c80")), "circus" to ("Zirkus" to rgb("#c2316b")), "train" to ("Eisenbahn" to rgb("#8a4b1f")),
+        "garden" to ("Riesengarten" to rgb("#3f7d20")),
     )
 
-    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel, zirk = Zirkus, zug = Eisenbahn). */
+    /** Painted pictures by world, from the id prefix (hof/alp = Bauernhof & Alpen, meer = Meer, all = Weltraum, dsch = Dschungel, wolk = Wolkenland, stern = Sternenhimmel, winter = Winterwelt, stadt = Stadt, burg = Märchenland, dino = Dinoland, pirat = Pirateninsel, zirk = Zirkus, zug = Eisenbahn, gart = Riesengarten). */
     fun pairWorld(id: String) = when {
         id.startsWith("meer") -> "Meer"
         id.startsWith("dsch") -> "Dschungel"
@@ -126,6 +128,7 @@ object Rules {
         id.startsWith("pirat") -> "Pirateninsel"
         id.startsWith("zirk") -> "Zirkus"
         id.startsWith("zug") -> "Eisenbahn"
+        id.startsWith("gart") -> "Riesengarten"
         else -> "Bauernhof & Alpen"
     }
 
@@ -419,6 +422,34 @@ object Rules {
         Chapter("zug12", "train", "Das Bahnhofsfest",
             "Lotti hat eine Idee: Der Kuckuck darf in der Bahnhofsuhr wohnen! Alle feiern ein Fest. Findest du die letzten Unterschiede?",
             "Jede Stunde ruft jetzt der Kuckuck, und Lotti macht Tut dazu. Und du bekommst einen ganz besonderen Sticker!", 10),
+        // Teil 11: Fips im Riesengarten
+        Chapter("gart1", "garden", "Die Zauberblume",
+            "Fips schnuppert im Garten an einer Zauberblume. Hoppla! Plötzlich ist er so klein wie ein Käfer! Findest du die Unterschiede?",
+            "Das Gras ist jetzt hoch wie ein Wald. Eine kleine Raupe ruft: Nur die blaue Blume macht dich wieder gross!", 11),
+        Chapter("gart2", "garden", "Bei den Ameisen",
+            "Die Raupe kommt mit. Die Ameisen haben viel zu tun. Wissen sie, wo die blaue Blume wächst? Was ist hier anders?",
+            "Die Ameisen sagen: Fragt die alte Schnecke! Sie kennt jeden Weg im Garten.", 11),
+        Chapter("gart3", "garden", "Im Pilzdorf",
+            "Die Schnecke wohnt im Pilzdorf. Dort hat es gerade geregnet. Findest du die Unterschiede?",
+            "Die Schnecke denkt lange nach. Sehr lange! Dann sagt sie: Die blaue Blume wächst weit hinter dem Teich.", 11),
+        Chapter("gart4", "garden", "Am grossen Teich",
+            "Für Fips ist der Teich so gross wie ein Meer. Wie kommt er hinüber? Was ist hier anders?",
+            "Der Frosch hilft und schiebt das Blatt wie ein Boot. Danke, lieber Frosch!", 11),
+        Chapter("gart5", "garden", "Bei den Bienen",
+            "Die Bienen laden alle zu sich nach Hause ein. Es duftet nach Honig! Findest du die Unterschiede?",
+            "Die Bienen zeigen den Weg: Immer geradeaus! Aber die Raupe gähnt und gähnt. Sie ist sehr müde.", 11),
+        Chapter("gart7", "garden", "Bei den Glühwürmchen",
+            "Es ist Nacht. Die Raupe hat sich in eine weiche, grüne Hülle gewickelt. Findest du die Unterschiede?",
+            "Fips flüstert: Schlaf gut, kleine Raupe. Die Glühwürmchen passen auf dich auf.", 11),
+        Chapter("gart8", "garden", "Im Gemüsebeet",
+            "Fips entdeckt die blaue Blume! Sie leuchtet hinter dem Gemüsebeet. Was ist hier anders?",
+            "Doch die Blume ist viel zu hoch! Fips springt und springt, aber er kommt nicht hinauf.", 11),
+        Chapter("gart10", "garden", "Der Schmetterling",
+            "Am Morgen geht die Hülle auf. Und wer kommt da heraus? Was ist hier anders?",
+            "Die kleine Raupe ist jetzt ein Schmetterling! Sie ruft: Steig auf, Fips! Ich fliege dich zur blauen Blume.", 11),
+        Chapter("gart12", "garden", "Das Blütenfest",
+            "Oben auf der blauen Blume feiern alle ein Fest. Findest du die letzten Unterschiede?",
+            "Fips schnuppert an der Blume und ist wieder gross! Der Schmetterling setzt sich auf seine Nase. Und du bekommst einen ganz besonderen Sticker!", 11),
     )
 
     val PRAISE = listOf("Super!", "Toll!", "Genau!", "Richtig!", "Gut gesehen!", "Bravo!", "Klasse!")

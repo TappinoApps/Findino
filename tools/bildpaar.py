@@ -18,6 +18,7 @@ Bearbeitete Fassung (weglassen, dazufügen, austauschen):
   Weglassen 0.10; kleine Flecken werden entfernt, ausser bei "open": false, damit
   dünne Linien wie eine Drachenschnur mitkommen; Löcher werden gefüllt; mindestens
   "minPx" Pixel, Standard 120), weich eingeblendet. "op" ist "remove", "add" oder "swap".
+  "ohne": Liste von Rechtecken in der Box, die ausgespart bleiben, weil sie zu einem anderen Unterschied gehören.
   "fuell" (Standard 0.25): ab welchem Anteil geänderter Pixel ein Rasterfeld antippbar ist; kleiner für dünne Ränder.
 Ergebnis: app/src/main/assets/levels/<id>_a.webp, <id>_b.webp und app/src/main/assets/levels/levels.json (Trefferflächen aus den tatsächlich geänderten Pixeln).
 """
@@ -98,6 +99,8 @@ for lv in cfg:
             import cv2
             thr = d.get('thr', 0.10 if d.get('op') == 'remove' else 0.17)
             diff = (np.abs(edit[y0:y1, x0:x1] - a[y0:y1, x0:x1]).max(-1) > thr).astype(np.uint8)
+            for u0, v0, u1, v1 in d.get('ohne', []):  # Teile der Box, die zu einem anderen Unterschied gehören
+                diff[max(0, v0 - y0):max(0, v1 - y0), max(0, u0 - x0):max(0, u1 - x0)] = 0
             if d.get('open', True):
                 diff = cv2.morphologyEx(diff, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
             diff = cv2.morphologyEx(diff, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8))

@@ -15,9 +15,9 @@ Zwei Bilder, fast gleich. Aber nur fast! Fehlt da nicht die Ziege? Und seit wann
 Fips, der Detektiv-Fuchs, braucht Hilfe: In seinen Bildern hat sich etwas verändert. Tippe auf die Unterschiede und löse den Fall!
 
 DAS STECKT DRIN
-• 227 liebevoll gestaltete Suchbilder in 13 Welten: vom Bauernhof übers Meer und den Dschungel bis zu Dinoland, Pirateninsel und Weltraum
+• 239 liebevoll gestaltete Suchbilder in 14 Welten: vom Bauernhof übers Meer und den Dschungel bis zu Dinoland, Pirateninsel und Weltraum
 • 125 leichte Bilder für die Kleinen und 102 knifflige für geübte Augen
-• 10 Geschichten mit 90 Kapiteln zum Miträtseln
+• 11 Geschichten mit 99 Kapiteln zum Miträtseln
 • Sticker-Album: Für jedes gelöste Bild gibt es einen Sticker
 
 FÜR KINDER GEMACHT
