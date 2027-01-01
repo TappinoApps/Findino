@@ -221,7 +221,7 @@ class MainActivity : Screen() {
         const val COMPACT_STEPS = 4
 
         /** The pictures of the doors never get lower than this (in dp). */
-        const val MIN_PICTURE = 56
+        const val MIN_PICTURE = 40
     }
 
     // ---------- The two doors ----------

@@ -18,6 +18,7 @@ DAS STECKT DRIN
 • 227 liebevoll gestaltete Suchbilder in 13 Welten: vom Bauernhof übers Meer und den Dschungel bis zu Dinoland, Pirateninsel und Weltraum
 • 125 leichte Bilder für die Kleinen und 102 knifflige für geübte Augen
 • 10 Geschichten mit 90 Kapiteln zum Miträtseln
+• Fips sucht: das Spiel für die Kleinsten. Fips fragt «Wo ist die Ziege?», und das Kind tippt sie im Bild an (38 Bilder)
 • Sticker-Album: Für jedes gelöste Bild gibt es einen Sticker
 
 FÜR KINDER GEMACHT
